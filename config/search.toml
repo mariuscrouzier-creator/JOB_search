@@ -1,0 +1,114 @@
+# What the scanner searches for and how it filters.
+# Edit freely: the next run picks the changes up.
+
+[linkedin]
+# One query per country per search below. LinkedIn understands OR and quotes, so
+# a single query covers many keywords: far fewer requests, far less throttling.
+first_run_days = 42      # window when there is no previous LinkedIn run
+max_window_days = 30     # never look further back than this on later runs
+delay_seconds = 8.0      # spacing between LinkedIn requests (plus up to 50% jitter);
+                         # LinkedIn starts refusing (HTTP 429) above ~6-10 requests a minute
+
+[[linkedin.search]]
+# Broad: results are kept only if the TITLE matches [filter].title_terms.
+name = "broad"
+keywords = '"integrated photonics" OR "photonic integrated circuit" OR "silicon photonics" OR "photonics design" OR "photonic design" OR "photonic device" OR "lithium niobate" OR "electro-optic" OR "photonics engineer" OR "PIC design"'
+precise = false
+pages = 5                # 10 results per page
+
+[[linkedin.search]]
+# Precise: tool names only appear in the description, so these catch oddly
+# titled roles ("Scientist", "R&D Engineer"). Kept whatever the title, then
+# confirmed on the full description.
+name = "precise"
+keywords = 'gdsfactory OR lumerical OR ipkiss OR "Tidy3D" OR "thin-film lithium niobate" OR TFLN'
+precise = true
+pages = 3
+
+[[region]]
+code = "CH"
+name = "Switzerland"
+[[region]]
+code = "DE"
+name = "Germany"
+[[region]]
+code = "NL"
+name = "Netherlands"
+[[region]]
+code = "BE"
+name = "Belgium"
+[[region]]
+code = "FR"
+name = "France"
+[[region]]
+code = "UK"
+name = "United Kingdom"
+[[region]]
+code = "ES"
+name = "Spain"
+[[region]]
+code = "DK"
+name = "Denmark"
+[[region]]
+code = "SE"
+name = "Sweden"
+[[region]]
+code = "NO"
+name = "Norway"
+[[region]]
+code = "FI"
+name = "Finland"
+[[region]]
+code = "CA"
+name = "Canada"
+
+[filter]
+# Title must contain one of these (prefix match, so "photon" covers photonics).
+# ALL-CAPS terms are case-sensitive whole words.
+title_terms = [
+  "photon", "optic", "opto", "PIC", "PICs", "modulator", "niobate", "waveguide",
+  "integrated", "TFLN", "LNOI", "metasurface", "nanophoton", "plasmon",
+]
+# Titles with these whole words are dropped before anything else.
+exclude_title_terms = [
+  "intern", "internship", "interns", "stage", "stagiaire", "alternance", "alternant",
+  "apprenti", "apprentice", "werkstudent", "praktikum", "praktikant", "thesis",
+  "master thesis", "phd student", "phd candidate", "doctoral", "doctorant", "these",
+  "technician", "technicien", "operator", "sales", "account manager", "director",
+  "vice president", "VP", "recruiter", "buyer", "trainee",
+]
+# Generic job words: an ATS posting with one of these in its title is kept
+# when its description has at least `min_design_hits` design terms.
+generic_title_terms = [
+  "engineer", "scientist", "researcher", "designer", "physicist", "specialist",
+  "ingenieur", "ingénieur", "chercheur", "developer",
+]
+# Evidence of photonic design work in a description.
+design_terms = [
+  "waveguide", "modulator", "phase shifter", "coupler", "resonator", "Mach-Zehnder",
+  "MZI", "Lumerical", "FDTD", "EME", "COMSOL", "gdsfactory", "IPKISS", "KLayout",
+  "tape-out", "tapeout", "PDK", "photonic integrated circuit", "PIC", "TFLN",
+  "lithium niobate", "silicon photonics", "silicon nitride", "electro-optic",
+  "Tidy3D", "inverse design", "integrated photonics", "photonic design",
+]
+min_design_hits = 2            # LinkedIn candidates and generic-title ATS postings
+min_design_hits_generic = 4    # stricter for generic titles at photonics companies,
+                               # whose boilerplate already mentions photonics
+# Generic titles with these words are never photonic design work, whatever the
+# company boilerplate says.
+non_design_title_terms = [
+  "software", "backend", "frontend", "full stack", "fullstack", "data", "devops", "cloud",
+  "ASIC", "analog", "digital", "firmware", "mechanical", "electrical", "electronics",
+  "compiler", "security", "network", "site reliability", "SRE", "product manager",
+  "marketing", "finance", "legal", "quality", "supply chain", "procurement", "facilities",
+  "RF", "cryogenic", "control systems", "AI",
+]
+
+# Recruiters: their postings never name the employer, so they are not treated
+# as new companies to add to the watchlist.
+recruiters = [
+  "IC Resources", "Langham Recruitment", "microTECH Global", "Darwin Recruitment",
+  "ABGi", "Amaris", "Hays", "Michael Page", "Randstad", "Adecco", "Tiro Partners",
+  "Jobot", "Harvey Nash", "Real Staffing", "Elevation Recruitment Group",
+  "Search Laboratory", "Akkodis", "Alten", "Expleo", "Altran", "Capgemini Engineering",
+]

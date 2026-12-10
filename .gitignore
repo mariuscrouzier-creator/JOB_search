@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Personal documents (CV material, thesis, etc.)
+info_perso/
+
+# OS / editor
+.DS_Store
+
+# Cached full posting texts (re-fetchable, large)
+data/postings/
+
+# Claude Code worktrees
+.claude/worktrees/

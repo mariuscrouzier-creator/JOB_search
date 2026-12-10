@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Device Design Shortlist</title>
+<meta name="claude:search" content="A weekly shortlist of photonic device-design job openings across Europe and Canada, grouped by how well each one fits. Each card says why it matches and what the gap is, links to the posting, and has buttons to mark it applied, interviewing or not interested. Filters by region and by your own status; a market section tracks who is hiring and published pay over time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE: a calm working list, the order of attack for applications.
+   IDEA: a recruiter's shortlist binder: tiers are tabs, cards are pages you mark.
+   PICTURE: the list itself; status buttons on every card.
+   COLOUR and TYPE: steel blue accent on cool grey; four tier colours; Schibsted Grotesk + Public Sans.
+   LAYOUT: one reading column, sticky filters, tiers of cards, market and notes after. */
+:root{
+  --bg:#f5f7f9; --surface:#ffffff; --fg:#14202b; --muted:#5a6876; --line:#dde3e9;
+  --accent:#1d5d8c; --accent-soft:#e3eef7; --warn:#9a4a07; --warn-soft:#fbeadb;
+  --strong:#1f7a4d; --strong-soft:#e2f3ea; --good:#9a6a07; --good-soft:#fbf0d9;
+  --stretch:#6b5a8e; --stretch-soft:#eeeaf6; --later:#5a6876; --later-soft:#eceff2;
+  --f-display:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Public Sans","Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f161d; --surface:#16202a; --fg:#e6edf3; --muted:#9aa8b5; --line:#263442;
+  --accent:#6fb0e0; --accent-soft:#17324a; --warn:#f0a868; --warn-soft:#3a2413;
+  --strong:#5fcf95; --strong-soft:#143327; --good:#e2b552; --good-soft:#3a2d10;
+  --stretch:#b7a5e0; --stretch-soft:#2a2440; --later:#9aa8b5; --later-soft:#1f2a35; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f161d; --surface:#16202a; --fg:#e6edf3; --muted:#9aa8b5; --line:#263442;
+  --accent:#6fb0e0; --accent-soft:#17324a; --warn:#f0a868; --warn-soft:#3a2413;
+  --strong:#5fcf95; --strong-soft:#143327; --good:#e2b552; --good-soft:#3a2d10;
+  --stretch:#b7a5e0; --stretch-soft:#2a2440; --later:#9aa8b5; --later-soft:#1f2a35; color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 var(--f-body);overflow-x:clip}
+.wrap{max-width:920px;margin:0 auto;padding-block:max(36px,env(safe-area-inset-top)) 64px;padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right));display:flex;flex-direction:column;gap:28px}
+header{display:flex;flex-direction:column;gap:10px}
+.stamp{font-size:13px;color:var(--muted)}
+h1{font-family:var(--f-display);font-weight:700;font-size:clamp(28px,5vw,40px);line-height:1.08;margin:0;text-wrap:balance}
+h2{font-family:var(--f-display);font-weight:700;font-size:20px;margin:0;text-wrap:balance}
+h3{font-family:var(--f-display);font-weight:500;font-size:16px;margin:0}
+p{margin:0;max-width:68ch}
+.lede{color:var(--muted)}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px}
+.summary div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.summary b{font-family:var(--f-display);font-size:24px;font-variant-numeric:tabular-nums}
+.summary span{font-size:13px;color:var(--muted)}
+.filters{display:flex;flex-direction:column;gap:8px;position:sticky;top:0;background:var(--bg);padding-block:10px;z-index:5;border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.lbl{font-size:13px;color:var(--muted);min-width:56px}
+button{font:500 13px/1 var(--f-body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 12px;cursor:pointer;min-height:36px}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button .n{opacity:.7;margin-left:4px;font-variant-numeric:tabular-nums}
+.sync{font-size:12px;color:var(--muted)}
+.tier{display:flex;flex-direction:column;gap:12px}
+.tier-head{display:flex;flex-direction:column;gap:4px}
+.tier-head p{color:var(--muted);font-size:14px}
+.cards{display:flex;flex-direction:column;gap:10px}
+article{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;grid-template-columns:1fr auto;gap:6px 16px}
+article.dim{opacity:.55}
+.top{display:flex;flex-direction:column;gap:2px}
+.co{font-size:13px;font-weight:600;color:var(--muted)}
+.role{font-family:var(--f-display);font-weight:500;font-size:17px;line-height:1.3}
+.meta{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.meta .pay{color:var(--fg);white-space:nowrap}
+.badge{font:600 11px/1 var(--f-body);color:var(--accent);background:var(--accent-soft);padding:3px 6px;border-radius:4px;margin-left:8px;vertical-align:1px}
+.pills{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.pill{font:600 12px/1 var(--f-body);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.p-strong{color:var(--strong);background:var(--strong-soft)}.p-good{color:var(--good);background:var(--good-soft)}
+.p-stretch{color:var(--stretch);background:var(--stretch-soft)}.p-later{color:var(--later);background:var(--later-soft)}
+.p-user{color:var(--accent);background:var(--accent-soft)}
+dl{grid-column:1/-1;margin:6px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+dt{font-size:12px;font-weight:600;color:var(--muted);padding-top:2px}
+dd{margin:0}
+.flag{grid-column:1/-1;font-size:13px;color:var(--warn);background:var(--warn-soft);border-radius:6px;padding:6px 10px}
+.go{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:6px;font-size:14px}
+.mine{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.mine button{padding:7px 10px;font-size:12px;min-height:34px}
+a{color:var(--accent);font-weight:600;text-underline-offset:3px}
+.empty{color:var(--muted);font-size:14px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;max-width:72ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:20px}
+.bars{display:flex;flex-direction:column;gap:6px;font-size:13px}
+.bar{display:grid;grid-template-columns:minmax(0,10em) 1fr 2em;gap:8px;align-items:center}
+.bar i{display:block;height:10px;border-radius:3px;background:var(--accent)}
+.bar b{text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:13px;width:100%}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+footer{font-size:13px;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 14px;border-radius:8px;font-size:14px;z-index:9}
+@media (max-width:560px){article{grid-template-columns:1fr}.pills{flex-direction:row;align-items:flex-start}dl{grid-template-columns:1fr}.mine{margin-left:0}}
+@media (prefers-reduced-motion:no-preference){button{transition:background .15s,color .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="stamp" id="stamp"></p>
+    <h1>Photonic device-design roles worth your time</h1>
+    <p class="lede">Open roles in Switzerland, Germany, the Netherlands, Belgium, France, the UK, Spain, Scandinavia, Finland and Canada, rated against your profile: TFLN compact models, tolerance and Monte-Carlo analysis, Lumerical/COMSOL, GDSFactory/IPKISS, and a PhD that went from design through fab to measurement. Device-level roles come first; circuit-level ones are kept for your later step.</p>
+  </header>
+
+  <section class="summary" aria-label="Summary">
+    <div><b id="n-strong">0</b><span>strong fits to apply to now</span></div>
+    <div><b id="n-good">0</b><span>good fits with a known gap</span></div>
+    <div><b id="n-stretch">0</b><span>stretch or blocked roles</span></div>
+    <div><b id="n-later">0</b><span>circuit-level, for later</span></div>
+  </section>
+
+  <section class="box" id="changes" aria-label="What changed"></section>
+
+  <nav class="filters" aria-label="Filters">
+    <div class="row" id="f-region"><span class="lbl">Region</span></div>
+    <div class="row" id="f-show"><span class="lbl">Show</span></div>
+    <p class="sync" id="sync"></p>
+  </nav>
+
+  <main id="list" style="display:flex;flex-direction:column;gap:32px"></main>
+
+  <section class="box" id="market" aria-label="Market"></section>
+  <section class="box" id="read" aria-label="Read before applying"></section>
+  <footer id="foot"></footer>
+</div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById("data").textContent);
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const safe = u => /^https:\/\//.test(u || "") ? u : "#";
+const day = iso => { if (!iso) return ""; const [y,m,d] = iso.split("-").map(Number); return new Date(y, m-1, d).toLocaleDateString("en-GB", {day:"numeric", month:"short"}); };
+const TIERS = {strong:["Strong fit","Apply now. These match what you already do and point at device-level design."],
+  good:["Good fit","Worth applying. There is one known gap to address in the cover letter."],
+  stretch:["Stretch or blocked","The right direction, but experience or language requirements stand in the way today."],
+  later:["Circuit level, for later","Your step after device design. Keep an eye on them, don't prioritise them now."]};
+const PILL = {strong:"Strong fit", good:"Good fit", stretch:"Stretch", later:"Later"};
+const REGIONS = [["all","All"],["CH","Switzerland"],["DE","Germany"],["NL","Netherlands"],["BE","Belgium"],["FR","France"],["UK","UK"],["ES","Spain"],["DK","Denmark"],["SE","Sweden"],["NO","Norway"],["FI","Finland"],["CA","Canada"]];
+const SHOW = [["active","Active"],["todo","Not started"],["applied","Applied"],["interviewing","Interviewing"],["not_interested","Not interested"]];
+const USER = [["applied","Applied"],["interviewing","Interviewing"],["not_interested","Not interested"]];
+const FLAG = {
+  not_on_company_site: "Listed on LinkedIn but not on the company's own careers page: it may have been pulled. Ask before you invest in a cover letter.",
+  closed_on_linkedin_open_on_site: "Closed on LinkedIn, but still open on the company's own site. Apply there.",
+  linkedin_closed_unverified: "Closed on LinkedIn and not yet confirmed on the company's site. Check before applying.",
+  unchecked: "Could not be re-checked this run. Check it is still open before applying."
+};
+let region = "all", show = "active";
+try { region = localStorage.getItem("dds-region") || "all"; show = localStorage.getItem("dds-show") || "active"; } catch (e) {}
+const ST = {};
+D.roles.forEach(r => { if (r.user) ST[r.doc] = r.user; });
+let db = null, dbState = "off";
+const busy = new Set();
+
+$("#stamp").textContent = `First search ${day(D.meta.firstSearch)} · updated ${day(D.meta.runDate)} · ` +
+  (D.meta.linkedinChecked ? "LinkedIn + company career pages" : `company career pages only (last LinkedIn check ${day(D.meta.lastLinkedin)})`);
+
+function renderChanges() {
+  const c = D.changes, li = [];
+  c.highlights.forEach(h => li.push(`<li>${rich(h)}</li>`));
+  if (!c.highlights.length) li.push(`<li>${c.newCount} new role${c.newCount === 1 ? "" : "s"} on the list.</li>`);
+  if (c.closed.length) li.push(`<li><b>Closed since the last run:</b> ${c.closed.map(x => esc(x.co + ", " + x.role)).join("; ")}.</li>`);
+  if (c.reopened.length) li.push(`<li><b>Open again:</b> ${c.reopened.map(x => esc(x.co + ", " + x.role)).join("; ")}.</li>`);
+  $("#changes").innerHTML = `<h2>What changed since ${esc(day(D.meta.since) || "the last update")}</h2><ul>${li.join("")}</ul>`;
+}
+
+const userOf = r => ST[r.doc] || "";
+function passShow(r) {
+  const u = userOf(r);
+  if (show === "active") return u !== "not_interested";
+  if (show === "todo") return !u;
+  return u === show;
+}
+const inRegion = r => region === "all" || r.region === region;
+
+function chips() {
+  const fr = $("#f-region"), fs = $("#f-show");
+  fr.querySelectorAll("button").forEach(b => b.remove());
+  fs.querySelectorAll("button").forEach(b => b.remove());
+  REGIONS.forEach(([k, l]) => {
+    const n = D.roles.filter(r => (k === "all" || r.region === k) && passShow(r)).length;
+    const b = document.createElement("button");
+    b.type = "button"; b.setAttribute("aria-pressed", String(k === region));
+    b.innerHTML = `${esc(l)}<span class="n">${n}</span>`;
+    b.addEventListener("click", () => { region = k; try { localStorage.setItem("dds-region", k); } catch (e) {} render(); });
+    fr.appendChild(b);
+  });
+  SHOW.forEach(([k, l]) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.setAttribute("aria-pressed", String(k === show));
+    const n = D.roles.filter(r => inRegion(r) && (k === "active" ? userOf(r) !== "not_interested" : k === "todo" ? !userOf(r) : userOf(r) === k)).length;
+    b.innerHTML = `${esc(l)}<span class="n">${n}</span>`;
+    b.addEventListener("click", () => { show = k; try { localStorage.setItem("dds-show", k); } catch (e) {} render(); });
+    fs.appendChild(b);
+  });
+}
+
+function card(r) {
+  const u = userOf(r);
+  const apps = r.apps.length ? ` · ${r.apps.map(esc).join(" → ")} applicants` : "";
+  const pay = r.salary ? ` · <span class="pay">${esc(r.salary)}</span>` : "";
+  const flags = (r.flags || []).filter(f => FLAG[f]).map(f => `<p class="flag">${esc(FLAG[f])}</p>`).join("") +
+    (r.status === "verify" && !(r.flags || []).includes("linkedin_closed_unverified") ? `<p class="flag">Not found on the company's own job list this run. Check it is still open.</p>` : "");
+  const links = [];
+  if (r.links.company) links.push(`<a href="${esc(safe(r.links.company))}" target="_blank" rel="noopener">Company page ↗</a>`);
+  if (r.links.linkedin) links.push(`<a href="${esc(safe(r.links.linkedin))}" target="_blank" rel="noopener">LinkedIn ↗</a>`);
+  const mine = USER.map(([k, l]) => `<button type="button" data-doc="${esc(r.doc)}" data-state="${k}" aria-pressed="${u === k}" ${db ? "" : "disabled"}>${l}</button>`).join("");
+  const userPill = u ? `<span class="pill p-user">${esc(USER.find(x => x[0] === u)?.[1] || u)}</span>` : "";
+  return `<article class="${u === "not_interested" ? "dim" : ""}">
+    <div class="top"><span class="co">${esc(r.co)}${r.isNew ? '<span class="badge">New</span>' : ""}</span>
+      <span class="role">${esc(r.role)}</span>
+      <span class="meta">${esc(r.loc)} · posted ${esc(r.posted || "date not shown")}${apps}${pay}</span></div>
+    <div class="pills"><span class="pill p-${r.tier}">${PILL[r.tier]}</span>${userPill}</div>
+    <dl><dt>Why you</dt><dd>${esc(r.why)}</dd><dt>Watch out</dt><dd>${esc(r.gap)}</dd></dl>
+    ${flags}
+    <div class="go">${links.join("")}<span class="mine" aria-label="Your status">${mine}</span></div>
+  </article>`;
+}
+
+function render() {
+  chips();
+  const sel = D.roles.filter(r => inRegion(r) && passShow(r));
+  Object.keys(TIERS).forEach(t => { $("#n-" + t).textContent = sel.filter(r => r.tier === t).length; });
+  const out = [];
+  const note = (D.notes.region_notes || {})[region];
+  if (note) out.push(`<p class="empty">${esc(note)}</p>`);
+  Object.entries(TIERS).forEach(([t, [h, d]]) => {
+    const rs = sel.filter(r => r.tier === t);
+    if (!rs.length) return;
+    out.push(`<section class="tier"><div class="tier-head"><h2>${h} · ${rs.length}</h2><p>${d}</p></div><div class="cards">${rs.map(card).join("")}</div></section>`);
+  });
+  if (!sel.length && !note) out.push(`<p class="empty">Nothing here with these filters.</p>`);
+  $("#list").innerHTML = out.join("");
+  syncNote();
+}
+
+function syncNote() {
+  const t = {off: "Status buttons save only on the published page, signed in.", loading: "Loading your marks…",
+    slow: "Your marks can't be reached yet; showing the ones from the last run.", live: "Your marks are saved and read by the next weekly run.",
+    error: "Your marks can't be saved right now; showing the ones from the last run."}[dbState];
+  $("#sync").textContent = t;
+}
+
+function toast(msg) {
+  const el = document.createElement("div"); el.className = "toast"; el.textContent = msg;
+  document.body.appendChild(el); setTimeout(() => el.remove(), 3500);
+}
+
+async function setUser(doc, state) {
+  if (!db || busy.has(doc)) return;
+  const prev = ST[doc] || "", next = prev === state ? "" : state;
+  busy.add(doc);
+  if (next) ST[doc] = next; else delete ST[doc];
+  render();
+  try {
+    const ref = db.collection("status").doc(doc);
+    if (next) await ref.set({state: next, at: new Date().toISOString()});
+    else await ref.delete();
+  } catch (e) {
+    if (prev) ST[doc] = prev; else delete ST[doc];
+    toast("That change could not be saved.");
+  }
+  busy.delete(doc);
+  render();
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button[data-doc]");
+  if (b) setUser(b.dataset.doc, b.dataset.state);
+});
+
+function renderMarket() {
+  const M = D.market || [];
+  const el = $("#market");
+  if (!M.length) { el.hidden = true; return; }
+  const last = M[M.length - 1], cols = M.slice(-6);
+  const regs = REGIONS.slice(1).filter(([k]) => cols.some(s => (s.by_region || {})[k]));
+  const head = cols.map(s => `<th class="num">${esc(day(s.date))}</th>`).join("");
+  const rows = regs.map(([k, l]) => `<tr><td>${esc(l)}</td>${cols.map(s => `<td class="num">${(s.by_region || {})[k] || 0}</td>`).join("")}</tr>`).join("");
+  const hire = Object.entries(last.hiring_by_company || {}).slice(0, 10);
+  const max = Math.max(1, ...hire.map(h => h[1]));
+  const bars = hire.map(([co, n]) => `<div class="bar"><span>${esc(co)}</span><i style="width:${Math.round(n / max * 100)}%"></i><b>${n}</b></div>`).join("");
+  const pay = (last.salaries || []).filter(s => s.status !== "closed").map(s =>
+    `<tr><td>${esc(s.company)}</td><td>${esc(s.title)}</td><td class="num">${esc(s.text)}</td></tr>`).join("");
+  el.innerHTML = `<h2>Market</h2>
+    <p class="lede">Tracked on every run since ${esc(day(M[0].date))}. ${M.length < 3 ? "Trends fill in as the weekly runs add up." : ""}</p>
+    <div class="cols">
+      <div><h3>Open shortlist roles by region</h3><div class="scroll"><table><thead><tr><th>Region</th>${head}</tr></thead><tbody>${rows}</tbody></table></div></div>
+      <div><h3>Who is hiring for photonics now</h3><p class="sync">Open photonics roles per company, all kinds, shortlisted or not.</p><div class="bars">${bars}</div></div>
+    </div>
+    ${pay ? `<div><h3>Published pay</h3><div class="scroll"><table><thead><tr><th>Company</th><th>Role</th><th class="num">Pay</th></tr></thead><tbody>${pay}</tbody></table></div></div>` : ""}`;
+}
+
+function renderNotes() {
+  const rb = D.notes.read_before || [];
+  $("#read").innerHTML = rb.length ? `<h2>Read before applying</h2><ul>${rb.map(x => `<li>${rich(x)}</li>`).join("")}</ul>` : "";
+  $("#read").hidden = !rb.length;
+  $("#foot").textContent = D.notes.footer || "";
+}
+
+renderChanges();
+renderMarket();
+renderNotes();
+render();
+
+(async () => {
+  const c = window.claude;
+  if (!c || typeof c.use !== "function") return;
+  try { db = await c.use("db"); } catch (e) { db = null; }
+  if (!db) { dbState = "off"; syncNote(); return; }
+  dbState = "loading"; render();
+  const timer = setTimeout(() => { if (dbState === "loading") { dbState = "slow"; syncNote(); } }, 10000);
+  db.collection("status").onSnapshot(snap => {
+    const next = {};
+    snap.docs.forEach(d => { const v = d.data(); if (v && v.state) next[d.id] = v.state; });
+    if (!snap.metadata.fromCache) {
+      clearTimeout(timer); dbState = "live";
+      for (const k of Object.keys(ST)) if (!(k in next) && !busy.has(k)) delete ST[k];
+    }
+    for (const [k, v] of Object.entries(next)) if (!busy.has(k)) ST[k] = v;
+    render();
+  }, () => { clearTimeout(timer); dbState = "error"; render(); });
+})();
+}
+</script>
+</body>
+</html>

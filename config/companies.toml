@@ -1,0 +1,283 @@
+# Companies checked directly on every run, through their own job system.
+# This catches roles that never reach LinkedIn and confirms whether a role is
+# really open. Add one with:  python3 -m jobscan detect "Name" --url https://... --region XX --add
+#
+# ats = workable | personio | greenhouse | lever | ashby | smartrecruiters |
+#       recruitee | hibob | bamboohr | workday | html
+# "html" watches a plain careers page: lines that read like photonics job titles
+# count as postings. Pages built by JavaScript can't be read this way; those
+# companies rely on LinkedIn and web search.
+
+# ---- Switzerland
+[[company]]
+name = "Lumiphase"
+region = "CH"
+ats = "html"
+url = "https://www.lumiphase.com/careers"
+
+[[company]]
+name = "Luxtelligence"
+region = "CH"
+ats = "html"
+url = "https://luxtelligence.ai/careers"
+
+[[company]]
+name = "Menhir Photonics"
+region = "CH"
+ats = "personio"
+slug = "menhir-photonics"
+
+# ---- Germany
+[[company]]
+name = "Q.ANT"
+region = "DE"
+ats = "personio"
+slug = "q-ant-gmbh"
+domain = "com"
+
+[[company]]
+name = "Black Semiconductor"
+region = "DE"
+ats = "ashby"
+slug = "blacksemiconductor"
+
+[[company]]
+name = "Linq Photonics"
+region = "DE"
+ats = "html"
+url = "https://www.linq-photonics.com/job-application-role-1"
+
+[[company]]
+name = "Pixel Photonics"
+region = "DE"
+ats = "personio"
+slug = "pixel-photonics-gmbh"
+
+[[company]]
+name = "Scantinel Photonics"
+region = "DE"
+ats = "html"
+url = "https://scantinel.com/careers/"
+
+[[company]]
+name = "Akhetonics"
+region = "DE"
+ats = "html"
+url = "https://www.akhetonics.com/careers"
+
+# ---- Netherlands
+[[company]]
+name = "Bright Photonics"
+region = "NL"
+ats = "html"
+url = "https://brightphotonics.eu/careers"
+
+[[company]]
+name = "QuiX Quantum"
+region = "NL"
+ats = "greenhouse"
+slug = "quixquantumbv"
+
+[[company]]
+name = "Effect Photonics"
+region = "NL"
+ats = "hibob"
+slug = "effectphotonics"
+
+[[company]]
+name = "PHIX"
+region = "NL"
+ats = "recruitee"
+slug = "phix"
+
+[[company]]
+name = "Single Quantum"
+region = "NL"
+ats = "personio"
+slug = "singlequantum"
+
+[[company]]
+name = "SMART Photonics"
+region = "NL"
+ats = "html"
+url = "https://smartphotonics.nl/careers/"
+
+# ---- Belgium
+[[company]]
+name = "imec"
+region = "BE"
+ats = "html"
+url = "https://www.imec-int.com/en/work-at-imec/job-opportunities"
+
+# ---- France
+[[company]]
+name = "Quandela"
+region = "FR"
+ats = "workable"
+slug = "quandela"
+
+[[company]]
+name = "Arago"
+region = "FR"
+ats = "ashby"
+slug = "arago"
+
+[[company]]
+name = "Exail"
+region = "FR"
+ats = "html"
+url = "https://www.exail.com/careers"
+
+[[company]]
+name = "Welinq"
+region = "FR"
+ats = "html"
+url = "https://welinq.fr/careers"
+
+[[company]]
+name = "Pasqal"
+region = "FR"
+ats = "html"
+url = "https://www.pasqal.com/careers/"
+
+# ---- United Kingdom
+[[company]]
+name = "Nu Quantum"
+region = "UK"
+ats = "workable"
+slug = "nu-quantum"
+
+[[company]]
+name = "Salience Labs"
+region = "UK"
+ats = "ashby"
+slug = "salience-labs"
+
+[[company]]
+name = "PsiQuantum"
+region = "UK"
+ats = "greenhouse"
+slug = "psiquantum"
+
+[[company]]
+name = "Lumai"
+region = "UK"
+ats = "ashby"
+slug = "lumai"
+
+[[company]]
+name = "Optalysys"
+region = "UK"
+ats = "hibob"
+slug = "optalysys-f033ff1fc1"
+
+[[company]]
+name = "Cnuic Technologies"
+region = "UK"
+ats = "bamboohr"
+slug = "cnuic"
+
+[[company]]
+name = "ORCA Computing"
+region = "UK"
+ats = "html"
+url = "https://orcacomputing.com/careers/"
+
+[[company]]
+name = "Wave Photonics"
+region = "UK"
+ats = "html"
+url = "https://wavephotonics.com/careers"
+
+# ---- Spain
+[[company]]
+name = "iPronics"
+region = "ES"
+ats = "html"
+url = "https://ipronics.com/careers"
+
+[[company]]
+name = "VLC Photonics"
+region = "ES"
+ats = "html"
+url = "https://www.vlcphotonics.com/careers/"
+
+# ---- Denmark
+[[company]]
+name = "Sparrow Quantum"
+region = "DK"
+ats = "html"
+url = "https://sparrowquantum.com/careers/"
+
+[[company]]
+name = "NIL Technology"
+region = "DK"
+ats = "html"
+url = "https://www.nilt.com/careers/"
+
+[[company]]
+name = "NKT Photonics"
+region = "DK"
+ats = "workday"
+slug = "photonics"
+host = "photonics.wd103.myworkdayjobs.com"
+site = "Photonics"
+search = ["photonic", "optical", "optics"]
+
+# ---- Sweden
+[[company]]
+name = "Sivers Semiconductors"
+region = "SE"
+ats = "html"
+url = "https://www.sivers-semiconductors.com/careers/"
+
+# ---- Finland
+[[company]]
+name = "IQM Quantum Computers"
+region = "FI"
+ats = "html"
+url = "https://www.meetiqm.com/careers"
+
+# ---- Canada
+[[company]]
+name = "Xanadu"
+region = "CA"
+ats = "hibob"
+slug = "xanadu"
+
+[[company]]
+name = "Lightmatter"
+region = "CA"
+ats = "greenhouse"
+slug = "lightmatter"
+
+[[company]]
+name = "Photonic Inc"
+region = "CA"
+ats = "html"
+url = "https://photonic.com/careers/"
+
+[[company]]
+name = "Aeponyx"
+region = "CA"
+ats = "html"
+url = "https://www.aeponyx.com/careers"
+
+[[company]]
+name = "Applied Nanotools"
+region = "CA"
+ats = "html"
+url = "https://www.appliednt.com/careers/"
+
+[[company]]
+name = "Ranovus"
+region = "CA"
+ats = "html"
+url = "https://ranovus.com/careers"
+
+# ---- No readable feed (JavaScript-only or blocked careers pages). Covered by
+# LinkedIn and web search: EDWATEC, Ligentec, CSEM, Lightium, Enlightra,
+# SilOriX, Sicoya, LioniX, Scintil Photonics, Aegiq, Teem Photonics, Dream
+# Photonics, Rockley Photonics, CamGraPhIC, VTT, Covesion, LuzWavelabs, Quside,
+# Vexlum, Modulight, poLight, TeraXion, POET Technologies, ASML, Coherent, ZEISS,
+# Molex, CEA-Leti, Lumentum, Ciena.
