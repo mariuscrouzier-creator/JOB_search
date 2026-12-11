@@ -64,6 +64,10 @@ Give every role one tier: `strong`, `good`, `stretch`, `later` or `reject`.
 - Recruiter postings: try to identify the client from clues and say how in `gap`;
   otherwise tell the user to ask who the client is.
 - Fix the `title` if it came in garbled (e.g. a page title with the company name).
+- If a "new" role is really a role already on the list (same company, title
+  reworded, or now found on the company's own board), don't rate it: run
+  `python3 -m jobscan merge <listed id> <new id>` so the listed role keeps its
+  rating and history and gains the new source (add `--title` to take the new title).
 
 Write `data/runs/<today>/ratings.json` as a JSON list:
 

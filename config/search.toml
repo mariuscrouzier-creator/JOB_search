@@ -6,8 +6,11 @@
 # a single query covers many keywords: far fewer requests, far less throttling.
 first_run_days = 42      # window when there is no previous LinkedIn run
 max_window_days = 30     # never look further back than this on later runs
-delay_seconds = 8.0      # spacing between LinkedIn requests (plus up to 50% jitter);
-                         # LinkedIn starts refusing (HTTP 429) above ~6-10 requests a minute
+delay_seconds = 6.0      # starting spacing between LinkedIn requests (plus up to 50%
+                         # jitter). LinkedIn refuses (HTTP 429) above ~1 request per
+                         # 6 s; the client then slows itself down and retries.
+max_new_details = 50     # full postings read per run for NEW LinkedIn candidates, most
+                         # design-like titles first; the rest carry over to the next run
 
 [[linkedin.search]]
 # Broad: results are kept only if the TITLE matches [filter].title_terms.
@@ -77,6 +80,25 @@ exclude_title_terms = [
   "technician", "technicien", "operator", "sales", "account manager", "director",
   "vice president", "VP", "recruiter", "buyer", "trainee",
 ]
+# Whole words that mark a title as out of scope (test, packaging, process...).
+# Such roles are counted for the market's hiring volume but never read or rated:
+# reading a LinkedIn posting costs a slow, throttled request.
+skip_title_terms = [
+  "test", "tests", "testing", "tester", "characterization", "characterisation",
+  "packaging", "assembly", "process", "reliability", "manufacturing", "production",
+  "quality", "validation", "metrology", "technician", "operator", "sales",
+  "field", "application", "applications", "support", "service", "installation",
+  "maintenance", "equipment", "procurement", "supply", "logistics", "cleanroom",
+  "fab", "epitaxy", "lithography", "packaging", "NPI",
+]
+# Words that make a title look like design work: used to decide which new
+# LinkedIn postings to read first when there are more than max_new_details.
+design_title_terms = [
+  "design", "designer", "modulator", "device", "component", "simulation", "modeling",
+  "modelling", "PIC", "photonic", "waveguide", "TFLN", "niobate", "electro-optic",
+  "R&D", "research", "scientist", "integrated",
+]
+
 # Generic job words: an ATS posting with one of these in its title is kept
 # when its description has at least `min_design_hits` design terms.
 generic_title_terms = [

@@ -5,6 +5,7 @@
   show ID...   print stored postings, to read before rating
   rate FILE    apply Claude's ratings (JSON list) to roles.json
   set-status   ID open|closed [--note TEXT]   result of a manual verification
+  merge KEEP DUP [--title]   the same role found twice: keep one record
   user-status FILE   apply Applied / Interviewing / Not interested from the page
   stats        add this run to data/market.json
   summary      print what changed in this run
@@ -136,6 +137,33 @@ def cmd_set_status(a):
     print(f"{a.id}: {before} -> {a.status}")
 
 
+def cmd_merge(a):
+    """Same role found twice (new source, new title): fold DUP into KEEP."""
+    roles = store.load_roles()
+    keep, dup = roles.get(a.keep), roles.get(a.dup)
+    if not keep or not dup:
+        sys.exit("unknown id")
+    for k in ("li", "ats"):
+        if dup.get(k) and not keep.get(k):
+            keep[k] = dup[k]
+    if a.title:
+        keep["title"] = dup["title"]
+    if dup.get("ats", {}).get("url") and dup["ats"].get("kind") != "html":
+        keep["url"] = dup["ats"]["url"]
+    keep["applicants"] = sorted(keep.get("applicants", []) + [x for x in dup.get("applicants", []) if x not in keep.get("applicants", [])])
+    keep["first_seen"] = min(keep.get("first_seen", "9"), dup.get("first_seen", "9"))
+    keep["last_seen"] = max(keep.get("last_seen", ""), dup.get("last_seen", ""))
+    if dup.get("status") == "open":
+        keep["status"] = "open"
+        keep["flags"] = [f for f in keep.get("flags", []) if f not in ("unchecked", "linkedin_closed_unverified", "not_on_company_site")]
+        keep.pop("closed_on", None)
+    if not store.read_posting(a.keep) and store.read_posting(a.dup):
+        store.save_posting(a.keep, store.read_posting(a.dup))
+    del roles[a.dup]
+    store.save_roles(roles)
+    print(f"merged {a.dup} into {a.keep} ({keep['status']})")
+
+
 def cmd_user_status(a):
     """Accepts {role_id: state} or a list of {id, data: {state}} rows."""
     from .page import doc_id
@@ -246,6 +274,11 @@ def main(argv=None):
     s.add_argument("--note")
     s.add_argument("--url")
     s.set_defaults(fn=cmd_set_status)
+    m = sub.add_parser("merge")
+    m.add_argument("keep")
+    m.add_argument("dup")
+    m.add_argument("--title", action="store_true", help="take the duplicate's (newer) title")
+    m.set_defaults(fn=cmd_merge)
     u = sub.add_parser("user-status")
     u.add_argument("file")
     u.add_argument("--replace", action="store_true", help="file holds every mark (clears the others)")

@@ -19,10 +19,15 @@ def snapshot() -> dict:
     day = state.get("last_run") or store.today()
     open_roles = _open(roles)
     shortlist = [r for r in open_roles if r.get("tier") in store.TIERS]
-    # Hiring volume counts every open photonics role we know of, rejected ones
-    # included (a company hiring testers is still a company growing).
-    by_company = Counter(r["company"] for r in open_roles if r.get("tier") is not None
-                         and not r["company"].lower().startswith(("ic resources", "langham", "microtech", "abgi")))
+    # Hiring volume: every photonics-titled posting the last fetch saw, of any
+    # kind (a company hiring testers is still a company growing). Falls back to
+    # the known open roles when the run did not record it.
+    last = store.load_json(store.RUNS / day / "run.json", {}) or {}
+    if last.get("hiring_seen"):
+        by_company = Counter(last["hiring_seen"])
+    else:
+        by_company = Counter(r["company"] for r in open_roles if r.get("tier") is not None
+                             and not r["company"].lower().startswith(("ic resources", "langham", "microtech", "abgi")))
     salaries = []
     for r in roles.values():
         s = (r.get("facts") or {}).get("salary")

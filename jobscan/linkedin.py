@@ -1,10 +1,14 @@
 """LinkedIn's public (logged-out) job endpoints.
 
 These only answer from a residential connection such as your Mac; cloud IPs
-get blocked. LinkedIn throttles hard (HTTP 429), so the client:
+get blocked. LinkedIn rate-limits per connection like a token bucket: faster
+than roughly one request per 6 s and every other request gets HTTP 429, while
+a retry a few seconds later goes through (seen the same from a real browser).
+So the client paces itself adaptively:
   - keeps LinkedIn's session cookies like a browser would,
-  - spaces requests out (delay_seconds + jitter),
-  - backs off for minutes on 429, and gives up cleanly if it keeps happening.
+  - on 429: slows its pace by 1.5x (up to 40 s) and retries after that pace,
+  - on success: speeds back up by 10% toward the configured delay,
+  - gives up on LinkedIn only after three requests each failed 6 retries.
 """
 
 from __future__ import annotations
@@ -33,9 +37,11 @@ def log(*a):
 
 
 class LinkedIn:
-    def __init__(self, delay: float = 5.0, backoff: tuple = (45, 90, 180)):
+    def __init__(self, delay: float = 8.0, retries: int = 6, max_delay: float = 40.0):
+        self.base = delay
+        self.max_delay = max_delay
+        self.retries = retries
         self.throttle = Throttle(delay)
-        self.backoff = backoff
         self.requests = 0
         self.throttled = 0
         self.failures = 0
@@ -43,6 +49,12 @@ class LinkedIn:
         self._strikes = 0
         self.opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
         self._warm = False
+
+    def _slower(self):
+        self.throttle.seconds = min(self.throttle.seconds * 1.5, self.max_delay)
+
+    def _faster(self):
+        self.throttle.seconds = max(self.base, self.throttle.seconds * 0.9)
 
     def _raw(self, url: str) -> tuple[int, str]:
         self.throttle.wait()
@@ -61,21 +73,22 @@ class LinkedIn:
         if not self._warm:
             self._warm = True
             self._raw(WARMUP)  # picks up session cookies
-        for wait in (0,) + self.backoff:
-            if wait:
-                self.throttled += 1
-                w = wait + random.uniform(0, 10)
-                log(f"  .. LinkedIn is throttling; waiting {w:.0f}s")
-                time.sleep(w)
-            status, text = self._raw(url)
+        for attempt in range(self.retries + 1):
+            status, text = self._raw(url)  # _raw waits for the current pace first
             if status in (200, 404, 410):
                 self._strikes = 0
+                self._faster()
                 return status, text
             if status not in (429, 999, 0, 500, 502, 503, 504):
                 self.failures += 1
                 return None
+            self.throttled += 1
+            self._slower()
+            if attempt >= 2:
+                log(f"  .. LinkedIn refused {attempt + 1}x in a row; pace now {self.throttle.seconds:.0f}s")
         self.failures += 1
         self._strikes += 1
+        time.sleep(60 + random.uniform(0, 30))  # let the bucket refill before moving on
         if self._strikes >= 3:
             log("  !! LinkedIn keeps refusing; skipping the rest of the LinkedIn work")
             self.gave_up = True

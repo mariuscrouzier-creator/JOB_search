@@ -80,7 +80,9 @@ def norm_title(title: str) -> list[str]:
     s = s.replace("sr.", "senior").replace("sr ", "senior ")
     s = re.sub(r"[^a-z0-9+]+", " ", s)
     stop = {"the", "a", "an", "and", "of", "for", "in", "at", "to", "with", "m", "f", "d", "w", "x", "h", "all", "genders"}
-    return [t for t in s.split() if t not in stop]
+    # "Photonics IC Designer" and "Photonic IC Designer" are the same role.
+    singular = lambda t: t[:-1] if len(t) > 4 and t.endswith("s") and not t.endswith("ss") else t
+    return [singular(t) for t in s.split() if t not in stop]
 
 
 def same_role(co_a: str, title_a: str, co_b: str, title_b: str, threshold: float = 0.8) -> bool:

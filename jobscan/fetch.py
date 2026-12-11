@@ -26,6 +26,8 @@ class Filters:
         self.exclude = Terms(f["exclude_title_terms"], prefix=False)
         self.generic = Terms(f["generic_title_terms"], prefix=True)
         self.non_design = Terms(f.get("non_design_title_terms", []), prefix=True)
+        self.skip = Terms(f.get("skip_title_terms", []), prefix=False)
+        self.design_title = Terms(f.get("design_title_terms", []), prefix=True)
         self.design = Terms(f["design_terms"], prefix=True)
         self.min_hits = f.get("min_design_hits", 2)
         self.min_hits_generic = f.get("min_design_hits_generic", 3)
@@ -90,7 +92,7 @@ def read_feeds(companies: list[dict], targets: set[str], flt: Filters, state: di
 
 
 def ats_relevant(j: dict, flt: Filters, targets: set[str]) -> bool:
-    if j.get("region") not in targets or flt.excluded(j["title"]):
+    if j.get("region") not in targets or flt.excluded(j["title"]) or flt.skip.any(j["title"]):
         return False
     if flt.title.any(j["title"]):
         return True
@@ -153,7 +155,7 @@ def run(no_linkedin=False, no_ats=False, days=None, regions=None, recheck=True):
         log(f"  {sum(1 for v in feeds.values() if v is not None)} feeds read, {len(errors)} failed")
 
     # 2. LinkedIn search ----------------------------------------------------
-    li = LinkedIn(cfg["linkedin"].get("delay_seconds", 5.0))
+    li = LinkedIn(cfg["linkedin"].get("delay_seconds", 6.0))
     cards: dict = {}
     if not no_linkedin:
         last = state.get("last_linkedin_run")
@@ -193,24 +195,53 @@ def run(no_linkedin=False, no_ats=False, days=None, regions=None, recheck=True):
         reopen(r)
         return True
 
+    # Hiring volume for the market snapshot: every photonics-titled posting
+    # seen, whatever its kind (a company hiring testers is still growing).
+    hiring: dict[str, set] = {}
+
+    def count_hiring(company, key, title):
+        if flt.title.any(title) and not flt.is_recruiter(company):
+            hiring.setdefault(company, set()).add(key)
+
     # 3. match LinkedIn cards ------------------------------------------------
+    pool = list(cards.values())
+    if not no_linkedin:
+        # Cards the previous run had no time to read come back first.
+        for c in state.pop("li_deferred", []):
+            if c["li_id"] not in cards:
+                pool.append(c)
     li_new = []
-    for card in cards.values():
+    for card in pool:
         if flt.excluded(card["title"]):
             continue
+        count_hiring(card["company"], "li:" + card["li_id"], card["title"])
         rid = idx.find(card["company"], card["title"], li_id=card["li_id"])
         if rid and link_li(rid, card):
             continue
+        if flt.skip.any(card["title"]):
+            continue  # test, packaging, process...: never worth a throttled request
         if flt.title.any(card["title"]) or card["precise"]:
             li_new.append(card)
             co = card["company"]
             if not watched(companies, co) and not flt.is_recruiter(co) and flt.title.any(card["title"]):
                 report["discovered"].setdefault(co, []).append(f"{card['title']} ({card['location']})")
 
+    # Reading a posting is the slow, throttled part: read the most design-like
+    # titles first and carry the rest over to the next run.
+    def slim(c):
+        return {k: c.get(k) for k in ("li_id", "title", "company", "location", "posted", "url", "region", "precise")}
+
+    li_new.sort(key=lambda c: len(flt.design_title.hits(c["title"])) + (2 if c.get("precise") else 0), reverse=True)
+    cap = cfg["linkedin"].get("max_new_details", 50)
+    deferred = [slim(c) for c in li_new[cap:]]
+    li_new = li_new[:cap]
+
     # 4. match company postings ----------------------------------------------
     ats_new = []
     for cname, postings in feeds.items():
         for j in postings or []:
+            if j.get("region") in targets and not flt.excluded(j["title"]):
+                count_hiring(cname, f"{j['kind']}:{j['ext_id']}", j["title"])
             if not ats_relevant(j, flt, targets):
                 continue
             key = (norm_company(cname), j["ext_id"])
@@ -227,9 +258,19 @@ def run(no_linkedin=False, no_ats=False, days=None, regions=None, recheck=True):
 
     # 5. new roles: confirm LinkedIn ones on the full posting ------------------
     created = []
-    for card in li_new:
+    if li_new:
+        log(f"Reading {len(li_new)} new LinkedIn postings" + (f" ({len(deferred)} more next run)" if deferred else "") + " ...")
+    for i, card in enumerate(li_new, 1):
+        if li.gave_up:
+            deferred += [slim(c) for c in li_new[i - 1:]]
+            break
+        if i % 10 == 0:
+            log(f"  {i}/{len(li_new)} read")
         d = li.detail(card["li_id"])
-        if d is None or d.get("gone") or d.get("closed"):
+        if d is None:
+            deferred.append(slim(card))  # refused: try again next run
+            continue
+        if d.get("gone") or d.get("closed"):
             continue
         hits = flt.design.hits(d["description"] + " " + card["title"])
         if len(hits) < flt.min_hits:
@@ -279,6 +320,11 @@ def run(no_linkedin=False, no_ats=False, days=None, regions=None, recheck=True):
     # 7. bookkeeping ------------------------------------------------------------
     li_ok = not no_linkedin and not li.gave_up and \
         len(report["linkedin"].get("failed_queries", [])) <= 0.2 * max(1, report["linkedin"].get("queries", 1))
+    if deferred:
+        seen = set()
+        state["li_deferred"] = [c for c in deferred if not (c["li_id"] in seen or seen.add(c["li_id"]))]
+    report["linkedin"]["deferred"] = len(state.get("li_deferred", []))
+    report["hiring_seen"] = {co: len(keys) for co, keys in sorted(hiring.items(), key=lambda kv: -len(kv[1]))}
     report["linkedin"]["requests"] = li.requests
     report["linkedin"]["throttled"] = li.throttled
     report["linkedin"]["gave_up"] = li.gave_up
@@ -298,7 +344,9 @@ def recheck_roles(roles, companies, feeds, li, today, report, skip, no_linkedin)
             if r["id"] not in skip and r.get("status") != "closed" and r.get("tier") != "reject"
             and (r.get("user") or {}).get("state") != "not_interested"]
     log(f"Re-checking {len(todo)} listed roles ...")
-    for r in todo:
+    for n, r in enumerate(todo, 1):
+        if n % 10 == 0:
+            log(f"  {n}/{len(todo)} re-checked")
         flags = set(r.get("flags", [])) - {"not_on_company_site", "closed_on_linkedin_open_on_site",
                                             "linkedin_closed_unverified", "unchecked"}
         before = r.get("status")
