@@ -275,6 +275,35 @@ region = "CA"
 ats = "html"
 url = "https://ranovus.com/careers"
 
+[[company]]
+name = "MemStera"
+region = "NL"
+ats = "html"
+url = "https://www.memstera.com/careers"
+# no ATS found; watching the page text
+
+[[company]]
+name = "Atom Computing"
+region = "CA"
+ats = "lever"
+slug = "atomcomputing"
+# 52 postings, found via https://atom-computing.com/careers/
+
+[[company]]
+name = "PHOTON IP"
+region = "NL"
+ats = "html"
+url = "https://www.photonip.com/careers"
+# no ATS found; watching the page text
+
+[[company]]
+name = "Swave Photonics"
+region = "BE"
+ats = "lever"
+slug = "swave"
+eu = true
+# 0 postings, found via https://swave.io/careers
+
 # ---- No readable feed (JavaScript-only or blocked careers pages). Covered by
 # LinkedIn and web search: EDWATEC, Ligentec, CSEM, Lightium, Enlightra,
 # SilOriX, Sicoya, LioniX, Scintil Photonics, Aegiq, Teem Photonics, Dream
