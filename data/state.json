@@ -1,0 +1,4536 @@
+{
+ "artifact_slug": "a8bfc48e-f8ba-4e9e-819e-915fbcbb6e01",
+ "last_linkedin_run": "2026-12-19",
+ "last_notified": "2026-12-19",
+ "last_published": "2026-12-19",
+ "last_run": "2026-12-19",
+ "last_run_linkedin": true,
+ "li_deferred": [
+  {
+   "company": "Pregis Europe",
+   "li_id": "4503200259",
+   "location": "Heerlen, Limburg, Netherlands",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "NL",
+   "title": "Operations Manager Netherlands",
+   "url": "https://www.linkedin.com/jobs/view/4503200259"
+  },
+  {
+   "company": "Dentsply Sirona",
+   "li_id": "4486509536",
+   "location": "Horst, Limburg, Netherlands",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "NL",
+   "title": "Team Lead",
+   "url": "https://www.linkedin.com/jobs/view/4486509536"
+  },
+  {
+   "company": "Tent Trading",
+   "li_id": "4501382007",
+   "location": "Renswoude, Utrecht, Netherlands",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "NL",
+   "title": "Manager Operations",
+   "url": "https://www.linkedin.com/jobs/view/4501382007"
+  },
+  {
+   "company": "Helin",
+   "li_id": "4503943707",
+   "location": "Rijswijk, South Holland, Netherlands",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "NL",
+   "title": "Senior Product Manager, Helin Platform",
+   "url": "https://www.linkedin.com/jobs/view/4503943707"
+  },
+  {
+   "company": "EUCLYD",
+   "li_id": "4502356307",
+   "location": "Eindhoven Area",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "NL",
+   "title": "Senior Product Marketing Manager",
+   "url": "https://www.linkedin.com/jobs/view/4502356307"
+  },
+  {
+   "company": "Ag Leader Technology",
+   "li_id": "4502187714",
+   "location": "Heumen, Gelderland, Netherlands",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "NL",
+   "title": "Regional Manager - EMEA",
+   "url": "https://www.linkedin.com/jobs/view/4502187714"
+  },
+  {
+   "company": "OnLogic",
+   "li_id": "4478835945",
+   "location": "Oosterhout, North Brabant, Netherlands",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "NL",
+   "title": "Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4478835945"
+  },
+  {
+   "company": "Antal International",
+   "li_id": "4502643298",
+   "location": "Flemish Region, Belgium",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "BE",
+   "title": "Photonics Design Expert",
+   "url": "https://www.linkedin.com/jobs/view/4502643298"
+  },
+  {
+   "company": "imec",
+   "li_id": "4503952958",
+   "location": "Leuven, Flemish Region, Belgium",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "BE",
+   "title": "Silicon Photonics Expert – Passive Devices & Advanced Photonic Integration",
+   "url": "https://www.linkedin.com/jobs/view/4503952958"
+  },
+  {
+   "company": "microTECH Global LTD",
+   "li_id": "4365033929",
+   "location": "Ghent Metropolitan Area",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "BE",
+   "title": "Photonics Design Expert",
+   "url": "https://www.linkedin.com/jobs/view/4365033929"
+  },
+  {
+   "company": "Skylux",
+   "li_id": "4502941223",
+   "location": "Harelbeke, Flemish Region, Belgium",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "BE",
+   "title": "ICT-manager",
+   "url": "https://www.linkedin.com/jobs/view/4502941223"
+  },
+  {
+   "company": "Laboratoires Pierre Fabre",
+   "li_id": "4500146687",
+   "location": "Brussels Region, Belgium",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "BE",
+   "title": "Financial Controlling Manager",
+   "url": "https://www.linkedin.com/jobs/view/4500146687"
+  },
+  {
+   "company": "Skylux",
+   "li_id": "4502944315",
+   "location": "Harelbeke, Flemish Region, Belgium",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "BE",
+   "title": "Aankoper",
+   "url": "https://www.linkedin.com/jobs/view/4502944315"
+  },
+  {
+   "company": "Haulogy",
+   "li_id": "4502941332",
+   "location": "Nivelles, Walloon Region, Belgium",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "BE",
+   "title": "Office Manager",
+   "url": "https://www.linkedin.com/jobs/view/4502941332"
+  },
+  {
+   "company": "ELTHYC / ELTHYC licht 💡",
+   "li_id": "4501554479",
+   "location": "Vorselaar, Flemish Region, Belgium",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "BE",
+   "title": "Verkoop- en magazijnspecialist",
+   "url": "https://www.linkedin.com/jobs/view/4501554479"
+  },
+  {
+   "company": "Paulig Group",
+   "li_id": "4469314691",
+   "location": "Roeselare, Flemish Region, Belgium",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "BE",
+   "title": "Warehouse Assistant",
+   "url": "https://www.linkedin.com/jobs/view/4469314691"
+  },
+  {
+   "company": "Deltalight",
+   "li_id": "4501141538",
+   "location": "Wevelgem, Flemish Region, Belgium",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "BE",
+   "title": "Analyst SAP SD/LE",
+   "url": "https://www.linkedin.com/jobs/view/4501141538"
+  },
+  {
+   "company": "Lagom",
+   "li_id": "4502676341",
+   "location": "Roeselare, Flemish Region, Belgium",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "BE",
+   "title": "Teamleader Warehouse & Planning | Chemie",
+   "url": "https://www.linkedin.com/jobs/view/4502676341"
+  },
+  {
+   "company": "ESYLUX",
+   "li_id": "4503986007",
+   "location": "Brussels Region, Belgium",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "BE",
+   "title": "Account-Manager:in",
+   "url": "https://www.linkedin.com/jobs/view/4503986007"
+  },
+  {
+   "company": "DL Chemicals",
+   "li_id": "4501682140",
+   "location": "Brussels, Brussels Region, Belgium",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "BE",
+   "title": "Accountmanager distributie",
+   "url": "https://www.linkedin.com/jobs/view/4501682140"
+  },
+  {
+   "company": "Klüber Lubrication",
+   "li_id": "4485225453",
+   "location": "Mouscron, Walloon Region, Belgium",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "BE",
+   "title": "HR Manager Belgium (f/m/d)",
+   "url": "https://www.linkedin.com/jobs/view/4485225453"
+  },
+  {
+   "company": "Darling Ingredients",
+   "li_id": "4494665219",
+   "location": "Ghent, Flemish Region, Belgium",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "BE",
+   "title": "CSR Officer",
+   "url": "https://www.linkedin.com/jobs/view/4494665219"
+  },
+  {
+   "company": "Snappl",
+   "li_id": "4504104290",
+   "location": "Ham, Flemish Region, Belgium",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "BE",
+   "title": "Hoofd Operations",
+   "url": "https://www.linkedin.com/jobs/view/4504104290"
+  },
+  {
+   "company": "Thales",
+   "li_id": "4493223532",
+   "location": "Herstal, Walloon Region, Belgium",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "BE",
+   "title": "Chief Information Officer",
+   "url": "https://www.linkedin.com/jobs/view/4493223532"
+  },
+  {
+   "company": "Caldic",
+   "li_id": "4494207402",
+   "location": "Hemiksem, Flemish Region, Belgium",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "BE",
+   "title": "Supervisor Customer Care",
+   "url": "https://www.linkedin.com/jobs/view/4494207402"
+  },
+  {
+   "company": "Dixon & Company",
+   "li_id": "4503097721",
+   "location": "Roeselare, Flemish Region, Belgium",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "BE",
+   "title": "Logistiekmanager",
+   "url": "https://www.linkedin.com/jobs/view/4503097721"
+  },
+  {
+   "company": "Knauf",
+   "li_id": "4503955335",
+   "location": "Visé, Walloon Region, Belgium",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "BE",
+   "title": "S&OP Manager EMEA/APAC",
+   "url": "https://www.linkedin.com/jobs/view/4503955335"
+  },
+  {
+   "company": "Thélios",
+   "li_id": "4501962343",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "FR",
+   "title": "CDI DISTRIBUTION MANAGER FRANCE F/H",
+   "url": "https://www.linkedin.com/jobs/view/4501962343"
+  },
+  {
+   "company": "Pelico",
+   "li_id": "4460015807",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "FR",
+   "title": "Senior Product Manager",
+   "url": "https://www.linkedin.com/jobs/view/4460015807"
+  },
+  {
+   "company": "LYNRED",
+   "li_id": "4501193383",
+   "location": "Greater Grenoble Metropolitan Area",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "FR",
+   "title": "Manager Magasin H/F",
+   "url": "https://www.linkedin.com/jobs/view/4501193383"
+  },
+  {
+   "company": "Pall Corporation",
+   "li_id": "4476043476",
+   "location": "France",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FR",
+   "title": "Labor and Employee Relations Manager France",
+   "url": "https://www.linkedin.com/jobs/view/4476043476"
+  },
+  {
+   "company": "Thélios",
+   "li_id": "4502280311",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FR",
+   "title": "CDI AMBASSADEUR.DRICE Sud-Ouest F/H",
+   "url": "https://www.linkedin.com/jobs/view/4502280311"
+  },
+  {
+   "company": "Pall Corporation",
+   "li_id": "4476044423",
+   "location": "Bordeaux, Nouvelle-Aquitaine, France",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FR",
+   "title": "Labor and Employee Relations Manager France",
+   "url": "https://www.linkedin.com/jobs/view/4476044423"
+  },
+  {
+   "company": "TLD",
+   "li_id": "4500739564",
+   "location": "Sorigny, Centre-Val de Loire, France",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FR",
+   "title": "Directeur de site adjoint H/F",
+   "url": "https://www.linkedin.com/jobs/view/4500739564"
+  },
+  {
+   "company": "Cromology",
+   "li_id": "4496385609",
+   "location": "Limoges, Nouvelle-Aquitaine, France",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "FR",
+   "title": "Responsable de magasin H/F",
+   "url": "https://www.linkedin.com/jobs/view/4496385609"
+  },
+  {
+   "company": "Lectra",
+   "li_id": "4501571897",
+   "location": "Cestas, Nouvelle-Aquitaine, France",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "FR",
+   "title": "Responsable systèmes et outils Revenue Operations H/F",
+   "url": "https://www.linkedin.com/jobs/view/4501571897"
+  },
+  {
+   "company": "Cromology",
+   "li_id": "4495825976",
+   "location": "Niort, Nouvelle-Aquitaine, France",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "FR",
+   "title": "Responsable de magasin H/F",
+   "url": "https://www.linkedin.com/jobs/view/4495825976"
+  },
+  {
+   "company": "Greenly",
+   "li_id": "4502059435",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "FR",
+   "title": "HR & Office Manager",
+   "url": "https://www.linkedin.com/jobs/view/4502059435"
+  },
+  {
+   "company": "Alfa Laval",
+   "li_id": "4459308573",
+   "location": "Chalon-sur-Saône, Bourgogne-Franche-Comté, France",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "FR",
+   "title": "Operations Development Product Group manager (All gender)",
+   "url": "https://www.linkedin.com/jobs/view/4459308573"
+  },
+  {
+   "company": "TÜV Rheinland Group",
+   "li_id": "4501952761",
+   "location": "Limonest, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FR",
+   "title": "Assistant (e) ADV",
+   "url": "https://www.linkedin.com/jobs/view/4501952761"
+  },
+  {
+   "company": "Alfa Laval",
+   "li_id": "4459196600",
+   "location": "Nevers, Bourgogne-Franche-Comté, France",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "FR",
+   "title": "Operations Development Product Group manager (All gender)",
+   "url": "https://www.linkedin.com/jobs/view/4459196600"
+  },
+  {
+   "company": "Lynkus",
+   "li_id": "4503240149",
+   "location": "Auxerre, Bourgogne-Franche-Comté, France",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "FR",
+   "title": "Directeur Industriel (H/F)",
+   "url": "https://www.linkedin.com/jobs/view/4503240149"
+  },
+  {
+   "company": "Oligoplus",
+   "li_id": "4502474879",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FR",
+   "title": "Product Manager (Ops & Drone)",
+   "url": "https://www.linkedin.com/jobs/view/4502474879"
+  },
+  {
+   "company": "Lynkus",
+   "li_id": "4504111499",
+   "location": "Chartres, Centre-Val de Loire, France",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "FR",
+   "title": "Directeur Industriel (H/F)",
+   "url": "https://www.linkedin.com/jobs/view/4504111499"
+  },
+  {
+   "company": "EssilorLuxottica",
+   "li_id": "4487006777",
+   "location": "Ligny-en-Barrois, Grand Est, France",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "FR",
+   "title": "Chef(fe)/Responsable d'atelier surfaçage et verres spéciaux (F/M)",
+   "url": "https://www.linkedin.com/jobs/view/4487006777"
+  },
+  {
+   "company": "Phénicia Conseil",
+   "li_id": "4496871856",
+   "location": "Isère, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "FR",
+   "title": "Senior Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4496871856"
+  },
+  {
+   "company": "EcoFlow",
+   "li_id": "4501444254",
+   "location": "France",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FR",
+   "title": "Business Development Manager",
+   "url": "https://www.linkedin.com/jobs/view/4501444254"
+  },
+  {
+   "company": "Lenovo",
+   "li_id": "4501230051",
+   "location": "Rueil-Malmaison, Île-de-France, France",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "FR",
+   "title": "Motorola 4P Product Manager, France",
+   "url": "https://www.linkedin.com/jobs/view/4501230051"
+  },
+  {
+   "company": "Vulkam",
+   "li_id": "4502667631",
+   "location": "Isère, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FR",
+   "title": "Directeur Général Adjoint H/F en CDI",
+   "url": "https://www.linkedin.com/jobs/view/4502667631"
+  },
+  {
+   "company": "Salience Labs",
+   "li_id": "4502623776",
+   "location": "Oxford, England, United Kingdom",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "UK",
+   "title": "Senior Photonics Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502623776"
+  },
+  {
+   "company": "University of Cambridge",
+   "li_id": "4502116332",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "UK",
+   "title": "Research Assistant/Associate in Quantum Photonics (Fixed Term)",
+   "url": "https://www.linkedin.com/jobs/view/4502116332"
+  },
+  {
+   "company": "the LEGO Group",
+   "li_id": "4489738752",
+   "location": "London, England, United Kingdom",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "UK",
+   "title": "Principal Product Manager, Inventory & Capacity Planning",
+   "url": "https://www.linkedin.com/jobs/view/4489738752"
+  },
+  {
+   "company": "Axya",
+   "li_id": "4501721204",
+   "location": "United Kingdom",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "UK",
+   "title": "Customer Care Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4501721204"
+  },
+  {
+   "company": "BRAINBiocatalysts | Products & Solutions",
+   "li_id": "4501969664",
+   "location": "Nantgarw, Wales, United Kingdom",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "UK",
+   "title": "Business Systems Manager",
+   "url": "https://www.linkedin.com/jobs/view/4501969664"
+  },
+  {
+   "company": "Dukosi",
+   "li_id": "4502518793",
+   "location": "Edinburgh, Scotland, United Kingdom",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "UK",
+   "title": "Principal Layout Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502518793"
+  },
+  {
+   "company": "Lightning Tree",
+   "li_id": "4503998186",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "UK",
+   "title": "Electrochemist",
+   "url": "https://www.linkedin.com/jobs/view/4503998186"
+  },
+  {
+   "company": "Talentometry",
+   "li_id": "4503458342",
+   "location": "Sheffield, England, United Kingdom",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "UK",
+   "title": "Senior LabVIEW Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503458342"
+  },
+  {
+   "company": "Lithia UK",
+   "li_id": "4492000293",
+   "location": "Nottingham, England, United Kingdom",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "UK",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492000293"
+  },
+  {
+   "company": "Eddyfi Technologies",
+   "li_id": "4501999069",
+   "location": "Milton Keynes, England, United Kingdom",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "UK",
+   "title": "Principal Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501999069"
+  },
+  {
+   "company": "Emotiv Technical Recruitment",
+   "li_id": "4503212930",
+   "location": "Coventry, England, United Kingdom",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "UK",
+   "title": "Principal Thermal Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503212930"
+  },
+  {
+   "company": "Lantek",
+   "li_id": "4493626143",
+   "location": "Vitoria-Gasteiz, Basque Country, Spain",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "ES",
+   "title": "Customer Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4493626143"
+  },
+  {
+   "company": "Linde Material Handling",
+   "li_id": "4500751213",
+   "location": "Pallejà, Catalonia, Spain",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "ES",
+   "title": "Training Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4500751213"
+  },
+  {
+   "company": "HiTHIUM Energy Storage",
+   "li_id": "4503959560",
+   "location": "Spain",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "ES",
+   "title": "BESS Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4503959560"
+  },
+  {
+   "company": "Signify",
+   "li_id": "4462864416",
+   "location": "Valladolid, Castilla and Leon, Spain",
+   "posted": "2026-12-19",
+   "precise": true,
+   "region": "ES",
+   "title": "Plant Manager",
+   "url": "https://www.linkedin.com/jobs/view/4462864416"
+  },
+  {
+   "company": "Linfox",
+   "li_id": "4503032871",
+   "location": "Vic, Catalonia, Spain",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "ES",
+   "title": "PM Despatch Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4503032871"
+  },
+  {
+   "company": "lampenlicht",
+   "li_id": "4500299937",
+   "location": "Barcelona, Catalonia, Spain",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "ES",
+   "title": "Customer Advisor Dutch",
+   "url": "https://www.linkedin.com/jobs/view/4500299937"
+  },
+  {
+   "company": "Tigloo",
+   "li_id": "4503495584",
+   "location": "Pamplona, Chartered Community of Navarre, Spain",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "ES",
+   "title": "Analista Funcional / de Negocio ERP",
+   "url": "https://www.linkedin.com/jobs/view/4503495584"
+  },
+  {
+   "company": "Littelfuse",
+   "li_id": "4492632233",
+   "location": "Spain",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "ES",
+   "title": "Distribution Area Manager",
+   "url": "https://www.linkedin.com/jobs/view/4492632233"
+  },
+  {
+   "company": "Lace Lithography",
+   "li_id": "4502542796",
+   "location": "Barcelona, Catalonia, Spain",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "ES",
+   "title": "Product Manager",
+   "url": "https://www.linkedin.com/jobs/view/4502542796"
+  },
+  {
+   "company": "Leyton",
+   "li_id": "4500148189",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "ES",
+   "title": "Product Manager - ERP & CRM (Salesforce)",
+   "url": "https://www.linkedin.com/jobs/view/4500148189"
+  },
+  {
+   "company": "Linfox",
+   "li_id": "4503034841",
+   "location": "Vic, Catalonia, Spain",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "ES",
+   "title": "AM Despatch Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4503034841"
+  },
+  {
+   "company": "Liebherr Group",
+   "li_id": "4468724390",
+   "location": "Madrid, Community of Madrid, Spain",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "ES",
+   "title": "IT Operations Expert - Microsoft Dynamics CRM (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4468724390"
+  },
+  {
+   "company": "Linde Material Handling",
+   "li_id": "4438442028",
+   "location": "Pallejà, Catalonia, Spain",
+   "posted": "2026-12-13",
+   "precise": true,
+   "region": "ES",
+   "title": "Technical Regional Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4438442028"
+  },
+  {
+   "company": "Telefónica",
+   "li_id": "4503301036",
+   "location": "Madrid, Community of Madrid, Spain",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "ES",
+   "title": "Analista BI Junior",
+   "url": "https://www.linkedin.com/jobs/view/4503301036"
+  },
+  {
+   "company": "PLD Space",
+   "li_id": "4503774200",
+   "location": "Elche, Valencian Community, Spain",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "ES",
+   "title": "Workplace & ITSM Lead",
+   "url": "https://www.linkedin.com/jobs/view/4503774200"
+  },
+  {
+   "company": "Fluidra",
+   "li_id": "4494115945",
+   "location": "Sant Cugat del Vallès, Catalonia, Spain",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "ES",
+   "title": "Digital Transformation Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4494115945"
+  },
+  {
+   "company": "Liebherr Group",
+   "li_id": "4408645728",
+   "location": "Madrid, Community of Madrid, Spain",
+   "posted": "2026-12-13",
+   "precise": true,
+   "region": "ES",
+   "title": "Program Manager for S/4HANA rollouts and CRM integration (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4408645728"
+  },
+  {
+   "company": "Preply",
+   "li_id": "4495032564",
+   "location": "Barcelona, Catalonia, Spain",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "ES",
+   "title": "Compliance & Employee Relations Lead",
+   "url": "https://www.linkedin.com/jobs/view/4495032564"
+  },
+  {
+   "company": "Mitti Labs",
+   "li_id": "4503028958",
+   "location": "Barcelona, Catalonia, Spain",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "ES",
+   "title": "Business Development Manager",
+   "url": "https://www.linkedin.com/jobs/view/4503028958"
+  },
+  {
+   "company": "HARMAN International",
+   "li_id": "4499145635",
+   "location": "Aarhus, Central Denmark Region, Denmark",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "DK",
+   "title": "Mechanical Engineer - Lighting",
+   "url": "https://www.linkedin.com/jobs/view/4499145635"
+  },
+  {
+   "company": "the LEGO Group",
+   "li_id": "4502011360",
+   "location": "Billund, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "DK",
+   "title": "Executive Assistant",
+   "url": "https://www.linkedin.com/jobs/view/4502011360"
+  },
+  {
+   "company": "Hempel A/S",
+   "li_id": "4501604043",
+   "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "DK",
+   "title": "Head of People, Europe North & HQ",
+   "url": "https://www.linkedin.com/jobs/view/4501604043"
+  },
+  {
+   "company": "LEO Pharma",
+   "li_id": "4503908168",
+   "location": "Copenhagen, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "DK",
+   "title": "Payroll Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4503908168"
+  },
+  {
+   "company": "Hamamatsu Photonics A/S",
+   "li_id": "4500301910",
+   "location": "Birkerød, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "DK",
+   "title": "Warehouse Assistant",
+   "url": "https://www.linkedin.com/jobs/view/4500301910"
+  },
+  {
+   "company": "Women in Data®",
+   "li_id": "4502509223",
+   "location": "Billund Municipality, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "DK",
+   "title": "Head of Masterdata",
+   "url": "https://www.linkedin.com/jobs/view/4502509223"
+  },
+  {
+   "company": "Alfa Laval",
+   "li_id": "4503220581",
+   "location": "Aalborg, North Denmark Region, Denmark",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "DK",
+   "title": "IT Administrator",
+   "url": "https://www.linkedin.com/jobs/view/4503220581"
+  },
+  {
+   "company": "Tate & Lyle",
+   "li_id": "4502439814",
+   "location": "Lille Skensved, Region Zealand, Denmark",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "DK",
+   "title": "Shipping & Order Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4502439814"
+  },
+  {
+   "company": "Hamamatsu Photonics A/S",
+   "li_id": "4499955904",
+   "location": "Birkerød, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "DK",
+   "title": "BI Business Analyst I",
+   "url": "https://www.linkedin.com/jobs/view/4499955904"
+  },
+  {
+   "company": "Yutong Bus & Coach",
+   "li_id": "4501656549",
+   "location": "Copenhagen, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "DK",
+   "title": "海外大客户销售经理",
+   "url": "https://www.linkedin.com/jobs/view/4501656549"
+  },
+  {
+   "company": "Li Auto",
+   "li_id": "4501264933",
+   "location": "Copenhagen Metropolitan Area",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "DK",
+   "title": "Country Manager Denmark",
+   "url": "https://www.linkedin.com/jobs/view/4501264933"
+  },
+  {
+   "company": "Dan Delektron",
+   "li_id": "4503951855",
+   "location": "Børkop, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "DK",
+   "title": "Administrativ Teamleder med ansvar for regnskabsfunktionen",
+   "url": "https://www.linkedin.com/jobs/view/4503951855"
+  },
+  {
+   "company": "Dalux",
+   "li_id": "4482060637",
+   "location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "DK",
+   "title": "Payroll Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4482060637"
+  },
+  {
+   "company": "VELUX",
+   "li_id": "4503730541",
+   "location": "Østbirk, Central Denmark Region, Denmark",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "DK",
+   "title": "Strategic Category Manager",
+   "url": "https://www.linkedin.com/jobs/view/4503730541"
+  },
+  {
+   "company": "Women in Data®",
+   "li_id": "4502092969",
+   "location": "Copenhagen Metropolitan Area",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "DK",
+   "title": "Senior Manager, Commercial & Business Analytics",
+   "url": "https://www.linkedin.com/jobs/view/4502092969"
+  },
+  {
+   "company": "Hisense Nordics",
+   "li_id": "4502669122",
+   "location": "Taastrup, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "DK",
+   "title": "Technical Supporter",
+   "url": "https://www.linkedin.com/jobs/view/4502669122"
+  },
+  {
+   "company": "LEMAN",
+   "li_id": "4502010304",
+   "location": "Fredericia, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "DK",
+   "title": "Customs Compliance Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4502010304"
+  },
+  {
+   "company": "Sonova Group",
+   "li_id": "4503983615",
+   "location": "Middelfart, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "DK",
+   "title": "Customer Care Specialist, ITE",
+   "url": "https://www.linkedin.com/jobs/view/4503983615"
+  },
+  {
+   "company": "Lyreco Danmark",
+   "li_id": "4503994184",
+   "location": "Roskilde, Region Zealand, Denmark",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "DK",
+   "title": "Lagermedarbejder søges til Dispatch sorteringsteam",
+   "url": "https://www.linkedin.com/jobs/view/4503994184"
+  },
+  {
+   "company": "Muehlhan Wind Service",
+   "li_id": "4502996607",
+   "location": "Fredericia, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "DK",
+   "title": "ERP Manager",
+   "url": "https://www.linkedin.com/jobs/view/4502996607"
+  },
+  {
+   "company": "Northlab Photonics AB",
+   "li_id": "4501978268",
+   "location": "Nacka, Stockholm County, Sweden",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "SE",
+   "title": "Senior Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501978268"
+  },
+  {
+   "company": "Chalmers University of Technology",
+   "li_id": "4502134060",
+   "location": "Gothenburg, Västra Götaland County, Sweden",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "SE",
+   "title": "Assistant Professor in Integrated Electronics Design",
+   "url": "https://www.linkedin.com/jobs/view/4502134060"
+  },
+  {
+   "company": "Northlab Photonics AB",
+   "li_id": "4501979198",
+   "location": "Nacka, Stockholm County, Sweden",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "SE",
+   "title": "Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501979198"
+  },
+  {
+   "company": "Sulzer",
+   "li_id": "4501228507",
+   "location": "Mariestad, Västra Götaland County, Sweden",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "SE",
+   "title": "Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4501228507"
+  },
+  {
+   "company": "Alfa Laval",
+   "li_id": "4503738129",
+   "location": "Lund, Skåne County, Sweden",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "SE",
+   "title": "Order Handler",
+   "url": "https://www.linkedin.com/jobs/view/4503738129"
+  },
+  {
+   "company": "Caldic",
+   "li_id": "4491145645",
+   "location": "Malmo, Skåne County, Sweden",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "SE",
+   "title": "Customer Care",
+   "url": "https://www.linkedin.com/jobs/view/4491145645"
+  },
+  {
+   "company": "TSI Nordic",
+   "li_id": "4463825058",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "SE",
+   "title": "Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4463825058"
+  },
+  {
+   "company": "Alfa Laval",
+   "li_id": "4503721821",
+   "location": "Skogstorp, Södermanland County, Sweden",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "SE",
+   "title": "Team Manager Planning",
+   "url": "https://www.linkedin.com/jobs/view/4503721821"
+  },
+  {
+   "company": "Linde Material Handling",
+   "li_id": "4502551126",
+   "location": "Örnsköldsviks kommun, Västernorrland County, Sweden",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "SE",
+   "title": "Regional försäljningschef",
+   "url": "https://www.linkedin.com/jobs/view/4502551126"
+  },
+  {
+   "company": "Triolab Sverige",
+   "li_id": "4501756901",
+   "location": "Gothenburg, Västra Götaland County, Sweden",
+   "posted": "2026-12-13",
+   "precise": true,
+   "region": "SE",
+   "title": "Kundtjänst & Logistik",
+   "url": "https://www.linkedin.com/jobs/view/4501756901"
+  },
+  {
+   "company": "Logent",
+   "li_id": "4502997494",
+   "location": "Töcksfors, Värmland County, Sweden",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "SE",
+   "title": "Tulladministratör till Logent Customs AB",
+   "url": "https://www.linkedin.com/jobs/view/4502997494"
+  },
+  {
+   "company": "Dentsply Sirona",
+   "li_id": "4494042094",
+   "location": "Mölndal, Västra Götaland County, Sweden",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "SE",
+   "title": "Accounting Responsible",
+   "url": "https://www.linkedin.com/jobs/view/4494042094"
+  },
+  {
+   "company": "Another Snus Factory",
+   "li_id": "4502524048",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "SE",
+   "title": "Export & Product Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4502524048"
+  },
+  {
+   "company": "Thales",
+   "li_id": "4504321572",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-19",
+   "precise": true,
+   "region": "SE",
+   "title": "Deal Desk Operations Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4504321572"
+  },
+  {
+   "company": "Voky",
+   "li_id": "4500523109",
+   "location": "Linköping, Östergötland County, Sweden",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "SE",
+   "title": "Kundtjänstmedarbetare till Voky och Nordic Souvenir",
+   "url": "https://www.linkedin.com/jobs/view/4500523109"
+  },
+  {
+   "company": "Lumion",
+   "li_id": "4499153467",
+   "location": "Gothenburg, Västra Götaland County, Sweden",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "SE",
+   "title": "Ekonom - Redovisning och kundsupport",
+   "url": "https://www.linkedin.com/jobs/view/4499153467"
+  },
+  {
+   "company": "Kalmar",
+   "li_id": "4502944029",
+   "location": "Ljungby, Kronoberg County, Sweden",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "SE",
+   "title": "Lageroperatör",
+   "url": "https://www.linkedin.com/jobs/view/4502944029"
+  },
+  {
+   "company": "Lyten",
+   "li_id": "4502972602",
+   "location": "Skellefteå, Västerbotten County, Sweden",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "SE",
+   "title": "Automation Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502972602"
+  },
+  {
+   "company": "Toyota Material Handling Europe",
+   "li_id": "4503079813",
+   "location": "Mjölby, Östergötland County, Sweden",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "SE",
+   "title": "Parts Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4503079813"
+  },
+  {
+   "company": "Axiell Group",
+   "li_id": "4490888782",
+   "location": "Lund, Skåne County, Sweden",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "SE",
+   "title": "Global Product Marketing Manager",
+   "url": "https://www.linkedin.com/jobs/view/4490888782"
+  },
+  {
+   "company": "Kliva",
+   "li_id": "4499159847",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "SE",
+   "title": "Office Manager & Marketing Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4499159847"
+  },
+  {
+   "company": "Lace Lithography",
+   "li_id": "4499858108",
+   "location": "Bergen, Vestland, Norway",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "NO",
+   "title": "Jr. Hardware Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499858108"
+  },
+  {
+   "company": "Lace Lithography",
+   "li_id": "4480053575",
+   "location": "Bergen, Vestland, Norway",
+   "posted": "2026-12-19",
+   "precise": true,
+   "region": "NO",
+   "title": "Senior Experimental Physicist",
+   "url": "https://www.linkedin.com/jobs/view/4480053575"
+  },
+  {
+   "company": "Carbon Limits AS",
+   "li_id": "4502357354",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "NO",
+   "title": "Head of Operations",
+   "url": "https://www.linkedin.com/jobs/view/4502357354"
+  },
+  {
+   "company": "Yutong Bus & Coach",
+   "li_id": "4501663133",
+   "location": "Oslo, Norway",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "NO",
+   "title": "海外大客户销售经理",
+   "url": "https://www.linkedin.com/jobs/view/4501663133"
+  },
+  {
+   "company": "Lindab Norge",
+   "li_id": "4501238593",
+   "location": "Sandnes, Rogaland, Norway",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "NO",
+   "title": "Lagermedarbeider",
+   "url": "https://www.linkedin.com/jobs/view/4501238593"
+  },
+  {
+   "company": "Dell Technologies",
+   "li_id": "4502356286",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "NO",
+   "title": "Principal Engineer - DSE Product Services team",
+   "url": "https://www.linkedin.com/jobs/view/4502356286"
+  },
+  {
+   "company": "Odfjell Drilling",
+   "li_id": "4502932099",
+   "location": "Bergen, Vestland, Norway",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "NO",
+   "title": "Treasury Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4502932099"
+  },
+  {
+   "company": "Lyse",
+   "li_id": "4503735591",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "NO",
+   "title": "Utvikler",
+   "url": "https://www.linkedin.com/jobs/view/4503735591"
+  },
+  {
+   "company": "Miele",
+   "li_id": "4500147458",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "NO",
+   "title": "Agent Customer Operations Professional",
+   "url": "https://www.linkedin.com/jobs/view/4500147458"
+  },
+  {
+   "company": "Telenor",
+   "li_id": "4500778179",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "NO",
+   "title": "Compliance Manager",
+   "url": "https://www.linkedin.com/jobs/view/4500778179"
+  },
+  {
+   "company": "Lenovo",
+   "li_id": "4494720488",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "NO",
+   "title": "Senior Account Executive – Strategic Acquisition",
+   "url": "https://www.linkedin.com/jobs/view/4494720488"
+  },
+  {
+   "company": "Yara International",
+   "li_id": "4501242582",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "NO",
+   "title": "IP Administrator",
+   "url": "https://www.linkedin.com/jobs/view/4501242582"
+  },
+  {
+   "company": "Eidsiva",
+   "li_id": "4503723442",
+   "location": "Hamar, Innlandet, Norway",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "NO",
+   "title": "Leder Peak Shaper",
+   "url": "https://www.linkedin.com/jobs/view/4503723442"
+  },
+  {
+   "company": "Lyse",
+   "li_id": "4503987178",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "NO",
+   "title": "Teamleder Infrastruktur Kjerne",
+   "url": "https://www.linkedin.com/jobs/view/4503987178"
+  },
+  {
+   "company": "Odfjell Technology",
+   "li_id": "4500721428",
+   "location": "Bergen, Vestland, Norway",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "NO",
+   "title": "System Specialist SCM",
+   "url": "https://www.linkedin.com/jobs/view/4500721428"
+  },
+  {
+   "company": "LEMAN",
+   "li_id": "4502544541",
+   "location": "Vestby, Viken, Norway",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "NO",
+   "title": "Team Leader, Road",
+   "url": "https://www.linkedin.com/jobs/view/4502544541"
+  },
+  {
+   "company": "Miele",
+   "li_id": "4500937121",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-13",
+   "precise": true,
+   "region": "NO",
+   "title": "Lead Training Manager, Nordics",
+   "url": "https://www.linkedin.com/jobs/view/4500937121"
+  },
+  {
+   "company": "ice Norge",
+   "li_id": "4503728782",
+   "location": "Norway",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "NO",
+   "title": "Butikksjef Sandvika",
+   "url": "https://www.linkedin.com/jobs/view/4503728782"
+  },
+  {
+   "company": "Xylem",
+   "li_id": "4503993365",
+   "location": "Bergen, Vestland, Norway",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "NO",
+   "title": "Prosjektleder",
+   "url": "https://www.linkedin.com/jobs/view/4503993365"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4483471720",
+   "location": "Oulu, North Ostrobothnia, Finland",
+   "posted": "2026-12-13",
+   "precise": true,
+   "region": "FI",
+   "title": "Patent Specialist/Counsel",
+   "url": "https://www.linkedin.com/jobs/view/4483471720"
+  },
+  {
+   "company": "Bosch Nordic",
+   "li_id": "4503054602",
+   "location": "Espoo, Uusimaa, Finland",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "FI",
+   "title": "Wafer Technology Development Engineer – MEMS or Integrated Photonics",
+   "url": "https://www.linkedin.com/jobs/view/4503054602"
+  },
+  {
+   "company": "Hyperion Robotics",
+   "li_id": "4459800696",
+   "location": "Espoo, Uusimaa, Finland",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FI",
+   "title": "(Lead) Automation Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4459800696"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4483485168",
+   "location": "Tampere, Pirkanmaa, Finland",
+   "posted": "2026-12-13",
+   "precise": true,
+   "region": "FI",
+   "title": "Patent Specialist/Counsel",
+   "url": "https://www.linkedin.com/jobs/view/4483485168"
+  },
+  {
+   "company": "TikTok",
+   "li_id": "4502481212",
+   "location": "Kouvola, Kymenlaakso, Finland",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FI",
+   "title": "Asset Manager - Finland",
+   "url": "https://www.linkedin.com/jobs/view/4502481212"
+  },
+  {
+   "company": "GF Lab Oy / Dick Johnson",
+   "li_id": "4499997056",
+   "location": "Pirkkala, Pirkanmaa, Finland",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "FI",
+   "title": "Talousassistentti",
+   "url": "https://www.linkedin.com/jobs/view/4499997056"
+  },
+  {
+   "company": "Sine Engineering",
+   "li_id": "4503055380",
+   "location": "Tampere, Pirkanmaa, Finland",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "FI",
+   "title": "Office Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4503055380"
+  },
+  {
+   "company": "Danfoss",
+   "li_id": "4494633011",
+   "location": "Vaasa, Ostrobothnia, Finland",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "FI",
+   "title": "Systems Engineer S/C Technology",
+   "url": "https://www.linkedin.com/jobs/view/4494633011"
+  },
+  {
+   "company": "Dell Technologies",
+   "li_id": "4501250964",
+   "location": "Helsinki, Uusimaa, Finland",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FI",
+   "title": "Principal Engineer - DSE Product Services team",
+   "url": "https://www.linkedin.com/jobs/view/4501250964"
+  },
+  {
+   "company": "LUVE",
+   "li_id": "4501682734",
+   "location": "Vantaa, Uusimaa, Finland",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FI",
+   "title": "Työnjohtaja",
+   "url": "https://www.linkedin.com/jobs/view/4501682734"
+  },
+  {
+   "company": "Kalmar",
+   "li_id": "4502930524",
+   "location": "Tampere, Pirkanmaa, Finland",
+   "posted": "2026-12-19",
+   "precise": true,
+   "region": "FI",
+   "title": "Technical Product Owner",
+   "url": "https://www.linkedin.com/jobs/view/4502930524"
+  },
+  {
+   "company": "IFF",
+   "li_id": "4503230295",
+   "location": "Kotka, Kymenlaakso, Finland",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "FI",
+   "title": "Kesätyöntekijöitä Kotkaan, pakkaamon ja logistiikan tehtävät",
+   "url": "https://www.linkedin.com/jobs/view/4503230295"
+  },
+  {
+   "company": "Telia",
+   "li_id": "4503735342",
+   "location": "Helsinki, Uusimaa, Finland",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FI",
+   "title": "Head of Brand & Creative",
+   "url": "https://www.linkedin.com/jobs/view/4503735342"
+  },
+  {
+   "company": "Danfoss",
+   "li_id": "4503967998",
+   "location": "Vaasa, Ostrobothnia, Finland",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "FI",
+   "title": "Supplier Operations Manager (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4503967998"
+  },
+  {
+   "company": "John Deere",
+   "li_id": "4501417978",
+   "location": "Jämsä sub-region, Central Finland, Finland",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FI",
+   "title": "HR Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4501417978"
+  },
+  {
+   "company": "Distance Technologies",
+   "li_id": "4502700205",
+   "location": "Helsinki, Uusimaa, Finland",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "FI",
+   "title": "Office Assistant",
+   "url": "https://www.linkedin.com/jobs/view/4502700205"
+  },
+  {
+   "company": "LotusWorks",
+   "li_id": "4501957355",
+   "location": "Kirkkonummi, Uusimaa, Finland",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "FI",
+   "title": "Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4501957355"
+  },
+  {
+   "company": "Logisnext Europe Oy",
+   "li_id": "4503461265",
+   "location": "Järvenpää, Uusimaa, Finland",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FI",
+   "title": "Onboard Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503461265"
+  },
+  {
+   "company": "Elisa",
+   "li_id": "4500193103",
+   "location": "Tampere, Pirkanmaa, Finland",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "FI",
+   "title": "Myymälämyyjä (Tampere)",
+   "url": "https://www.linkedin.com/jobs/view/4500193103"
+  },
+  {
+   "company": "ELIXIA Finland",
+   "li_id": "4498150702",
+   "location": "Helsinki, Uusimaa, Finland",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "FI",
+   "title": "People & Attract Partner",
+   "url": "https://www.linkedin.com/jobs/view/4498150702"
+  },
+  {
+   "company": "UniqAir Oy",
+   "li_id": "4501649662",
+   "location": "Lappeenranta, South Karelia, Finland",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "FI",
+   "title": "Myyntijohtaja",
+   "url": "https://www.linkedin.com/jobs/view/4501649662"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4502569631",
+   "location": "Kanata, Ontario, Canada",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "CA",
+   "title": "Silicon Photonics PIC Architect",
+   "url": "https://www.linkedin.com/jobs/view/4502569631"
+  },
+  {
+   "company": "Lumentum",
+   "li_id": "4502025158",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "CA",
+   "title": "Senior Design and Layout Engineer — InP Optical Devices",
+   "url": "https://www.linkedin.com/jobs/view/4502025158"
+  },
+  {
+   "company": "SBQuantum",
+   "li_id": "4502240191",
+   "location": "Sherbrooke, Quebec, Canada",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "CA",
+   "title": "Optical Designer",
+   "url": "https://www.linkedin.com/jobs/view/4502240191"
+  },
+  {
+   "company": "Luminaire Authentik",
+   "li_id": "4502188287",
+   "location": "Cowansville, Quebec, Canada",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "CA",
+   "title": "Directeur(trice) des opérations",
+   "url": "https://www.linkedin.com/jobs/view/4502188287"
+  },
+  {
+   "company": "Linamar Corporation",
+   "li_id": "4486509409",
+   "location": "Guelph, Ontario, Canada",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "CA",
+   "title": "System Analyst, Intermediate",
+   "url": "https://www.linkedin.com/jobs/view/4486509409"
+  },
+  {
+   "company": "IKO North America",
+   "li_id": "4498308254",
+   "location": "Mississauga, Ontario, Canada",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "CA",
+   "title": "Business System Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4498308254"
+  },
+  {
+   "company": "IKO North America",
+   "li_id": "4399035969",
+   "location": "Mississauga, Ontario, Canada",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "CA",
+   "title": "Business Systems Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4399035969"
+  },
+  {
+   "company": "Lumen",
+   "li_id": "4502422622",
+   "location": "Joliette, Quebec, Canada",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "CA",
+   "title": "Vendeur interne",
+   "url": "https://www.linkedin.com/jobs/view/4502422622"
+  },
+  {
+   "company": "Phoenix Glass Inc",
+   "li_id": "4499762869",
+   "location": "Delta, British Columbia, Canada",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "CA",
+   "title": "Office Administrator",
+   "url": "https://www.linkedin.com/jobs/view/4499762869"
+  },
+  {
+   "company": "Techmation Electric & Controls Ltd.",
+   "li_id": "4503944026",
+   "location": "Lloydminster, Alberta, Canada",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "CA",
+   "title": "Office Administrator",
+   "url": "https://www.linkedin.com/jobs/view/4503944026"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4499197996",
+   "location": "Kanata, Ontario, Canada",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "CA",
+   "title": "Customer Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4499197996"
+  },
+  {
+   "company": "EFS-plastics Inc.",
+   "li_id": "4503283536",
+   "location": "Listowel, Ontario, Canada",
+   "posted": "2026-12-16",
+   "precise": true,
+   "region": "CA",
+   "title": "Shift Lead",
+   "url": "https://www.linkedin.com/jobs/view/4503283536"
+  },
+  {
+   "company": "lululemon",
+   "li_id": "4483917018",
+   "location": "Vancouver, British Columbia, Canada",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "CA",
+   "title": "Tax Technology Analyst, e- Invoicing",
+   "url": "https://www.linkedin.com/jobs/view/4483917018"
+  },
+  {
+   "company": "Powertech Labs Inc.",
+   "li_id": "4501184850",
+   "location": "Surrey, British Columbia, Canada",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "CA",
+   "title": "Admin Clerk 3",
+   "url": "https://www.linkedin.com/jobs/view/4501184850"
+  },
+  {
+   "company": "LITE - Industrial Lab for Energy Transition",
+   "li_id": "4504141351",
+   "location": "Montreal, Quebec, Canada",
+   "posted": "2026-12-18",
+   "precise": true,
+   "region": "CA",
+   "title": "Chef des opérations / COO",
+   "url": "https://www.linkedin.com/jobs/view/4504141351"
+  },
+  {
+   "company": "TI Automotive",
+   "li_id": "4440591357",
+   "location": "Windsor, Ontario, Canada",
+   "posted": "2026-12-12",
+   "precise": true,
+   "region": "CA",
+   "title": "Surface Modeler",
+   "url": "https://www.linkedin.com/jobs/view/4440591357"
+  },
+  {
+   "company": "TRIGO",
+   "li_id": "4502687415",
+   "location": "Windsor, Ontario, Canada",
+   "posted": "2026-12-15",
+   "precise": true,
+   "region": "CA",
+   "title": "Operational System Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4502687415"
+  },
+  {
+   "company": "Labsurface",
+   "li_id": "4500187506",
+   "location": "Mascouche, Quebec, Canada",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "CA",
+   "title": "Spécialiste en spectrophotomètre et colorimétrie",
+   "url": "https://www.linkedin.com/jobs/view/4500187506"
+  },
+  {
+   "company": "TechMind RPO",
+   "li_id": "4502480781",
+   "location": "Canada",
+   "posted": "2026-12-17",
+   "precise": true,
+   "region": "CA",
+   "title": "General Counsel (Wind Energy)",
+   "url": "https://www.linkedin.com/jobs/view/4502480781"
+  },
+  {
+   "company": "TI Automotive",
+   "li_id": "4441268966",
+   "location": "Windsor, Ontario, Canada",
+   "posted": "2026-12-13",
+   "precise": true,
+   "region": "CA",
+   "title": "Mold Making Leader, Tooling",
+   "url": "https://www.linkedin.com/jobs/view/4441268966"
+  },
+  {
+   "company": "Teledyne MEMS",
+   "li_id": "4498790787",
+   "location": "Bromont, Quebec, Canada",
+   "posted": "2026-12-14",
+   "precise": true,
+   "region": "CA",
+   "title": "Ingénieur/Scientifique photochimie- Amélioration de la défectivité",
+   "url": "https://www.linkedin.com/jobs/view/4498790787"
+  },
+  {
+   "company": "LG Electronics",
+   "li_id": "4493413168",
+   "location": "Eschborn, Hesse, Germany",
+   "posted": "2026-11-25",
+   "precise": true,
+   "region": "DE",
+   "title": "Europe Signage Product Lead - Information Display Europe (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4493413168"
+  },
+  {
+   "company": "Logatik GmbH",
+   "li_id": "4494578816",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "DE",
+   "title": "Forward Deployed Engineer (m/w/d) - Warehouse",
+   "url": "https://www.linkedin.com/jobs/view/4494578816"
+  },
+  {
+   "company": "Thalia Bücher GmbH",
+   "li_id": "4500443520",
+   "location": "Hagen, North Rhine-Westphalia, Germany",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "DE",
+   "title": "Softwareentwickler SAP FI (m/w/d)",
+   "url": "https://www.linkedin.com/jobs/view/4500443520"
+  },
+  {
+   "company": "ELMI Power",
+   "li_id": "4496160886",
+   "location": "Berlin, Berlin, Germany",
+   "posted": "2026-12-05",
+   "precise": true,
+   "region": "DE",
+   "title": "Head of Software Engineering (m/w/d) for ELMI AI Plattform",
+   "url": "https://www.linkedin.com/jobs/view/4496160886"
+  },
+  {
+   "company": "LG Chem Europe GmbH",
+   "li_id": "4486148439",
+   "location": "Frankfurt am Main, Hesse, Germany",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "DE",
+   "title": "Lab Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4486148439"
+  },
+  {
+   "company": "LG Chem Europe GmbH",
+   "li_id": "4486161089",
+   "location": "Frankfurt am Main, Hesse, Germany",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "DE",
+   "title": "Customer Solution Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4486161089"
+  },
+  {
+   "company": "Excelitas Technologies Corp.",
+   "li_id": "4486365658",
+   "location": "Germany",
+   "posted": "2026-11-25",
+   "precise": true,
+   "region": "DE",
+   "title": "Warehouse Manager (f/m/d)",
+   "url": "https://www.linkedin.com/jobs/view/4486365658"
+  },
+  {
+   "company": "Air Liquide",
+   "li_id": "4500479652",
+   "location": "Krefeld, North Rhine-Westphalia, Germany",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "DE",
+   "title": "Business Developer - Elektronikbranche (m/w/d)",
+   "url": "https://www.linkedin.com/jobs/view/4500479652"
+  },
+  {
+   "company": "Leica Microsystems",
+   "li_id": "4489519948",
+   "location": "Wetzlar, Hesse, Germany",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "DE",
+   "title": "Senior Manager Optikproduktion (w/m/d)",
+   "url": "https://www.linkedin.com/jobs/view/4489519948"
+  },
+  {
+   "company": "Owen Daniels",
+   "li_id": "4499835208",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "DE",
+   "title": "Patent Attorney",
+   "url": "https://www.linkedin.com/jobs/view/4499835208"
+  },
+  {
+   "company": "Luminovo",
+   "li_id": "4495871804",
+   "location": "Berlin, Berlin, Germany",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "DE",
+   "title": "Forward Deployed Engineer | ERP Integrations (d/f/m)",
+   "url": "https://www.linkedin.com/jobs/view/4495871804"
+  },
+  {
+   "company": "X-FAB MEMS Foundry Itzehoe.",
+   "li_id": "4495112401",
+   "location": "Itzehoe, Schleswig-Holstein, Germany",
+   "posted": "2026-12-02",
+   "precise": true,
+   "region": "DE",
+   "title": "Standortassistenz (m/w/d)",
+   "url": "https://www.linkedin.com/jobs/view/4495112401"
+  },
+  {
+   "company": "KALORIMETA GmbH",
+   "li_id": "4497910080",
+   "location": "Hamburg, Hamburg, Germany",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "DE",
+   "title": "Analytics Engineer (w/m/d) MS Fabric & dbt.",
+   "url": "https://www.linkedin.com/jobs/view/4497910080"
+  },
+  {
+   "company": "Dutch Lighting Innovations",
+   "li_id": "4496092542",
+   "location": "Aalsmeer, North Holland, Netherlands",
+   "posted": "2026-11-29",
+   "precise": true,
+   "region": "NL",
+   "title": "Optisch technicus",
+   "url": "https://www.linkedin.com/jobs/view/4496092542"
+  },
+  {
+   "company": "Lenovo",
+   "li_id": "4488609206",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "posted": "2026-12-02",
+   "precise": true,
+   "region": "NL",
+   "title": "Export Compliance and Licensing Manager II, Europe and META",
+   "url": "https://www.linkedin.com/jobs/view/4488609206"
+  },
+  {
+   "company": "Lightronics B.V.",
+   "li_id": "4496318602",
+   "location": "Utrecht, Netherlands",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "NL",
+   "title": "Accountmanager",
+   "url": "https://www.linkedin.com/jobs/view/4496318602"
+  },
+  {
+   "company": "Kelvion",
+   "li_id": "4498374078",
+   "location": "Doetinchem, Gelderland, Netherlands",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "NL",
+   "title": "Manager Order Management (m/w/d)",
+   "url": "https://www.linkedin.com/jobs/view/4498374078"
+  },
+  {
+   "company": "Helin",
+   "li_id": "4499135559",
+   "location": "Rijswijk, South Holland, Netherlands",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "NL",
+   "title": "Senior Product Manager",
+   "url": "https://www.linkedin.com/jobs/view/4499135559"
+  },
+  {
+   "company": "ASML",
+   "li_id": "4499466867",
+   "location": "Veldhoven, North Brabant, Netherlands",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "NL",
+   "title": "Data Analyst & Business Intelligence – Early Career Position",
+   "url": "https://www.linkedin.com/jobs/view/4499466867"
+  },
+  {
+   "company": "Tate & Lyle",
+   "li_id": "4495990516",
+   "location": "Koog aan de Zaan, North Holland, Netherlands",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "NL",
+   "title": "Document beheerder",
+   "url": "https://www.linkedin.com/jobs/view/4495990516"
+  },
+  {
+   "company": "DYKA Nederland",
+   "li_id": "4495096129",
+   "location": "Steenwijk, Overijssel, Netherlands",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "NL",
+   "title": "Regiomanager",
+   "url": "https://www.linkedin.com/jobs/view/4495096129"
+  },
+  {
+   "company": "Electrolux Group",
+   "li_id": "4490756672",
+   "location": "Alphen aan den Rijn, South Holland, Netherlands",
+   "posted": "2026-12-05",
+   "precise": true,
+   "region": "NL",
+   "title": "Resource planner Benelux",
+   "url": "https://www.linkedin.com/jobs/view/4490756672"
+  },
+  {
+   "company": "prado",
+   "li_id": "4498731070",
+   "location": "Veurne, Flemish Region, Belgium",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "BE",
+   "title": "material planner (Gent or Veurne)",
+   "url": "https://www.linkedin.com/jobs/view/4498731070"
+  },
+  {
+   "company": "Phished",
+   "li_id": "4487578543",
+   "location": "Leuven, Flemish Region, Belgium",
+   "posted": "2026-12-02",
+   "precise": true,
+   "region": "BE",
+   "title": "Chief People Officer",
+   "url": "https://www.linkedin.com/jobs/view/4487578543"
+  },
+  {
+   "company": "Deltalight North America",
+   "li_id": "4491726993",
+   "location": "Wevelgem, Flemish Region, Belgium",
+   "posted": "2026-11-17",
+   "precise": true,
+   "region": "BE",
+   "title": "SAP Analyst SD/LE",
+   "url": "https://www.linkedin.com/jobs/view/4491726993"
+  },
+  {
+   "company": "Roland Europe Group",
+   "li_id": "4497347295",
+   "location": "Geel, Flemish Region, Belgium",
+   "posted": "2026-12-03",
+   "precise": true,
+   "region": "BE",
+   "title": "Customs Manager",
+   "url": "https://www.linkedin.com/jobs/view/4497347295"
+  },
+  {
+   "company": "Honda Motor Europe Logistics NV",
+   "li_id": "4481429622",
+   "location": "Ghent, Flemish Region, Belgium",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "BE",
+   "title": "Operations Manager - GENT",
+   "url": "https://www.linkedin.com/jobs/view/4481429622"
+  },
+  {
+   "company": "Electrolux Group",
+   "li_id": "4490758566",
+   "location": "Brussels, Brussels Region, Belgium",
+   "posted": "2026-12-05",
+   "precise": true,
+   "region": "BE",
+   "title": "Resource planner Benelux",
+   "url": "https://www.linkedin.com/jobs/view/4490758566"
+  },
+  {
+   "company": "Bertin Technologies",
+   "li_id": "4495927583",
+   "location": "Aix-en-Provence, Provence-Alpes-Côte d'Azur, France",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "FR",
+   "title": "Senior optical designer - Scientific instrument architect",
+   "url": "https://www.linkedin.com/jobs/view/4495927583"
+  },
+  {
+   "company": "Bertin Technologies",
+   "li_id": "4495035622",
+   "location": "Aix-en-Provence, Provence-Alpes-Côte d'Azur, France",
+   "posted": "2026-11-26",
+   "precise": false,
+   "region": "FR",
+   "title": "Senior optical designer / Scientific instrument architect",
+   "url": "https://www.linkedin.com/jobs/view/4495035622"
+  },
+  {
+   "company": "Lamipak",
+   "li_id": "4484531233",
+   "location": "France",
+   "posted": "2026-11-26",
+   "precise": true,
+   "region": "FR",
+   "title": "Country Manager",
+   "url": "https://www.linkedin.com/jobs/view/4484531233"
+  },
+  {
+   "company": "DIGILAMP LED",
+   "li_id": "4499842667",
+   "location": "Aubervilliers, Île-de-France, France",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "FR",
+   "title": "销售",
+   "url": "https://www.linkedin.com/jobs/view/4499842667"
+  },
+  {
+   "company": "Air Liquide",
+   "li_id": "4499273993",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "FR",
+   "title": "Digital Learning & UX Lead",
+   "url": "https://www.linkedin.com/jobs/view/4499273993"
+  },
+  {
+   "company": "Tandem - Les Deeptech",
+   "li_id": "4496043247",
+   "location": "Saclay, Île-de-France, France",
+   "posted": "2026-11-28",
+   "precise": true,
+   "region": "FR",
+   "title": "COO associé(e), startup greentech",
+   "url": "https://www.linkedin.com/jobs/view/4496043247"
+  },
+  {
+   "company": "LUMIBIRD : the specialist in laser technologies",
+   "li_id": "4492080705",
+   "location": "Cournon-d’Auvergne, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-11-18",
+   "precise": true,
+   "region": "FR",
+   "title": "Responsable formations techniques",
+   "url": "https://www.linkedin.com/jobs/view/4492080705"
+  },
+  {
+   "company": "TechnipFMC",
+   "li_id": "4498547899",
+   "location": "Le Trait, Normandy, France",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "FR",
+   "title": "Ingénieur.e Matériaux non-métalliques",
+   "url": "https://www.linkedin.com/jobs/view/4498547899"
+  },
+  {
+   "company": "Dellen",
+   "li_id": "4494832758",
+   "location": "Rive-de-Gier, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "FR",
+   "title": "DEVELOPPEUR LOGICIEL",
+   "url": "https://www.linkedin.com/jobs/view/4494832758"
+  },
+  {
+   "company": "Zumtobel Group",
+   "li_id": "4496599690",
+   "location": "Les Andelys, Normandy, France",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "FR",
+   "title": "Senior Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4496599690"
+  },
+  {
+   "company": "DiliTrust",
+   "li_id": "4468657590",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-11-22",
+   "precise": true,
+   "region": "FR",
+   "title": "Ingénieur Logiciel Senior",
+   "url": "https://www.linkedin.com/jobs/view/4468657590"
+  },
+  {
+   "company": "Laboratoires Pierre Fabre",
+   "li_id": "4491388198",
+   "location": "Toulouse, Occitanie, France",
+   "posted": "2026-11-19",
+   "precise": true,
+   "region": "FR",
+   "title": "Senior Computational Chemist, Platform Development- F/M",
+   "url": "https://www.linkedin.com/jobs/view/4491388198"
+  },
+  {
+   "company": "Pelico",
+   "li_id": "4460019773",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-11-26",
+   "precise": true,
+   "region": "FR",
+   "title": "Tech Lead - Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4460019773"
+  },
+  {
+   "company": "Fonroche Lighting France",
+   "li_id": "4497341455",
+   "location": "Sainte-Colombe-en-Bruilhois, Nouvelle-Aquitaine, France",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "FR",
+   "title": "Responsable Système Electronique H/F",
+   "url": "https://www.linkedin.com/jobs/view/4497341455"
+  },
+  {
+   "company": "HyLight",
+   "li_id": "4498124075",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-03",
+   "precise": true,
+   "region": "FR",
+   "title": "Country Manager Germany",
+   "url": "https://www.linkedin.com/jobs/view/4498124075"
+  },
+  {
+   "company": "PYXALIS",
+   "li_id": "4500277430",
+   "location": "Moirans, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "FR",
+   "title": "Business Developer expérimenté.e",
+   "url": "https://www.linkedin.com/jobs/view/4500277430"
+  },
+  {
+   "company": "Lectra",
+   "li_id": "4491605912",
+   "location": "Cestas, Nouvelle-Aquitaine, France",
+   "posted": "2026-11-19",
+   "precise": true,
+   "region": "FR",
+   "title": "Ingénieur data H/F",
+   "url": "https://www.linkedin.com/jobs/view/4491605912"
+  },
+  {
+   "company": "Autoliv",
+   "li_id": "4467256878",
+   "location": "Survilliers, Île-de-France, France",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "FR",
+   "title": "Laboratory Manager",
+   "url": "https://www.linkedin.com/jobs/view/4467256878"
+  },
+  {
+   "company": "LITY",
+   "li_id": "4499890359",
+   "location": "Aix-en-Provence, Provence-Alpes-Côte d'Azur, France",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "FR",
+   "title": "Ingénieur Essais - CleanTech - up to 55K - H/F",
+   "url": "https://www.linkedin.com/jobs/view/4499890359"
+  },
+  {
+   "company": "Dataiku",
+   "li_id": "4488955180",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "FR",
+   "title": "Fullstack Software Engineer - Core Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4488955180"
+  },
+  {
+   "company": "Lithosquare",
+   "li_id": "4417302547",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-11-21",
+   "precise": true,
+   "region": "FR",
+   "title": "Senior Software Engineer (Python/TypeScript)",
+   "url": "https://www.linkedin.com/jobs/view/4417302547"
+  },
+  {
+   "company": "Tandem - Les Deeptech",
+   "li_id": "4495827107",
+   "location": "Nice, Provence-Alpes-Côte d'Azur, France",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "FR",
+   "title": "Directeur technique & associé cofondateur (H/F)",
+   "url": "https://www.linkedin.com/jobs/view/4495827107"
+  },
+  {
+   "company": "5V Tech",
+   "li_id": "4494370785",
+   "location": "Oxford, England, United Kingdom",
+   "posted": "2026-11-27",
+   "precise": false,
+   "region": "UK",
+   "title": "Senior PIC Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494370785"
+  },
+  {
+   "company": "Salience Labs",
+   "li_id": "4498847710",
+   "location": "Abingdon-On-Thames, England, United Kingdom",
+   "posted": "2026-12-05",
+   "precise": false,
+   "region": "UK",
+   "title": "Senior Photonics Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498847710"
+  },
+  {
+   "company": "Humand Talent",
+   "li_id": "4493842346",
+   "location": "Oxford, England, United Kingdom",
+   "posted": "2026-11-26",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical R&D Engineer/Photonics Engineer - Up to £65k DOE - ID52958",
+   "url": "https://www.linkedin.com/jobs/view/4493842346"
+  },
+  {
+   "company": "Humand Talent",
+   "li_id": "4493829375",
+   "location": "Greater Bristol Area, United Kingdom",
+   "posted": "2026-11-26",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical R&D Engineer/Photonics Engineer - Up to £65k DOE - ID52958",
+   "url": "https://www.linkedin.com/jobs/view/4493829375"
+  },
+  {
+   "company": "Jellycat",
+   "li_id": "4483304412",
+   "location": "London, England, United Kingdom",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "UK",
+   "title": "IT Systems Developer",
+   "url": "https://www.linkedin.com/jobs/view/4483304412"
+  },
+  {
+   "company": "Lumai",
+   "li_id": "4484051656",
+   "location": "Oxford, England, United Kingdom",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "UK",
+   "title": "Senior HW Engineer – PCB Layout",
+   "url": "https://www.linkedin.com/jobs/view/4484051656"
+  },
+  {
+   "company": "Lucy Zodion Limited",
+   "li_id": "4497927999",
+   "location": "Sowerby, England, United Kingdom",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "UK",
+   "title": "Product Manager",
+   "url": "https://www.linkedin.com/jobs/view/4497927999"
+  },
+  {
+   "company": "Elysia Battery Intelligence",
+   "li_id": "4495591567",
+   "location": "Kidlington, England, United Kingdom",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "UK",
+   "title": "Senior Engineer - Electrochemistry",
+   "url": "https://www.linkedin.com/jobs/view/4495591567"
+  },
+  {
+   "company": "Helio, a Plessey company",
+   "li_id": "4496488164",
+   "location": "Oxfordshire, England, United Kingdom",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "UK",
+   "title": "Development Chemist",
+   "url": "https://www.linkedin.com/jobs/view/4496488164"
+  },
+  {
+   "company": "MacDermid Alpha Electronics Solutions",
+   "li_id": "4489806270",
+   "location": "Wantage, England, United Kingdom",
+   "posted": "2026-12-05",
+   "precise": true,
+   "region": "UK",
+   "title": "Demand Planner",
+   "url": "https://www.linkedin.com/jobs/view/4489806270"
+  },
+  {
+   "company": "Filtronic",
+   "li_id": "4498799919",
+   "location": "Sedgefield, England, United Kingdom",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "UK",
+   "title": "Document Controller",
+   "url": "https://www.linkedin.com/jobs/view/4498799919"
+  },
+  {
+   "company": "Elysia Battery Intelligence",
+   "li_id": "4487295519",
+   "location": "Kidlington, England, United Kingdom",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "UK",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4487295519"
+  },
+  {
+   "company": "Tokamak Energy",
+   "li_id": "4496347760",
+   "location": "Abingdon-On-Thames, England, United Kingdom",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "UK",
+   "title": "Control Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496347760"
+  },
+  {
+   "company": "Trelleborg Group",
+   "li_id": "4499436173",
+   "location": "Deeside, Wales, United Kingdom",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "UK",
+   "title": "Product Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499436173"
+  },
+  {
+   "company": "Opsydia",
+   "li_id": "4498693632",
+   "location": "Oxford, England, United Kingdom",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "UK",
+   "title": "Senior Electrical & Product Compliance Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498693632"
+  },
+  {
+   "company": "UL Solutions",
+   "li_id": "4494585037",
+   "location": "United Kingdom",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "UK",
+   "title": "Global EMC Operations & Strategy Manager",
+   "url": "https://www.linkedin.com/jobs/view/4494585037"
+  },
+  {
+   "company": "Nidec Drives",
+   "li_id": "4500141929",
+   "location": "Newtown, Wales, United Kingdom",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "UK",
+   "title": "Senior/Principal Power Electronics Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4500141929"
+  },
+  {
+   "company": "Lace Lithography",
+   "li_id": "4498170685",
+   "location": "Barcelona, Catalonia, Spain",
+   "posted": "2026-12-03",
+   "precise": true,
+   "region": "ES",
+   "title": "Head of Security (CISO)",
+   "url": "https://www.linkedin.com/jobs/view/4498170685"
+  },
+  {
+   "company": "Lace Lithography",
+   "li_id": "4499176555",
+   "location": "Barcelona, Catalonia, Spain",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "ES",
+   "title": "Head of Security (CISO/CSO)",
+   "url": "https://www.linkedin.com/jobs/view/4499176555"
+  },
+  {
+   "company": "EDILIANS",
+   "li_id": "4492579720",
+   "location": "Alicante, Valencian Community, Spain",
+   "posted": "2026-11-20",
+   "precise": true,
+   "region": "ES",
+   "title": "Plant Manager (M/H)",
+   "url": "https://www.linkedin.com/jobs/view/4492579720"
+  },
+  {
+   "company": "Mecalux",
+   "li_id": "4500129139",
+   "location": "Gijón, Principality of Asturias, Spain",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "ES",
+   "title": "Soporte Técnico Remoto Software WMS",
+   "url": "https://www.linkedin.com/jobs/view/4500129139"
+  },
+  {
+   "company": "Lumon España",
+   "li_id": "4498347598",
+   "location": "Alcorcón, Community of Madrid, Spain",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "ES",
+   "title": "Business Unit Manager B2C - MADRID",
+   "url": "https://www.linkedin.com/jobs/view/4498347598"
+  },
+  {
+   "company": "TEFRALUX S.L.U.",
+   "li_id": "4494412737",
+   "location": "Buñol, Valencian Community, Spain",
+   "posted": "2026-11-24",
+   "precise": true,
+   "region": "ES",
+   "title": "Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4494412737"
+  },
+  {
+   "company": "Telfy Telecom",
+   "li_id": "4498947022",
+   "location": "Orihuela, Valencian Community, Spain",
+   "posted": "2026-12-06",
+   "precise": true,
+   "region": "ES",
+   "title": "Dependiente/a de Tienda",
+   "url": "https://www.linkedin.com/jobs/view/4498947022"
+  },
+  {
+   "company": "Hempel A/S",
+   "li_id": "4494897617",
+   "location": "Polinyà, Catalonia, Spain",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "ES",
+   "title": "Factory Manager - Spain",
+   "url": "https://www.linkedin.com/jobs/view/4494897617"
+  },
+  {
+   "company": "DABA (Nespresso exclusive distributor)",
+   "li_id": "4494417993",
+   "location": "Spain",
+   "posted": "2026-11-24",
+   "precise": true,
+   "region": "ES",
+   "title": "Labour Relations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4494417993"
+  },
+  {
+   "company": "Aplicaciones Tecnológicas - Smart Earthing | Smart Lightning",
+   "li_id": "4390020992",
+   "location": "Paterna, Valencian Community, Spain",
+   "posted": "2026-11-17",
+   "precise": true,
+   "region": "ES",
+   "title": "International Business Development Manager",
+   "url": "https://www.linkedin.com/jobs/view/4390020992"
+  },
+  {
+   "company": "VELUX",
+   "li_id": "4500844690",
+   "location": "Galicia, Spain",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "ES",
+   "title": "Responsable de Zona - Galicia",
+   "url": "https://www.linkedin.com/jobs/view/4500844690"
+  },
+  {
+   "company": "Diverxia",
+   "li_id": "4495816418",
+   "location": "Paterna, Valencian Community, Spain",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "ES",
+   "title": "Head of Legal",
+   "url": "https://www.linkedin.com/jobs/view/4495816418"
+  },
+  {
+   "company": "Nordex Group",
+   "li_id": "4494494038",
+   "location": "Garínoain, Chartered Community of Navarre, Spain",
+   "posted": "2026-11-25",
+   "precise": true,
+   "region": "ES",
+   "title": "Material Manager (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4494494038"
+  },
+  {
+   "company": "DTU - Technical University of Denmark",
+   "li_id": "4492044757",
+   "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+   "posted": "2026-11-18",
+   "precise": false,
+   "region": "DK",
+   "title": "PhD scholarship in Photonic Integrated Circuits for Next-Generation LiDAR - DTU Electro",
+   "url": "https://www.linkedin.com/jobs/view/4492044757"
+  },
+  {
+   "company": "the LEGO Group",
+   "li_id": "4494883086",
+   "location": "Billund, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "DK",
+   "title": "Sr. BI Analyst (Data Engineering)",
+   "url": "https://www.linkedin.com/jobs/view/4494883086"
+  },
+  {
+   "company": "the LEGO Group",
+   "li_id": "4488536545",
+   "location": "Billund, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "DK",
+   "title": "Senior Digital Product Manager",
+   "url": "https://www.linkedin.com/jobs/view/4488536545"
+  },
+  {
+   "company": "DTU - Technical University of Denmark",
+   "li_id": "4496700877",
+   "location": "Roskilde, Region Zealand, Denmark",
+   "posted": "2026-12-02",
+   "precise": true,
+   "region": "DK",
+   "title": "2 salgsassistenter - DTU Wind",
+   "url": "https://www.linkedin.com/jobs/view/4496700877"
+  },
+  {
+   "company": "Peter Bodum A/S",
+   "li_id": "4493510047",
+   "location": "Rødekro, Region of Southern Denmark, Denmark",
+   "posted": "2026-11-22",
+   "precise": true,
+   "region": "DK",
+   "title": "Warehouse Manager",
+   "url": "https://www.linkedin.com/jobs/view/4493510047"
+  },
+  {
+   "company": "ESYLUX",
+   "li_id": "4483535347",
+   "location": "North Denmark Region, Denmark",
+   "posted": "2026-11-24",
+   "precise": true,
+   "region": "DK",
+   "title": "Account-Manager:in",
+   "url": "https://www.linkedin.com/jobs/view/4483535347"
+  },
+  {
+   "company": "Alfa Laval",
+   "li_id": "4494103885",
+   "location": "Aalborg, North Denmark Region, Denmark",
+   "posted": "2026-11-24",
+   "precise": true,
+   "region": "DK",
+   "title": "IT Administrator",
+   "url": "https://www.linkedin.com/jobs/view/4494103885"
+  },
+  {
+   "company": "Solar Danmark A/S",
+   "li_id": "4495799790",
+   "location": "Vejen, Region of Southern Denmark, Denmark",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "DK",
+   "title": "Pricing Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4495799790"
+  },
+  {
+   "company": "LIEWOOD",
+   "li_id": "4496118051",
+   "location": "Copenhagen, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "DK",
+   "title": "Office Assistant",
+   "url": "https://www.linkedin.com/jobs/view/4496118051"
+  },
+  {
+   "company": "LINAK",
+   "li_id": "4492628207",
+   "location": "Padborg, Region of Southern Denmark, Denmark",
+   "posted": "2026-11-23",
+   "precise": true,
+   "region": "DK",
+   "title": "Shipping og export administrator til LINAK",
+   "url": "https://www.linkedin.com/jobs/view/4492628207"
+  },
+  {
+   "company": "Northflare Energy",
+   "li_id": "4496706049",
+   "location": "Copenhagen Metropolitan Area",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "DK",
+   "title": "ERP Expert - Microsoft Dynamics 365 Finance & Operations - Northflare Energy Copenhagen",
+   "url": "https://www.linkedin.com/jobs/view/4496706049"
+  },
+  {
+   "company": "Hamamatsu Photonics A/S",
+   "li_id": "4487174563",
+   "location": "Birkerød, Capital Region of Denmark, Denmark",
+   "posted": "2026-11-17",
+   "precise": true,
+   "region": "DK",
+   "title": "HR Administrator",
+   "url": "https://www.linkedin.com/jobs/view/4487174563"
+  },
+  {
+   "company": "Talgo",
+   "li_id": "4493408307",
+   "location": "Naestved Municipality, Region Zealand, Denmark",
+   "posted": "2026-11-25",
+   "precise": true,
+   "region": "DK",
+   "title": "Warehouse Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4493408307"
+  },
+  {
+   "company": "SILVAN",
+   "li_id": "4489273151",
+   "location": "Aarhus, Central Denmark Region, Denmark",
+   "posted": "2026-12-03",
+   "precise": true,
+   "region": "DK",
+   "title": "Head of HR",
+   "url": "https://www.linkedin.com/jobs/view/4489273151"
+  },
+  {
+   "company": "Coalesce Management Consulting",
+   "li_id": "4498482149",
+   "location": "Gothenburg, Västra Götaland County, Sweden",
+   "posted": "2026-12-07",
+   "precise": false,
+   "region": "SE",
+   "title": "Photonics Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498482149"
+  },
+  {
+   "company": "LYKO",
+   "li_id": "4495817994",
+   "location": "Vansbro, Dalarna County, Sweden",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "SE",
+   "title": "Kundservicemedarbetare",
+   "url": "https://www.linkedin.com/jobs/view/4495817994"
+  },
+  {
+   "company": "Air Liquide",
+   "li_id": "4500863445",
+   "location": "Mölndal, Västra Götaland County, Sweden",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "SE",
+   "title": "Order Intake Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4500863445"
+  },
+  {
+   "company": "FOM Technologies",
+   "li_id": "4473635154",
+   "location": "Malmo, Skåne County, Sweden",
+   "posted": "2026-11-17",
+   "precise": true,
+   "region": "SE",
+   "title": "Senior Technical Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4473635154"
+  },
+  {
+   "company": "Element Materials Technology",
+   "li_id": "4489745920",
+   "location": "Linköping, Östergötland County, Sweden",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "SE",
+   "title": "Payroll & Finance Administrator",
+   "url": "https://www.linkedin.com/jobs/view/4489745920"
+  },
+  {
+   "company": "Lyten",
+   "li_id": "4489749683",
+   "location": "Skellefteå, Västerbotten County, Sweden",
+   "posted": "2026-11-16",
+   "precise": true,
+   "region": "SE",
+   "title": "Senior FP&A Analyst (Business Planning & Capital Allocation)",
+   "url": "https://www.linkedin.com/jobs/view/4489749683"
+  },
+  {
+   "company": "Thule Group",
+   "li_id": "4500134249",
+   "location": "Hillerstorp, Jönköping County, Sweden",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "SE",
+   "title": "Account Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4500134249"
+  },
+  {
+   "company": "Lyten",
+   "li_id": "4489746977",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-11-16",
+   "precise": true,
+   "region": "SE",
+   "title": "Senior FP&A Analyst (Business Planning & Capital Allocation)",
+   "url": "https://www.linkedin.com/jobs/view/4489746977"
+  },
+  {
+   "company": "LONGi Solar",
+   "li_id": "4485762027",
+   "location": "Sweden",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "SE",
+   "title": "Senior Business Development Manager – BESS",
+   "url": "https://www.linkedin.com/jobs/view/4485762027"
+  },
+  {
+   "company": "LumberScan",
+   "li_id": "4495741203",
+   "location": "Umeå, Västerbotten County, Sweden",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "SE",
+   "title": "Customer Success Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4495741203"
+  },
+  {
+   "company": "Togy",
+   "li_id": "4493499858",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-11-26",
+   "precise": true,
+   "region": "SE",
+   "title": "Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4493499858"
+  },
+  {
+   "company": "Lindab Sverige",
+   "li_id": "4495303732",
+   "location": "Öjebyn, Norrbotten County, Sweden",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "SE",
+   "title": "Chef Affärsstöd & Planering till Lindab Byggpartner AB",
+   "url": "https://www.linkedin.com/jobs/view/4495303732"
+  },
+  {
+   "company": "Electrolux Professional Group",
+   "li_id": "4501336089",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "SE",
+   "title": "Digital Product Lead - CRM & AI powered Back office",
+   "url": "https://www.linkedin.com/jobs/view/4501336089"
+  },
+  {
+   "company": "Epiroc",
+   "li_id": "4495997909",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "SE",
+   "title": "Lead Developer",
+   "url": "https://www.linkedin.com/jobs/view/4495997909"
+  },
+  {
+   "company": "Thalamus Tech",
+   "li_id": "4494608171",
+   "location": "Täby, Stockholm County, Sweden",
+   "posted": "2026-11-25",
+   "precise": true,
+   "region": "SE",
+   "title": "Servicechef till Teledyne FLIR",
+   "url": "https://www.linkedin.com/jobs/view/4494608171"
+  },
+  {
+   "company": "EssilorLuxottica",
+   "li_id": "4496751975",
+   "location": "Oslo, Norway",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "NO",
+   "title": "Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4496751975"
+  },
+  {
+   "company": "EssilorLuxottica",
+   "li_id": "4497016902",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "NO",
+   "title": "Operations Manager Norway, Denmark, Finland",
+   "url": "https://www.linkedin.com/jobs/view/4497016902"
+  },
+  {
+   "company": "Lindbak",
+   "li_id": "4494943014",
+   "location": "Greater Oslo Region",
+   "posted": "2026-11-25",
+   "precise": true,
+   "region": "NO",
+   "title": "Salgssupport Interiør",
+   "url": "https://www.linkedin.com/jobs/view/4494943014"
+  },
+  {
+   "company": "Lindab Norge",
+   "li_id": "4499323742",
+   "location": "Trondheim, Trøndelag, Norway",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "NO",
+   "title": "Lagermedarbeider",
+   "url": "https://www.linkedin.com/jobs/view/4499323742"
+  },
+  {
+   "company": "Dell Technologies",
+   "li_id": "4497507979",
+   "location": "Tydal, Trøndelag, Norway",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "NO",
+   "title": "Principal Engineer - DSE Product Services team",
+   "url": "https://www.linkedin.com/jobs/view/4497507979"
+  },
+  {
+   "company": "Det-Tronics (Detector Electronics, LLC)",
+   "li_id": "4488056307",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "NO",
+   "title": "General Manager - Optronics",
+   "url": "https://www.linkedin.com/jobs/view/4488056307"
+  },
+  {
+   "company": "Flokk Switzerland",
+   "li_id": "4499421752",
+   "location": "Røros, Trøndelag, Norway",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "NO",
+   "title": "Avdelingsleder - Produksjon og Logistikk",
+   "url": "https://www.linkedin.com/jobs/view/4499421752"
+  },
+  {
+   "company": "XPENG",
+   "li_id": "4493967422",
+   "location": "Oslo, Norway",
+   "posted": "2026-11-24",
+   "precise": true,
+   "region": "NO",
+   "title": "Office Manager-Norway",
+   "url": "https://www.linkedin.com/jobs/view/4493967422"
+  },
+  {
+   "company": "Lime Technologies",
+   "li_id": "4480977208",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "NO",
+   "title": "Account Executive til team Utility",
+   "url": "https://www.linkedin.com/jobs/view/4480977208"
+  },
+  {
+   "company": "Bliksund",
+   "li_id": "4492634099",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-11-23",
+   "precise": true,
+   "region": "NO",
+   "title": "Head of Marketing",
+   "url": "https://www.linkedin.com/jobs/view/4492634099"
+  },
+  {
+   "company": "Kinly",
+   "li_id": "4495505313",
+   "location": "Oslo, Norway",
+   "posted": "2026-11-26",
+   "precise": true,
+   "region": "NO",
+   "title": "Business Development Representative - entry level",
+   "url": "https://www.linkedin.com/jobs/view/4495505313"
+  },
+  {
+   "company": "TE Connectivity",
+   "li_id": "4498536052",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "NO",
+   "title": "Customer Care Associate (F/M/D)",
+   "url": "https://www.linkedin.com/jobs/view/4498536052"
+  },
+  {
+   "company": "Kinly",
+   "li_id": "4495294893",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-11-26",
+   "precise": true,
+   "region": "NO",
+   "title": "Business Development Representative - Junior salgsstilling / for deg som tar første steg inn i salg",
+   "url": "https://www.linkedin.com/jobs/view/4495294893"
+  },
+  {
+   "company": "Element Logic®",
+   "li_id": "4496543687",
+   "location": "Kløfta, Viken, Norway",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "NO",
+   "title": "Business Developer Manager",
+   "url": "https://www.linkedin.com/jobs/view/4496543687"
+  },
+  {
+   "company": "Lime Technologies",
+   "li_id": "4482458784",
+   "location": "Oslo, Oslo, Norway",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "NO",
+   "title": "Account Executive",
+   "url": "https://www.linkedin.com/jobs/view/4482458784"
+  },
+  {
+   "company": "Dalux",
+   "li_id": "4462828274",
+   "location": "Stavanger, Rogaland, Norway",
+   "posted": "2026-12-05",
+   "precise": true,
+   "region": "NO",
+   "title": "Customer Success Manager, Stavanger",
+   "url": "https://www.linkedin.com/jobs/view/4462828274"
+  },
+  {
+   "company": "Telecom Infrastructure Partners Norway",
+   "li_id": "4493913205",
+   "location": "Ålesund, Møre og Romsdal, Norway",
+   "posted": "2026-11-23",
+   "precise": true,
+   "region": "NO",
+   "title": "Business Development Manager",
+   "url": "https://www.linkedin.com/jobs/view/4493913205"
+  },
+  {
+   "company": "Laerdal Medical",
+   "li_id": "4496457095",
+   "location": "Greater Stavanger Region",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "NO",
+   "title": "PLM Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496457095"
+  },
+  {
+   "company": "TINE",
+   "li_id": "4497632315",
+   "location": "Tretten, Innlandet, Norway",
+   "posted": "2026-12-02",
+   "precise": true,
+   "region": "NO",
+   "title": "Planlegger/ avroper TINE Tretten",
+   "url": "https://www.linkedin.com/jobs/view/4497632315"
+  },
+  {
+   "company": "LUVE",
+   "li_id": "4492695027",
+   "location": "Vantaa, Uusimaa, Finland",
+   "posted": "2026-11-24",
+   "precise": true,
+   "region": "FI",
+   "title": "Customer Care Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4492695027"
+  },
+  {
+   "company": "Pharmia Oy",
+   "li_id": "4496109107",
+   "location": "Tuusula, Uusimaa, Finland",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "FI",
+   "title": "Human Resources Manager",
+   "url": "https://www.linkedin.com/jobs/view/4496109107"
+  },
+  {
+   "company": "TikTok",
+   "li_id": "4491419238",
+   "location": "Kouvola, Kymenlaakso, Finland",
+   "posted": "2026-11-17",
+   "precise": true,
+   "region": "FI",
+   "title": "Asset Manager - Finland",
+   "url": "https://www.linkedin.com/jobs/view/4491419238"
+  },
+  {
+   "company": "Dell Technologies",
+   "li_id": "4499358415",
+   "location": "Helsinki, Uusimaa, Finland",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "FI",
+   "title": "Principal Engineer - DSE Product Services team",
+   "url": "https://www.linkedin.com/jobs/view/4499358415"
+  },
+  {
+   "company": "DHL Global Forwarding",
+   "li_id": "4498168236",
+   "location": "Vantaa, Uusimaa, Finland",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "FI",
+   "title": "Finance Clerk",
+   "url": "https://www.linkedin.com/jobs/view/4498168236"
+  },
+  {
+   "company": "Lindt & Sprüngli (Nordic) AB",
+   "li_id": "4500253430",
+   "location": "Helsinki, Uusimaa, Finland",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "FI",
+   "title": "Business Unit Manager Finland",
+   "url": "https://www.linkedin.com/jobs/view/4500253430"
+  },
+  {
+   "company": "Kiilto",
+   "li_id": "4495790880",
+   "location": "Turku Metropolitan Area",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "FI",
+   "title": "Purchasing Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4495790880"
+  },
+  {
+   "company": "UKKO.fi",
+   "li_id": "4499621269",
+   "location": "Espoo, Uusimaa, Finland",
+   "posted": "2026-12-09",
+   "precise": true,
+   "region": "FI",
+   "title": "Head of People & Culture",
+   "url": "https://www.linkedin.com/jobs/view/4499621269"
+  },
+  {
+   "company": "Lenovo",
+   "li_id": "4500198398",
+   "location": "Helsinki, Southwest Finland, Finland",
+   "posted": "2026-12-11",
+   "precise": true,
+   "region": "FI",
+   "title": "Solutions & Services Executive (Finland)",
+   "url": "https://www.linkedin.com/jobs/view/4500198398"
+  },
+  {
+   "company": "Lenovo",
+   "li_id": "4485729128",
+   "location": "Helsinki, Southwest Finland, Finland",
+   "posted": "2026-11-23",
+   "precise": true,
+   "region": "FI",
+   "title": "Client Manager",
+   "url": "https://www.linkedin.com/jobs/view/4485729128"
+  },
+  {
+   "company": "Kiilto",
+   "li_id": "4495786959",
+   "location": "Tampere Metropolitan Area",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "FI",
+   "title": "Purchasing Coordinator",
+   "url": "https://www.linkedin.com/jobs/view/4495786959"
+  },
+  {
+   "company": "EOS IT Solutions",
+   "li_id": "4491831685",
+   "location": "Kotka, Kymenlaakso, Finland",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "FI",
+   "title": "Operations Manager",
+   "url": "https://www.linkedin.com/jobs/view/4491831685"
+  },
+  {
+   "company": "FlexGen",
+   "li_id": "4352740583",
+   "location": "Finland",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "FI",
+   "title": "BESS Business Development Manager - Finland/Sweden",
+   "url": "https://www.linkedin.com/jobs/view/4352740583"
+  },
+  {
+   "company": "Hubexo",
+   "li_id": "4494201451",
+   "location": "Espoo, Uusimaa, Finland",
+   "posted": "2026-11-27",
+   "precise": true,
+   "region": "FI",
+   "title": "Customer Success Representative",
+   "url": "https://www.linkedin.com/jobs/view/4494201451"
+  },
+  {
+   "company": "Marvell Technology",
+   "li_id": "4495425927",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-02",
+   "precise": false,
+   "region": "CA",
+   "title": "Principal High-Speed Silicon Photonics Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495425927"
+  },
+  {
+   "company": "Avalon Holographics",
+   "li_id": "4451220898",
+   "location": "St John’s, Newfoundland and Labrador, Canada",
+   "posted": "2026-12-01",
+   "precise": false,
+   "region": "CA",
+   "title": "Optics Designer (Ongoing Opportunities)",
+   "url": "https://www.linkedin.com/jobs/view/4451220898"
+  },
+  {
+   "company": "IMAX",
+   "li_id": "4432104893",
+   "location": "Mississauga, Ontario, Canada",
+   "posted": "2026-11-28",
+   "precise": false,
+   "region": "CA",
+   "title": "Senior Designer, Optoelectronics",
+   "url": "https://www.linkedin.com/jobs/view/4432104893"
+  },
+  {
+   "company": "Quantum Computing Jobs UK",
+   "li_id": "4491516356",
+   "location": "Cambridge, Ontario, Canada",
+   "posted": "2026-11-16",
+   "precise": false,
+   "region": "CA",
+   "title": "Research Assistant/Associate in Quantum Photonics",
+   "url": "https://www.linkedin.com/jobs/view/4491516356"
+  },
+  {
+   "company": "Photonic Inc.",
+   "li_id": "4493990860",
+   "location": "Coquitlam, British Columbia, Canada",
+   "posted": "2026-11-24",
+   "precise": true,
+   "region": "CA",
+   "title": "Chief People Officer",
+   "url": "https://www.linkedin.com/jobs/view/4493990860"
+  },
+  {
+   "company": "Linamar Corporation",
+   "li_id": "4489014709",
+   "location": "Guelph, Ontario, Canada",
+   "posted": "2026-12-07",
+   "precise": true,
+   "region": "CA",
+   "title": "Data Engineer, Intermediate",
+   "url": "https://www.linkedin.com/jobs/view/4489014709"
+  },
+  {
+   "company": "OCS Ontario Cannabis Store",
+   "li_id": "4494886151",
+   "location": "Toronto, Ontario, Canada",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "CA",
+   "title": "Principal Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494886151"
+  },
+  {
+   "company": "Lumentum",
+   "li_id": "4494572901",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-11-30",
+   "precise": true,
+   "region": "CA",
+   "title": "Global QMS Manager",
+   "url": "https://www.linkedin.com/jobs/view/4494572901"
+  },
+  {
+   "company": "IKO North America",
+   "li_id": "4478608237",
+   "location": "Mississauga, Ontario, Canada",
+   "posted": "2026-12-01",
+   "precise": true,
+   "region": "CA",
+   "title": "Senior Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4478608237"
+  },
+  {
+   "company": "Teledyne MEMS",
+   "li_id": "4459954093",
+   "location": "Bromont, Quebec, Canada",
+   "posted": "2026-12-04",
+   "precise": true,
+   "region": "CA",
+   "title": "Analyste au laboratoire",
+   "url": "https://www.linkedin.com/jobs/view/4459954093"
+  },
+  {
+   "company": "Tonal",
+   "li_id": "4487321409",
+   "location": "Toronto, Ontario, Canada",
+   "posted": "2026-11-28",
+   "precise": true,
+   "region": "CA",
+   "title": "Senior Power Electronics Firmware Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4487321409"
+  },
+  {
+   "company": "Linamar Corporation",
+   "li_id": "4497318525",
+   "location": "Guelph, Ontario, Canada",
+   "posted": "2026-12-03",
+   "precise": true,
+   "region": "CA",
+   "title": "Senior Software Engineer, AI & Robotics",
+   "url": "https://www.linkedin.com/jobs/view/4497318525"
+  },
+  {
+   "company": "IKO North America",
+   "li_id": "4399989639",
+   "location": "Mississauga, Ontario, Canada",
+   "posted": "2026-12-10",
+   "precise": true,
+   "region": "CA",
+   "title": "Microsoft Dynamics ERP Developer",
+   "url": "https://www.linkedin.com/jobs/view/4399989639"
+  },
+  {
+   "company": "Better Way Lighting Ltd.",
+   "li_id": "4499055443",
+   "location": "Burnaby, British Columbia, Canada",
+   "posted": "2026-12-08",
+   "precise": true,
+   "region": "CA",
+   "title": "Office Coordinator & AI Champion",
+   "url": "https://www.linkedin.com/jobs/view/4499055443"
+  },
+  {
+   "company": "Marvell Technology",
+   "li_id": "4493403892",
+   "location": "Adliswil, Zurich, Switzerland",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "CH",
+   "title": "Electro-Optical Signal Integrity, Principal Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4493403892"
+  },
+  {
+   "company": "QuEra Computing Inc.",
+   "li_id": "4498187655",
+   "location": "Zurich, Zurich, Switzerland",
+   "posted": "2026-12-11",
+   "precise": false,
+   "region": "CH",
+   "title": "Senior Optical Scientist",
+   "url": "https://www.linkedin.com/jobs/view/4498187655"
+  },
+  {
+   "company": "GSI Helmholtz Centre for Heavy Ion Research",
+   "li_id": "4503720818",
+   "location": "Darmstadt, Hesse, Germany",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "DE",
+   "title": "Postdoctoral Researcher or Research Engineer (all genders) for Adaptive Optics Integration",
+   "url": "https://www.linkedin.com/jobs/view/4503720818"
+  },
+  {
+   "company": "Bertin Technologies",
+   "li_id": "4501488164",
+   "location": "Frankfurt, Hesse, Germany",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "DE",
+   "title": "Optical Design Engineer F/M",
+   "url": "https://www.linkedin.com/jobs/view/4501488164"
+  },
+  {
+   "company": "ASML",
+   "li_id": "4493694682",
+   "location": "Veldhoven, North Brabant, Netherlands",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "NL",
+   "title": "Optical design & integration engineer",
+   "url": "https://www.linkedin.com/jobs/view/4493694682"
+  },
+  {
+   "company": "Delft University of Technology",
+   "li_id": "4497430171",
+   "location": "Delft, South Holland, Netherlands",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "NL",
+   "title": "Postdoc Nanophotonic Devices for Rare-Earth Ion Quantum Networks (Experimental)",
+   "url": "https://www.linkedin.com/jobs/view/4497430171"
+  },
+  {
+   "company": "Vrije Universiteit Amsterdam (VU Amsterdam)",
+   "li_id": "4502281081",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "NL",
+   "title": "Assistant Professor in Experimental Optics and Photonics",
+   "url": "https://www.linkedin.com/jobs/view/4502281081"
+  },
+  {
+   "company": "Thermo Fisher Scientific",
+   "li_id": "4500383125",
+   "location": "Eindhoven, North Brabant, Netherlands",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "NL",
+   "title": "System Design Engineer III - Electron Optics",
+   "url": "https://www.linkedin.com/jobs/view/4500383125"
+  },
+  {
+   "company": "Darwin Recruitment",
+   "li_id": "4501488181",
+   "location": "East Flanders, Flemish Region, Belgium",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "BE",
+   "title": "Photonic Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501488181"
+  },
+  {
+   "company": "imec",
+   "li_id": "4403716885",
+   "location": "Leuven, Flemish Region, Belgium",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "BE",
+   "title": "Silicon Photonics Integration Talent pool",
+   "url": "https://www.linkedin.com/jobs/view/4403716885"
+  },
+  {
+   "company": "STMicroelectronics France",
+   "li_id": "4503757549",
+   "location": "Tours, Centre-Val de Loire, France",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "FR",
+   "title": "CDI - Ingénieur Caractérisation Electro-Optical F/H",
+   "url": "https://www.linkedin.com/jobs/view/4503757549"
+  },
+  {
+   "company": "5V Tech",
+   "li_id": "4499707293",
+   "location": "United Kingdom",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "UK",
+   "title": "Principal Optical Engineer - Photonics",
+   "url": "https://www.linkedin.com/jobs/view/4499707293"
+  },
+  {
+   "company": "IC Resources",
+   "li_id": "4503070200",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "UK",
+   "title": "Principal Photonics Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503070200"
+  },
+  {
+   "company": "STMicroelectronics",
+   "li_id": "4494190765",
+   "location": "Edinburgh, Scotland, United Kingdom",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494190765"
+  },
+  {
+   "company": "Intel",
+   "li_id": "4500980309",
+   "location": "Livingston, Scotland, United Kingdom",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "UK",
+   "title": "Laser Systems and Optomechanical Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4500980309"
+  },
+  {
+   "company": "Microsoft",
+   "li_id": "4503217278",
+   "location": "Romsey, England, United Kingdom",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Engineer II - Hollow Core Fibre R&D",
+   "url": "https://www.linkedin.com/jobs/view/4503217278"
+  },
+  {
+   "company": "Quell",
+   "li_id": "4467617425",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical & Photonic Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4467617425"
+  },
+  {
+   "company": "National Physical Laboratory (NPL)",
+   "li_id": "4502949581",
+   "location": "Teddington, England, United Kingdom",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "UK",
+   "title": "Higher Scientist - Biomedical Optics",
+   "url": "https://www.linkedin.com/jobs/view/4502949581"
+  },
+  {
+   "company": "HyCom Core",
+   "li_id": "4499968796",
+   "location": "Espoo, Uusimaa, Finland",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "FI",
+   "title": "Senior RF & Photonics Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499968796"
+  },
+  {
+   "company": "Marvell Technology",
+   "li_id": "4491663225",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-11",
+   "precise": false,
+   "region": "CA",
+   "title": "Principal Optical Interconnect Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4491663225"
+  },
+  {
+   "company": "Marvell Technology",
+   "li_id": "4484378381",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "CA",
+   "title": "Principal Analog Mixed-Signal Design Engineer - Optical",
+   "url": "https://www.linkedin.com/jobs/view/4484378381"
+  },
+  {
+   "company": "QuantumDiamonds",
+   "li_id": "4488819987",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-11-17",
+   "precise": false,
+   "region": "DE",
+   "title": "Senior Optical Design Engineer (f/m/d)",
+   "url": "https://www.linkedin.com/jobs/view/4488819987"
+  },
+  {
+   "company": "European Tech Recruit",
+   "li_id": "4494621027",
+   "location": "Weilheim, Bavaria, Germany",
+   "posted": "2026-11-25",
+   "precise": false,
+   "region": "DE",
+   "title": "Diffractive Optics Modelling and Optimisation Engineer - Metasurfaces / FDTD / Nanofabrication",
+   "url": "https://www.linkedin.com/jobs/view/4494621027"
+  },
+  {
+   "company": "IC Resources",
+   "li_id": "4496321701",
+   "location": "Hannover, Lower Saxony, Germany",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "DE",
+   "title": "Photonics Lead",
+   "url": "https://www.linkedin.com/jobs/view/4496321701"
+  },
+  {
+   "company": "NTS",
+   "li_id": "4463952653",
+   "location": "Nijmegen, Gelderland, Netherlands",
+   "posted": "2026-12-05",
+   "precise": false,
+   "region": "NL",
+   "title": "Optical Design Engineer | NTS Optel",
+   "url": "https://www.linkedin.com/jobs/view/4463952653"
+  },
+  {
+   "company": "University of Amsterdam",
+   "li_id": "4465639996",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "posted": "2026-12-04",
+   "precise": false,
+   "region": "NL",
+   "title": "Research Engineer - Laser and Optical Systems",
+   "url": "https://www.linkedin.com/jobs/view/4465639996"
+  },
+  {
+   "company": "Brunel",
+   "li_id": "4495973574",
+   "location": "Eindhoven, North Brabant, Netherlands",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "NL",
+   "title": "Optical Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495973574"
+  },
+  {
+   "company": "GTS Group Ltd",
+   "li_id": "4489488523",
+   "location": "Toulouse, Occitanie, France",
+   "posted": "2026-12-07",
+   "precise": false,
+   "region": "FR",
+   "title": "Senior Optical Design Engineer / Ingénieur Conception Optique Senior (H/F) – Satellite Laser Comms – Toulouse",
+   "url": "https://www.linkedin.com/jobs/view/4489488523"
+  },
+  {
+   "company": "GTS Group Ltd",
+   "li_id": "4499239927",
+   "location": "Toulouse, Occitanie, France",
+   "posted": "2026-12-07",
+   "precise": false,
+   "region": "FR",
+   "title": "Senior Optical Design Engineer – Satellite Laser Comms – Toulouse",
+   "url": "https://www.linkedin.com/jobs/view/4499239927"
+  },
+  {
+   "company": "IC Resources",
+   "li_id": "4499882456",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-08",
+   "precise": false,
+   "region": "FR",
+   "title": "Photonics Tapeout Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499882456"
+  },
+  {
+   "company": "Langham Recruitment",
+   "li_id": "4489773793",
+   "location": "Edinburgh, Scotland, United Kingdom",
+   "posted": "2026-11-16",
+   "precise": false,
+   "region": "UK",
+   "title": "Photonics Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4489773793"
+  },
+  {
+   "company": "NIL Technology",
+   "li_id": "4492624017",
+   "location": "Capital Region of Denmark, Denmark",
+   "posted": "2026-11-23",
+   "precise": false,
+   "region": "DK",
+   "title": "Diffractive Optics Modelling Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492624017"
+  },
+  {
+   "company": "ams OSRAM",
+   "li_id": "4495825185",
+   "location": "Varde Municipality, Region of Southern Denmark, Denmark",
+   "posted": "2026-11-27",
+   "precise": false,
+   "region": "DK",
+   "title": "Systems Engineer - Integrated Products (d/m/f)",
+   "url": "https://www.linkedin.com/jobs/view/4495825185"
+  },
+  {
+   "company": "NIL Technology",
+   "li_id": "4491604875",
+   "location": "Capital Region of Denmark, Denmark",
+   "posted": "2026-11-19",
+   "precise": false,
+   "region": "DK",
+   "title": "Optics Modeling Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4491604875"
+  },
+  {
+   "company": "Lumentum",
+   "li_id": "4466240611",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-11",
+   "precise": false,
+   "region": "CA",
+   "title": "Sr. Principal Engineer: Silicon Photonics-Hybrid Integration",
+   "url": "https://www.linkedin.com/jobs/view/4466240611"
+  },
+  {
+   "company": "Photonic Inc.",
+   "li_id": "4497070288",
+   "location": "Coquitlam, British Columbia, Canada",
+   "posted": "2026-12-01",
+   "precise": false,
+   "region": "CA",
+   "title": "Photonic IC Layout Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497070288"
+  },
+  {
+   "company": "Kepler Communications Inc.",
+   "li_id": "4492601315",
+   "location": "Toronto, Ontario, Canada",
+   "posted": "2026-11-23",
+   "precise": false,
+   "region": "CA",
+   "title": "Senior Electro-Optical / Infrared Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4492601315"
+  },
+  {
+   "company": "Kepler Communications Inc.",
+   "li_id": "4493637213",
+   "location": "Greater Toronto Area, Canada",
+   "posted": "2026-11-23",
+   "precise": false,
+   "region": "CA",
+   "title": "Senior Electro-Optical and Infrared Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4493637213"
+  },
+  {
+   "company": "WORLD STAR TECH",
+   "li_id": "4490641554",
+   "location": "Greater Toronto Area, Canada",
+   "posted": "2026-11-16",
+   "precise": false,
+   "region": "CA",
+   "title": "Optical Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4490641554"
+  },
+  {
+   "company": "Darwin Recruitment",
+   "li_id": "4499010169",
+   "location": "Montreal, Quebec, Canada",
+   "posted": "2026-12-08",
+   "precise": false,
+   "region": "CA",
+   "title": "Head of Photonics & Quantum",
+   "url": "https://www.linkedin.com/jobs/view/4499010169"
+  },
+  {
+   "company": "Empa",
+   "li_id": "4493611232",
+   "location": "Dübendorf, Zurich, Switzerland",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "CH",
+   "title": "Postdoctoral Position in Atomic-Scale Light-Matter Interaction and Spin-Photon Interfaces in Nanographenes",
+   "url": "https://www.linkedin.com/jobs/view/4493611232"
+  },
+  {
+   "company": "Empa",
+   "li_id": "4503962995",
+   "location": "Thun, Berne, Switzerland",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "CH",
+   "title": "PhD Position in Atomic Layer Deposition of DUV Optical Materials",
+   "url": "https://www.linkedin.com/jobs/view/4503962995"
+  },
+  {
+   "company": "IC Resources",
+   "li_id": "4492905628",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "DE",
+   "title": "Fibre Optics Engineer - High Power Laser",
+   "url": "https://www.linkedin.com/jobs/view/4492905628"
+  },
+  {
+   "company": "Helmholtz Munich",
+   "li_id": "4503040443",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "DE",
+   "title": "Postdoc (f/m/x) in Electronics for Optoacoustic and Ultrasound Imaging",
+   "url": "https://www.linkedin.com/jobs/view/4503040443"
+  },
+  {
+   "company": "Creotech Instruments S.A.",
+   "li_id": "4503225169",
+   "location": "Bremen, Germany",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "DE",
+   "title": "Senior Optical Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503225169"
+  },
+  {
+   "company": "Leica Microsystems",
+   "li_id": "4501180842",
+   "location": "Wetzlar, Hesse, Germany",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "DE",
+   "title": "Optics Integration Engineer (d/f/m)",
+   "url": "https://www.linkedin.com/jobs/view/4501180842"
+  },
+  {
+   "company": "LungResearch@HelmholtzMunich",
+   "li_id": "4503084622",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "DE",
+   "title": "Postdoc (f/m/x) in Electronics for Optoacoustic and Ultrasound Imaging",
+   "url": "https://www.linkedin.com/jobs/view/4503084622"
+  },
+  {
+   "company": "AMOLF",
+   "li_id": "4504329280",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "NL",
+   "title": "Postdoc: Wave-based computing with programmable optical metasurfaces",
+   "url": "https://www.linkedin.com/jobs/view/4504329280"
+  },
+  {
+   "company": "TNO",
+   "li_id": "4423523587",
+   "location": "Delft, South Holland, Netherlands",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "NL",
+   "title": "Systems Engineer Optics | Delft / Hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4423523587"
+  },
+  {
+   "company": "S[&]T",
+   "li_id": "4499605885",
+   "location": "South Holland, Netherlands",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "NL",
+   "title": "Senior Systems Engineer - Optical Systems",
+   "url": "https://www.linkedin.com/jobs/view/4499605885"
+  },
+  {
+   "company": "AddOptics",
+   "li_id": "4502130473",
+   "location": "Rotterdam, South Holland, Netherlands",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "NL",
+   "title": "Optical systems engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502130473"
+  },
+  {
+   "company": "AMOS",
+   "li_id": "4503050841",
+   "location": "Liège, Walloon Region, Belgium",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "BE",
+   "title": "Optical Payload Architect",
+   "url": "https://www.linkedin.com/jobs/view/4503050841"
+  },
+  {
+   "company": "AMOS",
+   "li_id": "4503056464",
+   "location": "Liège, Walloon Region, Belgium",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "BE",
+   "title": "Senior Opto-Mechanical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503056464"
+  },
+  {
+   "company": "Spore.Bio",
+   "li_id": "4499164457",
+   "location": "Paris, Île-de-France, France",
+   "posted": "2026-12-11",
+   "precise": false,
+   "region": "FR",
+   "title": "Senior Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499164457"
+  },
+  {
+   "company": "LNE",
+   "li_id": "4503253051",
+   "location": "Trappes, Île-de-France, France",
+   "posted": "2026-12-16",
+   "precise": false,
+   "region": "FR",
+   "title": "Ingénieur d’essai en photonique H/F",
+   "url": "https://www.linkedin.com/jobs/view/4503253051"
+  },
+  {
+   "company": "Redline Group - Specialist Recruitment for Technology & Electronics Companies",
+   "li_id": "4501673948",
+   "location": "Torquay, England, United Kingdom",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501673948"
+  },
+  {
+   "company": "microTECH Global LTD",
+   "li_id": "4503711052",
+   "location": "Devon, England, United Kingdom",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "UK",
+   "title": "Senior Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503711052"
+  },
+  {
+   "company": "Archangel Lightworks",
+   "li_id": "4479495963",
+   "location": "Oxford, England, United Kingdom",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4479495963"
+  },
+  {
+   "company": "TTP plc",
+   "li_id": "4502362602",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Engineering Consultant",
+   "url": "https://www.linkedin.com/jobs/view/4502362602"
+  },
+  {
+   "company": "TTP plc",
+   "li_id": "4502367397",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "UK",
+   "title": "Optics Consultant",
+   "url": "https://www.linkedin.com/jobs/view/4502367397"
+  },
+  {
+   "company": "Minsait",
+   "li_id": "4493027219",
+   "location": "Spain",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "ES",
+   "title": "Ingeniero/a Preventa Redes de Transporte (MPLS, DWDM, Optical,)",
+   "url": "https://www.linkedin.com/jobs/view/4493027219"
+  },
+  {
+   "company": "DTU - Technical University of Denmark",
+   "li_id": "4503071401",
+   "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "DK",
+   "title": "PhD scholarship in AI-Driven Optimization of Optical Links based on Nano-Lasers - DTU Electro",
+   "url": "https://www.linkedin.com/jobs/view/4503071401"
+  },
+  {
+   "company": "Ericsson",
+   "li_id": "4502920712",
+   "location": "Stockholm, Stockholm County, Sweden",
+   "posted": "2026-12-18",
+   "precise": false,
+   "region": "SE",
+   "title": "Optical Qualification Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502920712"
+  },
+  {
+   "company": "Havuja Solutions",
+   "li_id": "4499953398",
+   "location": "Tampere, Pirkanmaa, Finland",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "FI",
+   "title": "Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4499953398"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4355805123",
+   "location": "Kanata, Ontario, Canada",
+   "posted": "2026-12-15",
+   "precise": false,
+   "region": "CA",
+   "title": "Coherent Systems Architect - Optical Modem Development and Optimization",
+   "url": "https://www.linkedin.com/jobs/view/4355805123"
+  },
+  {
+   "company": "Myticas Consulting",
+   "li_id": "4501287576",
+   "location": "Kanata, Ontario, Canada",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "CA",
+   "title": "Coherent Optical Systems Engineer (35886)",
+   "url": "https://www.linkedin.com/jobs/view/4501287576"
+  },
+  {
+   "company": "Qualcomm",
+   "li_id": "4450948662",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-17",
+   "precise": false,
+   "region": "CA",
+   "title": "Optical System Engineer, Senior Staff",
+   "url": "https://www.linkedin.com/jobs/view/4450948662"
+  },
+  {
+   "company": "VIAVI Solutions",
+   "li_id": "4501278891",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-14",
+   "precise": false,
+   "region": "CA",
+   "title": "Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501278891"
+  },
+  {
+   "company": "CT19",
+   "li_id": "4498164514",
+   "location": "Zurich, Switzerland",
+   "posted": "2026-12-03",
+   "precise": false,
+   "region": "CH",
+   "title": "Senior Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498164514"
+  },
+  {
+   "company": "Zumbach Electronic",
+   "li_id": "4492797904",
+   "location": "Orpund, Berne, Switzerland",
+   "posted": "2026-11-20",
+   "precise": false,
+   "region": "CH",
+   "title": "Senior development engineer optics 80-100%",
+   "url": "https://www.linkedin.com/jobs/view/4492797904"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4434508866",
+   "location": "Nuremberg, Bavaria, Germany",
+   "posted": "2026-12-02",
+   "precise": false,
+   "region": "DE",
+   "title": "Coherent Systems Architect - Optical Modem Development and Optimization",
+   "url": "https://www.linkedin.com/jobs/view/4434508866"
+  },
+  {
+   "company": "eleQtron",
+   "li_id": "4496366054",
+   "location": "Siegen, North Rhine-Westphalia, Germany",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "DE",
+   "title": "Senior Optics and Laser Engineer (f/m/d)",
+   "url": "https://www.linkedin.com/jobs/view/4496366054"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4383024837",
+   "location": "Nuremberg, Bavaria, Germany",
+   "posted": "2026-11-27",
+   "precise": false,
+   "region": "DE",
+   "title": "Optical Systems Architect - Hardware",
+   "url": "https://www.linkedin.com/jobs/view/4383024837"
+  },
+  {
+   "company": "FormFactor Inc.",
+   "li_id": "4496628971",
+   "location": "Karlsruhe, Baden-Württemberg, Germany",
+   "posted": "2026-12-01",
+   "precise": false,
+   "region": "DE",
+   "title": "Sr Principal Optical Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496628971"
+  },
+  {
+   "company": "MPI for the Structure and Dynamics of Matter",
+   "li_id": "4495937156",
+   "location": "Hamburg, Hamburg, Germany",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "DE",
+   "title": "Laser Engineer / Optical Engineer (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4495937156"
+  },
+  {
+   "company": "Hades",
+   "li_id": "4475572489",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-12-08",
+   "precise": false,
+   "region": "DE",
+   "title": "Fibre Optics Engineer (m/w/d)",
+   "url": "https://www.linkedin.com/jobs/view/4475572489"
+  },
+  {
+   "company": "eleQtron",
+   "li_id": "4496362184",
+   "location": "Siegen, North Rhine-Westphalia, Germany",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "DE",
+   "title": "Optics and Laser Engineer (f/m/d)",
+   "url": "https://www.linkedin.com/jobs/view/4496362184"
+  },
+  {
+   "company": "Professional Scientists GmbH & Co. KG",
+   "li_id": "4498375719",
+   "location": "Stuttgart Region",
+   "posted": "2026-12-10",
+   "precise": false,
+   "region": "DE",
+   "title": "M. Sc. Elektrotechnik / Optoelektronik / Physik (m/w/d) Verbindungstechnik & Fasertechnologie (Fibre Optic)",
+   "url": "https://www.linkedin.com/jobs/view/4498375719"
+  },
+  {
+   "company": "Max Planck Society",
+   "li_id": "4493820203",
+   "location": "Hamburg, Hamburg, Germany",
+   "posted": "2026-11-26",
+   "precise": false,
+   "region": "DE",
+   "title": "Laser Engineer / Optical Engineer (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4493820203"
+  },
+  {
+   "company": "TOPTICA EAGLEYARD",
+   "li_id": "4493851186",
+   "location": "Berlin, Berlin, Germany",
+   "posted": "2026-11-26",
+   "precise": false,
+   "region": "DE",
+   "title": "Entwicklungsingenieur (m/w/d) Photonik",
+   "url": "https://www.linkedin.com/jobs/view/4493851186"
+  },
+  {
+   "company": "Huawei",
+   "li_id": "4496846287",
+   "location": "Munich, Bavaria, Germany",
+   "posted": "2026-12-08",
+   "precise": false,
+   "region": "DE",
+   "title": "Chief Expert - Phase Display and Optical Systems",
+   "url": "https://www.linkedin.com/jobs/view/4496846287"
+  },
+  {
+   "company": "LASER COMPONENTS",
+   "li_id": "4495559852",
+   "location": "Ruhr Region",
+   "posted": "2026-11-27",
+   "precise": false,
+   "region": "DE",
+   "title": "Development Engineer Optical Coatings and Laser Optics M/F/D",
+   "url": "https://www.linkedin.com/jobs/view/4495559852"
+  },
+  {
+   "company": "Bruker",
+   "li_id": "4499843901",
+   "location": "Erlangen, Bavaria, Germany",
+   "posted": "2026-12-08",
+   "precise": false,
+   "region": "DE",
+   "title": "Senior Microscopy (iSCAT) Optics Engineer (m/f/d)",
+   "url": "https://www.linkedin.com/jobs/view/4499843901"
+  },
+  {
+   "company": "European Space Agency - ESA",
+   "li_id": "4497542339",
+   "location": "Noordwijk-Binnen, South Holland, Netherlands",
+   "posted": "2026-12-04",
+   "precise": false,
+   "region": "NL",
+   "title": "Optoelectronics Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497542339"
+  },
+  {
+   "company": "NTS",
+   "li_id": "4481417196",
+   "location": "Nijmegen, Gelderland, Netherlands",
+   "posted": "2026-12-07",
+   "precise": false,
+   "region": "NL",
+   "title": "Team Lead/Lead Engineer - Optical Engineering | NTS Optel",
+   "url": "https://www.linkedin.com/jobs/view/4481417196"
+  },
+  {
+   "company": "ams OSRAM",
+   "li_id": "4492798747",
+   "location": "Eindhoven, North Brabant, Netherlands",
+   "posted": "2026-11-20",
+   "precise": false,
+   "region": "NL",
+   "title": "System Solution Engineer - Optical Interconnect CMOS ICs for Datacom (d/m/f)",
+   "url": "https://www.linkedin.com/jobs/view/4492798747"
+  },
+  {
+   "company": "University of Amsterdam",
+   "li_id": "4488008949",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "posted": "2026-11-27",
+   "precise": false,
+   "region": "NL",
+   "title": "Postdoc on Stable Optical Circuits for Quantum Technology",
+   "url": "https://www.linkedin.com/jobs/view/4488008949"
+  },
+  {
+   "company": "Eurofiber",
+   "li_id": "4499127833",
+   "location": "Maarssen, Utrecht, Netherlands",
+   "posted": "2026-12-11",
+   "precise": false,
+   "region": "NL",
+   "title": "Senior Network Engineer Optical",
+   "url": "https://www.linkedin.com/jobs/view/4499127833"
+  },
+  {
+   "company": "ASMPT ALSI",
+   "li_id": "4500679035",
+   "location": "Beuningen, Gelderland, Netherlands",
+   "posted": "2026-12-10",
+   "precise": false,
+   "region": "NL",
+   "title": "Senior (Opto)mechanical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4500679035"
+  },
+  {
+   "company": "ScioTeq",
+   "li_id": "4439086367",
+   "location": "Kortrijk Metropolitan Area",
+   "posted": "2026-12-07",
+   "precise": false,
+   "region": "BE",
+   "title": "Senior Optics Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4439086367"
+  },
+  {
+   "company": "GTS Group Ltd",
+   "li_id": "4496774738",
+   "location": "Liege Metropolitan Area",
+   "posted": "2026-12-01",
+   "precise": false,
+   "region": "BE",
+   "title": "Senior Electronics Hardware Engineer – High-Performance Imaging & Optics",
+   "url": "https://www.linkedin.com/jobs/view/4496774738"
+  },
+  {
+   "company": "Radiall",
+   "li_id": "4497984664",
+   "location": "Saint-Quentin-Fallavier, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-12-09",
+   "precise": false,
+   "region": "FR",
+   "title": "Ingénieur optoélectronique OIS",
+   "url": "https://www.linkedin.com/jobs/view/4497984664"
+  },
+  {
+   "company": "Pasqal",
+   "li_id": "4484954325",
+   "location": "Palaiseau, Île-de-France, France",
+   "posted": "2026-12-10",
+   "precise": false,
+   "region": "FR",
+   "title": "Junior Laser & Optical Engineer - H/F",
+   "url": "https://www.linkedin.com/jobs/view/4484954325"
+  },
+  {
+   "company": "Grenoble INP - UGA Recrutement",
+   "li_id": "4497476086",
+   "location": "Saint-Martin-d’Hères, Auvergne-Rhône-Alpes, France",
+   "posted": "2026-12-08",
+   "precise": false,
+   "region": "FR",
+   "title": "Ingénieur en techniques expérimentales - projet OPTOPRINT (F/H)",
+   "url": "https://www.linkedin.com/jobs/view/4497476086"
+  },
+  {
+   "company": "G&H (Gooch & Housego)",
+   "li_id": "4416273984",
+   "location": "Devon, England, United Kingdom",
+   "posted": "2026-12-02",
+   "precise": false,
+   "region": "UK",
+   "title": "Senior Optical Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4416273984"
+  },
+  {
+   "company": "OLIX",
+   "li_id": "4494825677",
+   "location": "London, England, United Kingdom",
+   "posted": "2026-12-01",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Interconnect Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4494825677"
+  },
+  {
+   "company": "QinetiQ",
+   "li_id": "4480250341",
+   "location": "Farnborough, England, United Kingdom",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "UK",
+   "title": "Principal & Senior Principal Laser & Optical Opportunities",
+   "url": "https://www.linkedin.com/jobs/view/4480250341"
+  },
+  {
+   "company": "TTP plc",
+   "li_id": "4495311685",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-11-27",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Engineering Consultant",
+   "url": "https://www.linkedin.com/jobs/view/4495311685"
+  },
+  {
+   "company": "Langham Recruitment",
+   "li_id": "4490864704",
+   "location": "Edinburgh, Scotland, United Kingdom",
+   "posted": "2026-11-18",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4490864704"
+  },
+  {
+   "company": "AllFocal Optics Ltd",
+   "li_id": "4490432674",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-11-17",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Engineer - (multiple positions available)",
+   "url": "https://www.linkedin.com/jobs/view/4490432674"
+  },
+  {
+   "company": "Snap Inc.",
+   "li_id": "4472176435",
+   "location": "Abingdon-On-Thames, England, United Kingdom",
+   "posted": "2026-12-03",
+   "precise": false,
+   "region": "UK",
+   "title": "Materials Engineer, Optical Substrate",
+   "url": "https://www.linkedin.com/jobs/view/4472176435"
+  },
+  {
+   "company": "Fibrenet",
+   "li_id": "4497683191",
+   "location": "Cirencester, England, United Kingdom",
+   "posted": "2026-12-03",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Solutions Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497683191"
+  },
+  {
+   "company": "AllFocal Optics Ltd",
+   "li_id": "4490424220",
+   "location": "Cambridge, England, United Kingdom",
+   "posted": "2026-11-17",
+   "precise": false,
+   "region": "UK",
+   "title": "Optical Engineer (Zemax) - (multiple positions available)",
+   "url": "https://www.linkedin.com/jobs/view/4490424220"
+  },
+  {
+   "company": "Indra Group",
+   "li_id": "4491610381",
+   "location": "Tres Cantos, Community of Madrid, Spain",
+   "posted": "2026-11-19",
+   "precise": false,
+   "region": "ES",
+   "title": "Optical Payload Architect. Hybrid",
+   "url": "https://www.linkedin.com/jobs/view/4491610381"
+  },
+  {
+   "company": "Valeo",
+   "li_id": "4345003382",
+   "location": "Martos, Andalusia, Spain",
+   "posted": "2026-11-27",
+   "precise": false,
+   "region": "ES",
+   "title": "Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4345003382"
+  },
+  {
+   "company": "NVIDIA",
+   "li_id": "4471571512",
+   "location": "Roskilde, Region Zealand, Denmark",
+   "posted": "2026-12-03",
+   "precise": false,
+   "region": "DK",
+   "title": "System Optic PHY Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4471571512"
+  },
+  {
+   "company": "Chalmers University of Technology",
+   "li_id": "4489585940",
+   "location": "Gothenburg, Västra Götaland County, Sweden",
+   "posted": "2026-11-18",
+   "precise": false,
+   "region": "SE",
+   "title": "Postdoc in self-assembled optical microcavities",
+   "url": "https://www.linkedin.com/jobs/view/4489585940"
+  },
+  {
+   "company": "Coalesce Management Consulting",
+   "li_id": "4491198023",
+   "location": "Lund, Skåne County, Sweden",
+   "posted": "2026-11-17",
+   "precise": false,
+   "region": "SE",
+   "title": "Optical / Imaging Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4491198023"
+  },
+  {
+   "company": "NKT",
+   "li_id": "4495987546",
+   "location": "Karlskrona, Blekinge County, Sweden",
+   "posted": "2026-11-30",
+   "precise": false,
+   "region": "SE",
+   "title": "Fiber Optic Expert",
+   "url": "https://www.linkedin.com/jobs/view/4495987546"
+  },
+  {
+   "company": "Nokia",
+   "li_id": "4498727178",
+   "location": "Kanata, Ontario, Canada",
+   "posted": "2026-12-10",
+   "precise": false,
+   "region": "CA",
+   "title": "Staff Optical Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498727178"
+  },
+  {
+   "company": "Myticas Consulting",
+   "li_id": "4499624305",
+   "location": "Kanata, Ontario, Canada",
+   "posted": "2026-12-09",
+   "precise": false,
+   "region": "CA",
+   "title": "Coherent Optical Systems Engineer (35886)",
+   "url": "https://www.linkedin.com/jobs/view/4499624305"
+  },
+  {
+   "company": "Celero Communications",
+   "li_id": "4497872584",
+   "location": "Ottawa, Ontario, Canada",
+   "posted": "2026-12-03",
+   "precise": false,
+   "region": "CA",
+   "title": "Staff Optical Systems Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497872584"
+  },
+  {
+   "company": "Zebra Technologies",
+   "li_id": "4496814291",
+   "location": "Mississauga, Ontario, Canada",
+   "posted": "2026-12-07",
+   "precise": false,
+   "region": "CA",
+   "title": "Optical Engineer, Advanced",
+   "url": "https://www.linkedin.com/jobs/view/4496814291"
+  }
+ ],
+ "li_widen_once_days": 30,
+ "pages": {
+  "Aeponyx": "b00533d32e9b58eb",
+  "Akhetonics": "feb8783314c55ff7",
+  "Applied Nanotools": "2ad80e9e8fb12999",
+  "Bright Photonics": "128ccd8643b18e8d",
+  "Exail": "7e3c8aef734e06e0",
+  "IQM Quantum Computers": "2069325695e3f140",
+  "Linq Photonics": "54b36af5430181cf",
+  "Lumiphase": "bc218da2b21b685e",
+  "Luxtelligence": "fdd357908f250282",
+  "NIL Technology": "c8c8a9d99590a4c2",
+  "ORCA Computing": "836711006d4cd665",
+  "Pasqal": "911e6a4ae3a2b72c",
+  "Photonic Inc": "63d6a8080e47b255",
+  "Ranovus": "aff3793701cc9164",
+  "SMART Photonics": "34770081122504fc",
+  "Scantinel Photonics": "2dd374d9ea0068ec",
+  "Sivers Semiconductors": "58305346621cfcd6",
+  "Sparrow Quantum": "cb944c1e9d5122b4",
+  "VLC Photonics": "ed542adb2823848b",
+  "Wave Photonics": "e2087a01980131c8",
+  "Welinq": "ec3f7975d3330ab9",
+  "iPronics": "1420210c19d8b940",
+  "imec": "44b5c5cc5e7b1626"
+ }
+}

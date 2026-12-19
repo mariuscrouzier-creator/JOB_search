@@ -1,0 +1,127 @@
+[
+ {
+  "id": "li:4499186299",
+  "tier": "strong",
+  "why": "Barium titanate electro-optic modulator start-up 25 km from Zurich. Design and layout of components and full chips for foundry tape-outs, DFM and DFT, validation with statistical analysis of measured data. Lumerical or COMSOL plus IPKISS or GDSFactory p-cells, explicitly. High-speed EO modulator design is a plus. You would not have to move.",
+  "gap": "Reposted on 11 Dec under a new LinkedIn ID (same text as the November posting), so Lumiphase is still hiring. Wants experience taping out on commercial silicon-photonics foundries and leading chip design to customer specifications: frame your Lightium R&D-run cells and PDK work as that. You can also write to talents@lumiphase.com.",
+  "facts": {}
+ },
+ {
+  "id": "li:4499183334",
+  "tier": "good",
+  "why": "High-speed BTO modulators: device models and design concepts, validation of simulation models against measured data, EO co-design with analog IC designers, RF electro-optic tests. TFLN is named as an accepted platform, and model-versus-measurement validation is your Lightium compact-model work.",
+  "gap": "Reposted on 11 Dec under a new LinkedIn ID, so still open. Wants hands-on high-speed modulator design to a customer specification, plus RF tools (HFSS, CST). Apply to both Lumiphase roles and let them place you.",
+  "facts": {}
+ },
+ {
+  "id": "li:4492500498",
+  "tier": "good",
+  "why": "TFLN and lithium tantalate PICs for IMDD and coherent links at an EPFL spin-off in Lausanne: FEM/FDTD simulation of optical and RF components, PIC design and layout, PDK building blocks in IPKISS or gdsfactory, tape-outs with foundry partners, and electro-optic characterisation. The closest platform match on the list to your Lightium work.",
+  "gap": "Asks for 3+ years in industry with tape-outs at commercial foundries; you have about 1.5, so lead with your TFLN compact models and PDK releases. Part of the job is PDK library and DRC maintenance. French is a plus. 45 applicants.",
+  "facts": {
+   "platform": "TFLN / LT",
+   "years": "3+",
+   "language": "English (French a plus)",
+   "visa": "not needed"
+  }
+ },
+ {
+  "id": "li:4497147132",
+  "tier": "good",
+  "why": "A recruiter's pool for several TFLN and integrated-photonics roles at European start-ups: modulator, waveguide, coupler and filter design among them. Your TFLN modulator models fit the profile they describe.",
+  "gap": "Not one job: it mixes design, process and test roles at unnamed clients, so ask which companies and which roles are design. Some clients may be Lightium's competitors or partners, so say what must stay confidential. 73 applicants.",
+  "facts": {
+   "platform": "TFLN",
+   "years": "not stated",
+   "language": "English",
+   "visa": "not needed"
+  }
+ },
+ {
+  "id": "li:4499877781",
+  "tier": "good",
+  "why": "PIC design for optical communications and switching, from concept and simulation through layout, tape-out and test: waveguides, couplers, modulators and switches in Lumerical, INTERCONNECT and MODE.",
+  "gap": "Senior, and asks for optical-switching and communications background. Recruiter posting (IC Resources); the earlier Ghent circuit-switching posting from the same recruiter has closed, so this may be the same client. Ask who it is.",
+  "facts": {
+   "platform": "not stated",
+   "years": "senior",
+   "language": "English",
+   "visa": "not needed"
+  }
+ },
+ {
+  "id": "li:4496464497",
+  "tier": "later",
+  "why": "Design verification at your own company: DRC/LVS procedures for internal and customer TFLN designs above 100 GHz, in Luceda, GDSFactory, Cadence and Synopsys. You already know the platform and the people.",
+  "gap": "Verification and customer work rather than design, and it asks for 3+ years plus microwave-photonics design. Only interesting as an internal move or to see where Lightium is investing.",
+  "facts": {
+   "platform": "TFLN",
+   "years": "3+",
+   "language": "English",
+   "visa": "not needed"
+  }
+ },
+ {
+  "id": "li:4499400498",
+  "tier": "later",
+  "why": "Build an open-source, cloud-based PIC design flow for the EU Chips Design Platform at TU/e: PDK integration, compact models, layout and verification workflows. Your GDSFactory, Python and PDK-release experience is exactly what they list.",
+  "gap": "Design-flow and tooling work, not device design, and it asks for 3+ years of PIC design. University pay (scale 10). A fallback, or a way into the Eindhoven ecosystem.",
+  "facts": {
+   "platform": "InP / generic",
+   "years": "3+",
+   "language": "English",
+   "visa": "not needed",
+   "salary": {
+    "text": "€3,706–5,760 gross/month + 8% holiday + 8.3% bonus",
+    "min": 3706,
+    "max": 5760,
+    "currency": "EUR",
+    "period": "month"
+   }
+  }
+ },
+ {
+  "id": "li:4455375975",
+  "tier": "stretch",
+  "why": "Simulation, design and layout of PIC components for narrow-linewidth diode lasers, foundry coordination, then characterisation and demonstrators. Lumerical, Tidy3D and gdsfactory are named.",
+  "gap": "The posting is written entirely in German, so expect German to be needed day to day. It also wants lab experience with lasers and PIC characterisation. 134 applicants.",
+  "facts": {
+   "platform": "PIC (laser integration)",
+   "years": "not stated",
+   "language": "German (posting in German)",
+   "visa": "not needed"
+  }
+ },
+ {
+  "id": "li:4484031517",
+  "tier": "stretch",
+  "why": "FDTD and COMSOL modelling, parametric studies and model-versus-measurement validation, the same method as your work.",
+  "gap": "The device is a VCSEL: semiconductor laser physics (gain, carrier dynamics, epitaxy) that you haven't worked on. Plymouth, and UK visa needed.",
+  "facts": {
+   "platform": "GaAs VCSEL",
+   "years": "senior",
+   "language": "English",
+   "visa": "UK sponsorship needed"
+  }
+ },
+ {
+  "id": "li:4483684541",
+  "tier": "reject",
+  "reason": "Lens and transceiver package optical design (Zemax), project lead, 8+ years."
+ },
+ {
+  "id": "li:4489055337",
+  "tier": "reject",
+  "reason": "Coherent receiver calibration and test (Matlab), not device design; CA$96.6–154.4k is a useful Ottawa pay marker."
+ },
+ {
+  "id": "li:4498190537",
+  "tier": "reject",
+  "reason": "Free-space active optics for neutral-atom quantum computing."
+ },
+ {
+  "id": "li:4449483696",
+  "tier": "reject",
+  "reason": "Materials science (luminescent nanomaterials)."
+ }
+]

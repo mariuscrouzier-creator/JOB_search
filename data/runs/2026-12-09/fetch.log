@@ -1,0 +1,34 @@
+Reading 42 company job feeds ...
+  42 feeds read, 0 failed
+Searching LinkedIn, last 25 days ...
+  .. LinkedIn is throttling; waiting 52s
+  .. LinkedIn is throttling; waiting 52s
+  .. LinkedIn is throttling; waiting 54s
+  .. LinkedIn is throttling; waiting 91s
+  CH broad: 50
+  .. LinkedIn is throttling; waiting 49s
+  .. LinkedIn is throttling; waiting 46s
+  .. LinkedIn is throttling; waiting 92s
+  .. LinkedIn is throttling; waiting 184s
+  CH precise: 30
+  .. LinkedIn is throttling; waiting 52s
+  .. LinkedIn is throttling; waiting 90s
+  .. LinkedIn is throttling; waiting 185s
+  DE broad: 50
+  .. LinkedIn is throttling; waiting 48s
+  DE precise: 30
+  .. LinkedIn is throttling; waiting 52s
+  .. LinkedIn is throttling; waiting 96s
+  .. LinkedIn is throttling; waiting 190s
+  NL broad: 30 (incomplete)
+  .. LinkedIn is throttling; waiting 48s
+  .. LinkedIn is throttling; waiting 99s
+  .. LinkedIn is throttling; waiting 184s
+  NL precise: 0 (incomplete)
+  .. LinkedIn is throttling; waiting 47s
+  .. LinkedIn is throttling; waiting 97s
+  .. LinkedIn is throttling; waiting 188s
+  !! LinkedIn keeps refusing; skipping the rest of the LinkedIn work
+  BE broad: 0 (incomplete)
+68 new roles to rate
+Re-checking 46 listed roles ...

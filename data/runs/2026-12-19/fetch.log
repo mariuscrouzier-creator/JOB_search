@@ -1,0 +1,41 @@
+Reading 42 company job feeds ...
+  42 feeds read, 0 failed
+Searching LinkedIn, last 8 days ...
+  CH broad: 50
+  CH precise: 30
+  DE broad: 50
+  DE precise: 30
+  NL broad: 50
+  NL precise: 30
+  BE broad: 50
+  BE precise: 30
+  FR broad: 50
+  FR precise: 30
+  UK broad: 50
+  UK precise: 30
+  ES broad: 50
+  ES precise: 30
+  DK broad: 42
+  DK precise: 30
+  SE broad: 50
+  SE precise: 30
+  NO broad: 19
+  NO precise: 30
+  FI broad: 50
+  FI precise: 30
+  CA broad: 50
+  CA precise: 30
+Reading 50 new LinkedIn postings (450 more next run) ...
+  .. LinkedIn refused 3x in a row; pace now 32s
+  10/50 read
+  20/50 read
+  30/50 read
+  40/50 read
+  50/50 read
+9 new roles to rate
+Re-checking 51 listed roles ...
+  10/51 re-checked
+  20/51 re-checked
+  30/51 re-checked
+  40/51 re-checked
+  50/51 re-checked

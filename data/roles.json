@@ -1,0 +1,4476 @@
+{
+ "ashby:black-semiconductor:5c001d6b-603c-4763-960a-b33e61f5d5e2": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Black Semiconductor",
+   "ext_id": "5c001d6b-603c-4763-960a-b33e61f5d5e2",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/blacksemiconductor/5c001d6b-603c-4763-960a-b33e61f5d5e2"
+  },
+  "company": "Black Semiconductor",
+  "design_hits": [
+   "Lumerical",
+   "PDK",
+   "PIC",
+   "photonic design"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "Si + graphene",
+   "visa": "not needed",
+   "years": "PhD or 5 years"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "This looks like the successor of the Photonic Component and Circuit Designer posting, which is gone from Black's new job board. Graphene photonics is only a plus. Lab characterisation is required, so lead with the bench you built during the PhD.",
+  "id": "ashby:black-semiconductor:5c001d6b-603c-4763-960a-b33e61f5d5e2",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4495847193",
+   "url": "https://www.linkedin.com/jobs/view/4495847193"
+  },
+  "location": "Aachen, Germany",
+  "posted": "2026-11-27",
+  "rated_on": "2026-12-12",
+  "region": "DE",
+  "status": "open",
+  "tier": "strong",
+  "title": "Photonic Design Engineer (f/m/d)",
+  "url": "https://jobs.ashbyhq.com/blacksemiconductor/5c001d6b-603c-4763-960a-b33e61f5d5e2",
+  "why": "Device-level design of passive and active PIC components on Black's graphene platform: parameter-space exploration, fabrication-tolerant design, Monte-Carlo and corner analysis, PDK building blocks and test structures, plus lab characterisation. Lumerical, Python and Git are named, and a PhD qualifies on its own."
+ },
+ "ashby:black-semiconductor:9b8142e8-b24f-4267-8408-047ec76a7667": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Black Semiconductor",
+   "ext_id": "9b8142e8-b24f-4267-8408-047ec76a7667",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/blacksemiconductor/9b8142e8-b24f-4267-8408-047ec76a7667"
+  },
+  "company": "Black Semiconductor",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "ashby:black-semiconductor:9b8142e8-b24f-4267-8408-047ec76a7667",
+  "last_seen": "2026-12-12",
+  "location": "Aachen, Germany",
+  "posted": "2026-10-20",
+  "rated_on": "2026-12-12",
+  "reason": "Reliability testing.",
+  "region": "DE",
+  "status": "open",
+  "tier": "reject",
+  "title": "Graphene Photonics Device Reliability Testing Engineer (f/m/d)",
+  "url": "https://jobs.ashbyhq.com/blacksemiconductor/9b8142e8-b24f-4267-8408-047ec76a7667"
+ },
+ "ashby:salience-labs:0d61b751-c701-4ea7-a3ad-f2c8dfdff3c1": {
+  "applicants": [
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "a212821d-df6e-4b79-83de-9816ebfb23a0",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/a212821d-df6e-4b79-83de-9816ebfb23a0"
+  },
+  "company": "Salience Labs",
+  "design_hits": [
+   "waveguide",
+   "Lumerical",
+   "COMSOL",
+   "KLayout",
+   "tape-out",
+   "PDK",
+   "PIC",
+   "silicon photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "InP on Si",
+   "visa": "UK sponsorship needed",
+   "years": "6+"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Asks for 6+ years including 4 hands-on with III-V lasers or amplifiers: different physics, and far above your experience. UK visa needed.",
+  "id": "ashby:salience-labs:0d61b751-c701-4ea7-a3ad-f2c8dfdff3c1",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4494617356",
+   "url": "https://www.linkedin.com/jobs/view/4494617356"
+  },
+  "location": "Oxford, United Kingdom",
+  "posted": "2026-10-07",
+  "rated_on": "2026-12-12",
+  "region": "UK",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Lead Photonics Design Engineer - III/V Components",
+  "url": "https://jobs.ashbyhq.com/salience-labs/0d61b751-c701-4ea7-a3ad-f2c8dfdff3c1",
+  "why": "Device design from epitaxial stack to tape-out for III-V gain components integrated with silicon photonics, at Salience in Oxford."
+ },
+ "ashby:salience-labs:a4e19856-7ff4-4bba-8104-9ac35b3963e3": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "a4e19856-7ff4-4bba-8104-9ac35b3963e3",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/a4e19856-7ff4-4bba-8104-9ac35b3963e3"
+  },
+  "company": "Salience Labs",
+  "design_hits": [
+   "PDK",
+   "silicon photonics",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "ashby:salience-labs:a4e19856-7ff4-4bba-8104-9ac35b3963e3",
+  "last_seen": "2026-12-19",
+  "location": "Oxford, United Kingdom",
+  "posted": "2026-11-13",
+  "rated_on": "2026-12-12",
+  "reason": "Layout and verification, not design.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Photonics Layout Engineer",
+  "url": "https://jobs.ashbyhq.com/salience-labs/a4e19856-7ff4-4bba-8104-9ac35b3963e3"
+ },
+ "ashby:salience-labs:b0e69831-9a98-44ff-a5f2-560870a54425": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Salience Labs",
+   "ext_id": "b0e69831-9a98-44ff-a5f2-560870a54425",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/b0e69831-9a98-44ff-a5f2-560870a54425"
+  },
+  "company": "Salience Labs",
+  "design_hits": [
+   "photonic integrated circuit",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "facts": {
+   "language": "English",
+   "visa": "UK sponsorship needed"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Lab role, not design. UK needs sponsorship.",
+  "id": "ashby:salience-labs:b0e69831-9a98-44ff-a5f2-560870a54425",
+  "last_seen": "2026-12-12",
+  "location": "Oxford, United Kingdom",
+  "posted": "2026-11-13",
+  "rated_on": "2026-12-19",
+  "reason": "Characterisation.",
+  "region": "UK",
+  "status": "open",
+  "tier": "later",
+  "title": "Photonics Characterisation Engineer",
+  "url": "https://jobs.ashbyhq.com/salience-labs/b0e69831-9a98-44ff-a5f2-560870a54425",
+  "why": "Fallback: die- and wafer-level characterisation of integrated photonic devices, with Python analysis and automation, working closely with the design team."
+ },
+ "ashby:salience-labs:cb1e6590-334a-4739-b7a2-ac761e88ba5d": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Salience Labs",
+   "ext_id": "cb1e6590-334a-4739-b7a2-ac761e88ba5d",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/cb1e6590-334a-4739-b7a2-ac761e88ba5d"
+  },
+  "company": "Salience Labs",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "ashby:salience-labs:cb1e6590-334a-4739-b7a2-ac761e88ba5d",
+  "last_seen": "2026-12-12",
+  "location": "Bay Area, San Fransisco",
+  "posted": "2026-09-08",
+  "rated_on": "2026-12-12",
+  "reason": "Field applications.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Field Application Engineer - Optical Circuit Switching",
+  "url": "https://jobs.ashbyhq.com/salience-labs/cb1e6590-334a-4739-b7a2-ac761e88ba5d"
+ },
+ "ashby:salience-labs:cf80ff1a-df40-46f5-8c4f-3fc5efbe609e": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "cf80ff1a-df40-46f5-8c4f-3fc5efbe609e",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/cf80ff1a-df40-46f5-8c4f-3fc5efbe609e"
+  },
+  "company": "Salience Labs",
+  "design_hits": [
+   "tapeout",
+   "PDK",
+   "photonic integrated circuit",
+   "PIC",
+   "photonic design"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "ashby:salience-labs:cf80ff1a-df40-46f5-8c4f-3fc5efbe609e",
+  "last_seen": "2026-12-19",
+  "location": "Oxford, United Kingdom",
+  "posted": "2026-11-03",
+  "rated_on": "2026-12-12",
+  "reason": "Physical verification (DRC/LVS).",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Physical Verification Engineer",
+  "url": "https://jobs.ashbyhq.com/salience-labs/cf80ff1a-df40-46f5-8c4f-3fc5efbe609e"
+ },
+ "ashby:salience-labs:d1ba6088-f967-4d7d-a4b0-7cecb7dceb89": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "d1ba6088-f967-4d7d-a4b0-7cecb7dceb89",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/d1ba6088-f967-4d7d-a4b0-7cecb7dceb89"
+  },
+  "company": "Salience Labs",
+  "design_hits": [
+   "tape-out",
+   "PDK",
+   "silicon photonics",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "ashby:salience-labs:d1ba6088-f967-4d7d-a4b0-7cecb7dceb89",
+  "last_seen": "2026-12-19",
+  "location": "Oxford, United Kingdom",
+  "posted": "2026-11-13",
+  "rated_on": "2026-12-12",
+  "reason": "Layout lead.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Photonics Layout Lead",
+  "url": "https://jobs.ashbyhq.com/salience-labs/d1ba6088-f967-4d7d-a4b0-7cecb7dceb89"
+ },
+ "ashby:salience-labs:e3dc839f-6288-4f9c-9918-b9103b5ac782": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "e3dc839f-6288-4f9c-9918-b9103b5ac782",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/e3dc839f-6288-4f9c-9918-b9103b5ac782"
+  },
+  "company": "Salience Labs",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "ashby:salience-labs:e3dc839f-6288-4f9c-9918-b9103b5ac782",
+  "last_seen": "2026-12-19",
+  "location": "Oxford, United Kingdom",
+  "posted": "2026-09-08",
+  "rated_on": "2026-12-12",
+  "reason": "Opto-mechanics.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Opto-Mechanical Engineer",
+  "url": "https://jobs.ashbyhq.com/salience-labs/e3dc839f-6288-4f9c-9918-b9103b5ac782"
+ },
+ "bamboohr:cnuic:33": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Cnuic Technologies",
+   "ext_id": "33",
+   "kind": "bamboohr",
+   "present": true,
+   "url": "https://cnuic.bamboohr.com/careers/33"
+  },
+  "company": "Cnuic Technologies",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "bamboohr:cnuic:33",
+  "last_seen": "2026-12-19",
+  "location": "Edinburgh, Edinburgh, City of",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Principal-level optical/opto-mechanical system design, not PIC devices.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Principal Member of Technical Staff - Optical Systems",
+  "url": "https://cnuic.bamboohr.com/careers/33"
+ },
+ "greenhouse:lightmatter:5204151008": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Lightmatter",
+   "ext_id": "5204151008",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5204151008?gh_jid=5204151008"
+  },
+  "company": "Lightmatter",
+  "design_hits": [
+   "photonic integrated circuit",
+   "silicon photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "Si",
+   "visa": "C16 francophone permit"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Senior Staff level, and system rather than device work. Work permit: C16 francophone route.",
+  "id": "greenhouse:lightmatter:5204151008",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4428082577",
+   "url": "https://www.linkedin.com/jobs/view/4428082577"
+  },
+  "location": "Toronto, ON",
+  "posted": "2026-04-28",
+  "rated_on": "2026-12-12",
+  "region": "CA",
+  "status": "open",
+  "tier": "later",
+  "title": "Sr. Staff Photonics Systems Engineer   ",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5204151008?gh_jid=5204151008",
+  "why": "Silicon-photonics system design for AI interconnect at Lightmatter in Toronto: feasibility, design and hardware validation with manufacturing partners."
+ },
+ "greenhouse:lightmatter:5407375008": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Lightmatter",
+   "ext_id": "5407375008",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5407375008?gh_jid=5407375008"
+  },
+  "company": "Lightmatter",
+  "design_hits": [
+   "silicon photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "greenhouse:lightmatter:5407375008",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4480295868",
+   "url": "https://www.linkedin.com/jobs/view/4480295868"
+  },
+  "location": "Toronto, ON",
+  "posted": "2026-09-10",
+  "rated_on": "2026-12-12",
+  "reason": "Senior Staff laser-system architecture.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": " Sr Staff Integrated Photonics Laser Systems Architect",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5407375008?gh_jid=5407375008"
+ },
+ "greenhouse:psiquantum:7727655003": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "PsiQuantum",
+   "ext_id": "7727655003",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7727655003"
+  },
+  "company": "PsiQuantum",
+  "design_hits": [
+   "silicon photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "greenhouse:psiquantum:7727655003",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4424641622",
+   "url": "https://www.linkedin.com/jobs/view/4424641622"
+  },
+  "location": "Daresbury, England",
+  "posted": "2026-06-05",
+  "rated_on": "2026-12-12",
+  "reason": "Mechanical design.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Mechanical Design Engineer – Photonic Hardware",
+  "url": "https://www.psiquantum.com/apply?gh_jid=7727655003"
+ },
+ "greenhouse:psiquantum:7728563003": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "PsiQuantum",
+   "ext_id": "7728563003",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7728563003"
+  },
+  "company": "PsiQuantum",
+  "design_hits": [
+   "waveguide",
+   "FDTD",
+   "silicon photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "greenhouse:psiquantum:7728563003",
+  "last_seen": "2026-12-19",
+  "location": "Daresbury, England",
+  "posted": "2026-05-08",
+  "rated_on": "2026-12-12",
+  "reason": "Optical fibre R&D.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Optical Fibre R&D Engineer",
+  "url": "https://www.psiquantum.com/apply?gh_jid=7728563003"
+ },
+ "greenhouse:psiquantum:8004824003": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "PsiQuantum",
+   "ext_id": "8004824003",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "https://www.psiquantum.com/apply?gh_jid=8004824003"
+  },
+  "company": "PsiQuantum",
+  "design_hits": [
+   "photonic integrated circuit",
+   "PIC",
+   "silicon photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "greenhouse:psiquantum:8004824003",
+  "last_seen": "2026-12-12",
+  "location": "Daresbury, England",
+  "posted": "2026-09-24",
+  "rated_on": "2026-12-12",
+  "reason": "Packaging and assembly.",
+  "region": "UK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Optical Packaging & Assembly Engineer",
+  "url": "https://www.psiquantum.com/apply?gh_jid=8004824003"
+ },
+ "greenhouse:quix-quantum:4328747101": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "QuiX Quantum",
+   "ext_id": "4328747101",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "http://quixquantum.com/careers/job?gh_jid=4328747101"
+  },
+  "company": "QuiX Quantum",
+  "design_hits": [
+   "modulator",
+   "Lumerical",
+   "gdsfactory",
+   "IPKISS",
+   "PDK",
+   "PIC",
+   "silicon nitride",
+   "electro-optic",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "SiN",
+   "years": "5+"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Asks for 5+ years of photonics design plus project leadership and mentoring. Their Photonic Design Engineer role is the entry point.",
+  "id": "greenhouse:quix-quantum:4328747101",
+  "last_seen": "2026-12-19",
+  "location": "Netherlands/Germany",
+  "posted": "2024-08-02",
+  "rated_on": "2026-12-12",
+  "region": "NL",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Advanced Photonic Design Engineer",
+  "url": "http://quixquantum.com/careers/job?gh_jid=4328747101",
+  "why": "Lead-level component design and layout at QuiX: Lumerical, IPKISS/GDSFactory, PDK development through the Lumerical API, silicon nitride and electro-optic modulators."
+ },
+ "greenhouse:quix-quantum:4365466101": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "QuiX Quantum",
+   "ext_id": "4365466101",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "http://quixquantum.com/careers/job?gh_jid=4365466101"
+  },
+  "company": "QuiX Quantum",
+  "design_hits": [
+   "Lumerical",
+   "gdsfactory",
+   "IPKISS",
+   "PDK",
+   "PIC",
+   "silicon nitride",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "SiN",
+   "visa": "not needed",
+   "years": "3+"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Listed since September 2024, so it may be an evergreen pipeline posting: ask whether it is an active hire. Asks for 3+ years of photonics design; count your PhD. Part of the job supports their PDK.",
+  "id": "greenhouse:quix-quantum:4365466101",
+  "last_seen": "2026-12-19",
+  "location": "Netherlands/Germany",
+  "posted": "2024-09-19",
+  "rated_on": "2026-12-12",
+  "region": "NL",
+  "status": "open",
+  "tier": "strong",
+  "title": "Photonic Design Engineer",
+  "url": "http://quixquantum.com/careers/job?gh_jid=4365466101",
+  "why": "Component design and simulation in Lumerical, PIC layout in IPKISS or GDSFactory, Python-scripted simulations and Git: your tool list exactly. Silicon nitride and quantum photonics are preferred, not required. Hybrid, one office day a week, in the Netherlands (Enschede) or Germany."
+ },
+ "greenhouse:quix-quantum:4381154101": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "QuiX Quantum",
+   "ext_id": "4381154101",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "http://quixquantum.com/careers/job?gh_jid=4381154101"
+  },
+  "company": "QuiX Quantum",
+  "design_hits": [
+   "modulator",
+   "Lumerical",
+   "gdsfactory",
+   "IPKISS",
+   "PDK",
+   "PIC",
+   "lithium niobate",
+   "silicon nitride",
+   "electro-optic",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "SiN + LN",
+   "visa": "not needed",
+   "years": "3+"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Wants RF back-end-of-line stack design and electrical crosstalk modelling, which you haven't done yet, and 3+ years. Listed since August 2024, so check it is active. Apply alongside their Photonic Design Engineer role.",
+  "id": "greenhouse:quix-quantum:4381154101",
+  "last_seen": "2026-12-19",
+  "location": "Netherlands/Germany",
+  "posted": "2024-08-19",
+  "rated_on": "2026-12-12",
+  "region": "NL",
+  "status": "open",
+  "tier": "good",
+  "title": "Optoelectronic Design Engineer",
+  "url": "http://quixquantum.com/careers/job?gh_jid=4381154101",
+  "why": "Electro-optic modulator design with material-specific modelling, Lumerical simulation, IPKISS/GDSFactory layout and Python, with lithium niobate on silicon nitride as a preferred platform. Your TFLN electro-optic compact models are directly relevant."
+ },
+ "greenhouse:quix-quantum:4769744101": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "QuiX Quantum",
+   "ext_id": "4769744101",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "http://quixquantum.com/careers/job?gh_jid=4769744101"
+  },
+  "company": "QuiX Quantum",
+  "design_hits": [
+   "modulator",
+   "PDK",
+   "PIC",
+   "integrated photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "years": "5+"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "A team-lead role asking for 5+ years and people management. Useful to know who would lead the design team you might join, not a target now.",
+  "id": "greenhouse:quix-quantum:4769744101",
+  "last_seen": "2026-12-19",
+  "location": "Netherlands/Germany",
+  "posted": "2026-01-29",
+  "rated_on": "2026-12-12",
+  "region": "NL",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Integrated Photonics Team leader ",
+  "url": "http://quixquantum.com/careers/job?gh_jid=4769744101",
+  "why": "Owns QuiX's photonic platform: component design, PDK, fabrication-tolerance analysis and foundry runs on Si, SiN and EO-modulator platforms."
+ },
+ "hibob:effect-photonics:3e16e7fe-ca20-4dd9-b868-6dd4a759c261": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Effect Photonics",
+   "ext_id": "3e16e7fe-ca20-4dd9-b868-6dd4a759c261",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://effectphotonics.careers.hibob.com/jobs/3e16e7fe-ca20-4dd9-b868-6dd4a759c261"
+  },
+  "company": "Effect Photonics",
+  "design_hits": [
+   "integrated photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:effect-photonics:3e16e7fe-ca20-4dd9-b868-6dd4a759c261",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4502934451",
+   "url": "https://www.linkedin.com/jobs/view/4502934451"
+  },
+  "location": "Eindhoven, Netherlands",
+  "posted": "2026-11-19",
+  "rated_on": "2026-12-12",
+  "reason": "Product architecture for optical sub-assemblies (packaging).",
+  "region": "NL",
+  "status": "open",
+  "tier": "reject",
+  "title": "Hardware Product Architect, Optical Sub-Assembly",
+  "url": "https://effectphotonics.careers.hibob.com/jobs/3e16e7fe-ca20-4dd9-b868-6dd4a759c261"
+ },
+ "hibob:effect-photonics:9998c861-8210-48a3-8748-53f5d22ab30f": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Effect Photonics",
+   "ext_id": "9998c861-8210-48a3-8748-53f5d22ab30f",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://effectphotonics.careers.hibob.com/jobs/9998c861-8210-48a3-8748-53f5d22ab30f"
+  },
+  "company": "Effect Photonics",
+  "design_hits": [
+   "PIC",
+   "integrated photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:effect-photonics:9998c861-8210-48a3-8748-53f5d22ab30f",
+  "last_seen": "2026-12-12",
+  "li": {
+   "id": "4497625000",
+   "url": "https://www.linkedin.com/jobs/view/4497625000"
+  },
+  "location": "Eindhoven, Netherlands",
+  "posted": "2025-12-02",
+  "rated_on": "2026-12-12",
+  "reason": "Reliability engineering.",
+  "region": "NL",
+  "status": "open",
+  "tier": "reject",
+  "title": "Principal Reliability Engineer - Photonics",
+  "url": "https://effectphotonics.careers.hibob.com/jobs/9998c861-8210-48a3-8748-53f5d22ab30f"
+ },
+ "hibob:effect-photonics:abbd2860-cd7a-4cd4-82a3-83d96e620440": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Effect Photonics",
+   "ext_id": "abbd2860-cd7a-4cd4-82a3-83d96e620440",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://effectphotonics.careers.hibob.com/jobs/abbd2860-cd7a-4cd4-82a3-83d96e620440"
+  },
+  "company": "Effect Photonics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:effect-photonics:abbd2860-cd7a-4cd4-82a3-83d96e620440",
+  "last_seen": "2026-12-12",
+  "location": "Eindhoven, Netherlands",
+  "posted": "2026-06-02",
+  "rated_on": "2026-12-12",
+  "reason": "Manufacturing engineering.",
+  "region": "NL",
+  "status": "open",
+  "tier": "reject",
+  "title": "Manufacturing Engineer – Photonics Products",
+  "url": "https://effectphotonics.careers.hibob.com/jobs/abbd2860-cd7a-4cd4-82a3-83d96e620440"
+ },
+ "hibob:xanadu:039b13ba-6149-4a51-ad63-55fd540193cd": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Xanadu",
+   "ext_id": "039b13ba-6149-4a51-ad63-55fd540193cd",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/039b13ba-6149-4a51-ad63-55fd540193cd"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "photonic integrated circuit"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:xanadu:039b13ba-6149-4a51-ad63-55fd540193cd",
+  "last_seen": "2026-12-12",
+  "location": "Toronto, Canada",
+  "posted": "2026-11-09",
+  "rated_on": "2026-12-12",
+  "reason": "Packaging.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Packaging Engineer - Optical Attach Process",
+  "url": "https://xanadu.careers.hibob.com/jobs/039b13ba-6149-4a51-ad63-55fd540193cd"
+ },
+ "hibob:xanadu:420dbf40-0cbb-4926-9b27-99a17bace5d8": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "420dbf40-0cbb-4926-9b27-99a17bace5d8",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/420dbf40-0cbb-4926-9b27-99a17bace5d8"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "waveguide",
+   "modulator",
+   "PIC",
+   "lithium niobate",
+   "electro-optic"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:xanadu:420dbf40-0cbb-4926-9b27-99a17bace5d8",
+  "last_seen": "2026-12-19",
+  "location": "Toronto, Canada",
+  "posted": "2026-11-09",
+  "rated_on": "2026-12-12",
+  "reason": "Homodyne detection experiments.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Photonics Engineer - Homodyne Detection",
+  "url": "https://xanadu.careers.hibob.com/jobs/420dbf40-0cbb-4926-9b27-99a17bace5d8"
+ },
+ "hibob:xanadu:4802488b-db4c-4f32-ad3c-8622568c0819": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "4802488b-db4c-4f32-ad3c-8622568c0819",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/4802488b-db4c-4f32-ad3c-8622568c0819"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "modulator",
+   "PIC",
+   "lithium niobate",
+   "electro-optic",
+   "integrated photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:xanadu:4802488b-db4c-4f32-ad3c-8622568c0819",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4496487292",
+   "url": "https://www.linkedin.com/jobs/view/4496487292"
+  },
+  "location": "Toronto, Canada",
+  "posted": "2026-08-14",
+  "rated_on": "2026-12-12",
+  "reason": "Experimentalist.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Photonic Engineer - Experimentalist",
+  "url": "https://xanadu.careers.hibob.com/jobs/4802488b-db4c-4f32-ad3c-8622568c0819"
+ },
+ "hibob:xanadu:52a47865-185a-4e4f-8a72-86b6015150ad": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Xanadu",
+   "ext_id": "52a47865-185a-4e4f-8a72-86b6015150ad",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/52a47865-185a-4e4f-8a72-86b6015150ad"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "waveguide",
+   "modulator",
+   "resonator",
+   "TFLN",
+   "lithium niobate",
+   "electro-optic",
+   "integrated photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "TFLN",
+   "visa": "C16 or IEC"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "They want deep, hands-on process experience on electro-optic materials. Toronto: C16 or IEC.",
+  "id": "hibob:xanadu:52a47865-185a-4e4f-8a72-86b6015150ad",
+  "last_seen": "2026-12-12",
+  "location": "Toronto, Canada",
+  "posted": "2026-10-01",
+  "rated_on": "2026-12-19",
+  "reason": "Process integration.",
+  "region": "CA",
+  "status": "open",
+  "tier": "later",
+  "title": "Process Integration Engineer",
+  "url": "https://xanadu.careers.hibob.com/jobs/52a47865-185a-4e4f-8a72-86b6015150ad",
+  "why": "Fallback: process development for TFLN photonic devices with foundry partners (splits, metrology, failure analysis). It uses your fab experience and your TFLN platform knowledge."
+ },
+ "hibob:xanadu:56f12c38-3bb1-43df-8d17-b9480e3fb7a2": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "56f12c38-3bb1-43df-8d17-b9480e3fb7a2",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/56f12c38-3bb1-43df-8d17-b9480e3fb7a2"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "modulator",
+   "resonator",
+   "electro-optic"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:xanadu:56f12c38-3bb1-43df-8d17-b9480e3fb7a2",
+  "last_seen": "2026-12-19",
+  "location": "Toronto, Canada",
+  "posted": "2026-08-14",
+  "rated_on": "2026-12-12",
+  "reason": "Experimental nonlinear optics.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Photonics Engineer - Experimental Nonlinear Optics",
+  "url": "https://xanadu.careers.hibob.com/jobs/56f12c38-3bb1-43df-8d17-b9480e3fb7a2"
+ },
+ "hibob:xanadu:afbe8503-0fed-43b0-966a-31c726064ab4": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "afbe8503-0fed-43b0-966a-31c726064ab4",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/afbe8503-0fed-43b0-966a-31c726064ab4"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "electro-optic"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:xanadu:afbe8503-0fed-43b0-966a-31c726064ab4",
+  "last_seen": "2026-12-19",
+  "location": "Toronto, Canada",
+  "posted": "2026-10-07",
+  "rated_on": "2026-12-12",
+  "reason": "Control systems architecture.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Staff Control Systems Architect - Photonic Quantum Computing",
+  "url": "https://xanadu.careers.hibob.com/jobs/afbe8503-0fed-43b0-966a-31c726064ab4"
+ },
+ "hibob:xanadu:e0fac04e-3ebf-4f5d-a952-465d71b9672a": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "e0fac04e-3ebf-4f5d-a952-465d71b9672a",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/e0fac04e-3ebf-4f5d-a952-465d71b9672a"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "modulator",
+   "photonic integrated circuit",
+   "PIC",
+   "integrated photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:xanadu:e0fac04e-3ebf-4f5d-a952-465d71b9672a",
+  "last_seen": "2026-12-19",
+  "location": "Toronto, Canada",
+  "posted": "2026-09-01",
+  "rated_on": "2026-12-12",
+  "reason": "Experimentalist.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Photonics Engineer - Experimentalist",
+  "url": "https://xanadu.careers.hibob.com/jobs/e0fac04e-3ebf-4f5d-a952-465d71b9672a"
+ },
+ "hibob:xanadu:e35f8dba-03b6-4bc8-a9e1-e1a4ee61ea93": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "e35f8dba-03b6-4bc8-a9e1-e1a4ee61ea93",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/e35f8dba-03b6-4bc8-a9e1-e1a4ee61ea93"
+  },
+  "company": "Xanadu",
+  "design_hits": [
+   "COMSOL",
+   "gdsfactory",
+   "tape-out",
+   "PDK"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "hibob:xanadu:e35f8dba-03b6-4bc8-a9e1-e1a4ee61ea93",
+  "last_seen": "2026-12-19",
+  "location": "Toronto, Canada",
+  "posted": "2026-09-01",
+  "rated_on": "2026-12-12",
+  "reason": "SNSPD layout.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Layout and Design Engineer - SNSPDs (Superconducting Nanowire Single Photon Detectors)",
+  "url": "https://xanadu.careers.hibob.com/jobs/e35f8dba-03b6-4bc8-a9e1-e1a4ee61ea93"
+ },
+ "hibob:xanadu:fa179125-845b-4a10-a648-75c1cc20bda4": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Xanadu",
+   "ext_id": "fa179125-845b-4a10-a648-75c1cc20bda4",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/fa179125-845b-4a10-a648-75c1cc20bda4"
+  },
+  "company": "Xanadu",
+  "design_hits": [],
+  "facts": {
+   "language": "English",
+   "visa": "C16 or IEC"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Operating and debugging setups, high-volume measurements: well below your level. Toronto: C16 or IEC.",
+  "id": "hibob:xanadu:fa179125-845b-4a10-a648-75c1cc20bda4",
+  "last_seen": "2026-12-12",
+  "location": "Toronto, Canada",
+  "posted": "2026-11-03",
+  "rated_on": "2026-12-19",
+  "reason": "Test.",
+  "region": "CA",
+  "status": "open",
+  "tier": "later",
+  "title": "Photonics Test Engineer",
+  "url": "https://xanadu.careers.hibob.com/jobs/fa179125-845b-4a10-a648-75c1cc20bda4",
+  "why": "Fallback: test and measurement of Xanadu's photonic chips, with automation and feedback to the design team."
+ },
+ "html:aeponyx:be7bbde76f3a": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Aeponyx",
+   "ext_id": "be7bbde76f3a",
+   "kind": "html",
+   "present": true,
+   "url": "https://www.aeponyx.com/careers"
+  },
+  "company": "Aeponyx",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:aeponyx:be7bbde76f3a",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Standing call for profiles, not an opening; packaging.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "PIC packaging designer",
+  "url": "https://www.aeponyx.com/careers"
+ },
+ "html:aeponyx:c5903bc18fb3": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Aeponyx",
+   "ext_id": "c5903bc18fb3",
+   "kind": "html",
+   "present": true,
+   "url": "https://www.aeponyx.com/careers"
+  },
+  "company": "Aeponyx",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:aeponyx:c5903bc18fb3",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Standing call for profiles on Aeponyx's page, not an opening; test role.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Optoelectronics test engineer",
+  "url": "https://www.aeponyx.com/careers"
+ },
+ "html:aeponyx:eee7c1b3510d": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Aeponyx",
+   "ext_id": "eee7c1b3510d",
+   "kind": "html",
+   "present": true,
+   "url": "https://www.aeponyx.com/careers"
+  },
+  "company": "Aeponyx",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:aeponyx:eee7c1b3510d",
+  "last_seen": "2026-12-19",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Standing call for profiles on Aeponyx's careers page (Montreal), not an open position.",
+  "region": "CA",
+  "status": "open",
+  "tier": "reject",
+  "title": "Photonics designer",
+  "url": "https://www.aeponyx.com/careers"
+ },
+ "html:bright-photonics:1c7f6afde9df": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Bright Photonics",
+   "ext_id": "1c7f6afde9df",
+   "kind": "html",
+   "present": true,
+   "url": "https://brightphotonics.eu/careers"
+  },
+  "company": "Bright Photonics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "The full posting couldn't be read: check the careers page for location and level.",
+  "id": "html:bright-photonics:1c7f6afde9df",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-19",
+  "reason": "Test engineer.",
+  "region": "NL",
+  "status": "open",
+  "tier": "later",
+  "title": "Photonic Integrated Circuits Test Engineer",
+  "url": "https://brightphotonics.eu/careers",
+  "why": "Fallback: PIC test at Bright Photonics, a design house, so close to their designers."
+ },
+ "html:bright-photonics:ecda873fcf4c": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Bright Photonics",
+   "ext_id": "ecda873fcf4c",
+   "kind": "html",
+   "present": true,
+   "url": "https://brightphotonics.eu/careers"
+  },
+  "company": "Bright Photonics",
+  "design_hits": [],
+  "facts": {
+   "language": "English",
+   "years": "4+"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "4+ years, high-speed RF design, and a lot of customer and project-management work. Their Senior Photonics Engineer role (2+ years) is the better way in.",
+  "id": "html:bright-photonics:ecda873fcf4c",
+  "last_seen": "2026-12-19",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "region": "NL",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Senior Photonics System & RF Engineer",
+  "url": "https://brightphotonics.eu/careers",
+  "why": "Photonic component design together with high-speed RF interfaces, at an independent PIC design house in Eindhoven."
+ },
+ "html:ipronics:29304d4b269e": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "iPronics",
+   "ext_id": "29304d4b269e",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "facts": {
+   "visa": "not needed"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "The full posting couldn't be read; senior level.",
+  "id": "html:ipronics:29304d4b269e",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4500572964",
+   "url": "https://www.linkedin.com/jobs/view/4500572964"
+  },
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-19",
+  "reason": "Validation and characterisation.",
+  "region": "ES",
+  "status": "open",
+  "tier": "later",
+  "title": "Senior Photonics Validation & Characterization Engineer",
+  "url": "https://ipronics.com/careers",
+  "why": "Fallback: validation and characterisation of iPronics programmable photonic chips (Valencia)."
+ },
+ "html:ipronics:5df3c0322761": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "iPronics",
+   "ext_id": "5df3c0322761",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Senior and system-level. Only the title is on their careers page, so read the full posting before deciding.",
+  "id": "html:ipronics:5df3c0322761",
+  "last_seen": "2026-12-19",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "region": "ES",
+  "status": "open",
+  "tier": "later",
+  "title": "Senior PIC Systems Engineer",
+  "url": "https://ipronics.com/careers",
+  "why": "System-level PIC work at iPronics, next to the PIC Architectures role."
+ },
+ "html:ipronics:7760986b8138": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "iPronics",
+   "ext_id": "7760986b8138",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "facts": {
+   "platform": "III-V"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "III-V active-device physics (gain, epitaxy) rather than waveguide devices. Only the title is on their careers page; the Photonic IC Designer role there fits you far better.",
+  "id": "html:ipronics:7760986b8138",
+  "last_seen": "2026-12-19",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "region": "ES",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Semiconductor Optical Amplifier (SOA) Development Engineer",
+  "url": "https://ipronics.com/careers",
+  "why": "Semiconductor optical amplifier development for iPronics' optical switches in Valencia."
+ },
+ "html:ipronics:902ec288992a": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "iPronics",
+   "ext_id": "902ec288992a",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:ipronics:902ec288992a",
+  "last_seen": "2026-12-19",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Layout implementation, not design.",
+  "region": "ES",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Photonics Layout Engineer",
+  "url": "https://ipronics.com/careers"
+ },
+ "html:ipronics:a6ac39598d39": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "iPronics",
+   "ext_id": "a6ac39598d39",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "facts": {
+   "visa": "not needed"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "The full posting couldn't be read; system level, further from devices than their PIC characterisation role.",
+  "id": "html:ipronics:a6ac39598d39",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-19",
+  "reason": "System validation.",
+  "region": "ES",
+  "status": "open",
+  "tier": "later",
+  "title": "Validation Engineer – Photonic systems",
+  "url": "https://ipronics.com/careers",
+  "why": "Fallback: validation of iPronics photonic systems."
+ },
+ "html:ipronics:a7ad1c2b38a1": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "iPronics",
+   "ext_id": "a7ad1c2b38a1",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:ipronics:a7ad1c2b38a1",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "III-V reliability.",
+  "region": "ES",
+  "status": "open",
+  "tier": "reject",
+  "title": "III-V Photonics Reliability Engineer",
+  "url": "https://ipronics.com/careers"
+ },
+ "html:ipronics:d1602c6e606f": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "iPronics",
+   "ext_id": "d1602c6e606f",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "facts": {
+   "visa": "not needed"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "The full posting couldn't be read.",
+  "id": "html:ipronics:d1602c6e606f",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-19",
+  "reason": "PIC characterisation.",
+  "region": "ES",
+  "status": "open",
+  "tier": "later",
+  "title": "Validation Engineer – PIC characterization",
+  "url": "https://ipronics.com/careers",
+  "why": "Fallback: PIC characterisation at iPronics (Valencia)."
+ },
+ "html:ipronics:fe99d5592aac": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "iPronics",
+   "ext_id": "fe99d5592aac",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:ipronics:fe99d5592aac",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Process integration (active alignment).",
+  "region": "ES",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Process Integration Engineer – Optical Active Alignment",
+  "url": "https://ipronics.com/careers"
+ },
+ "html:scantinel-photonics:bbb6e3865af8": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Scantinel Photonics",
+   "ext_id": "bbb6e3865af8",
+   "kind": "html",
+   "present": true,
+   "url": "https://scantinel.com/careers/"
+  },
+  "company": "Scantinel Photonics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:scantinel-photonics:bbb6e3865af8",
+  "last_seen": "2026-12-12",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Wafer-level packaging.",
+  "region": "DE",
+  "status": "open",
+  "tier": "reject",
+  "title": "Silicon Photonics Wafer Level Packaging Design Engineer (f/m/d)",
+  "url": "https://scantinel.com/careers/"
+ },
+ "html:sparrow-quantum:b833343375f8": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Sparrow Quantum",
+   "ext_id": "b833343375f8",
+   "kind": "html",
+   "present": true,
+   "url": "https://sparrowquantum.com/careers/"
+  },
+  "company": "Sparrow Quantum",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:sparrow-quantum:b833343375f8",
+  "last_seen": "2026-12-19",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Quantum optics physicist.",
+  "region": "DK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Physicist specialized in quantum optics",
+  "url": "https://sparrowquantum.com/careers/"
+ },
+ "html:sparrow-quantum:e7cbe37d9607": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Sparrow Quantum",
+   "ext_id": "e7cbe37d9607",
+   "kind": "html",
+   "present": true,
+   "url": "https://sparrowquantum.com/careers/"
+  },
+  "company": "Sparrow Quantum",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "html:sparrow-quantum:e7cbe37d9607",
+  "last_seen": "2026-12-19",
+  "location": "",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Experimental quantum photonics.",
+  "region": "DK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Quantum Photonics Engineer",
+  "url": "https://sparrowquantum.com/careers/"
+ },
+ "li:4361990356": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "200+"
+   ]
+  ],
+  "company": "microTECH Global, for a BE/NL R&D organisation",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "PhD + 3 years, a track record leading modulator projects, and RF modelling. Recruiter posting, so ask who the employer is.",
+  "id": "li:4361990356",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "200+",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4361990356",
+   "url": "https://www.linkedin.com/jobs/view/4361990356"
+  },
+  "location": "Ghent, Belgium",
+  "posted": "2026-10-10",
+  "posted_note": "2026-10-10",
+  "rated_on": "2026-12-02",
+  "region": "BE",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Photonics Design Engineer – High-Speed Modulators",
+  "url": "https://www.linkedin.com/jobs/view/4361990356",
+  "why": "New high-speed modulator concepts (ring and MZM), RF line design and new materials, with IPKISS listed. Very close to the device path you want."
+ },
+ "li:4412169326": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "57"
+   ],
+   [
+    "2026-12-12",
+    "61"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "PsiQuantum",
+   "ext_id": "7728495003",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7728495003"
+  },
+  "company": "PsiQuantum",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Senior level, and BeamPROP is preferred. UK visa needed.",
+  "id": "li:4412169326",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "61",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4412169326",
+   "url": "https://www.linkedin.com/jobs/view/4412169326"
+  },
+  "location": "Daresbury, UK",
+  "posted": "2026-10-06",
+  "posted_note": "2026-10-06",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "open",
+  "tier": "good",
+  "title": "Senior Photonics Engineer, Optical Interfaces",
+  "url": "https://www.linkedin.com/jobs/view/4412169326",
+  "why": "New device concepts for ultra-low-loss mode conversion between dissimilar waveguide platforms, with explicit fabrication-tolerance sensitivity studies and hands-on validation. Welcomes candidates from research groups."
+ },
+ "li:4417141968": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "160"
+   ],
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "9007d9ae-2107-4b3b-80c8-ee8bc7c54425",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/9007d9ae-2107-4b3b-80c8-ee8bc7c54425"
+  },
+  "company": "Salience Labs",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [
+   "closed_on_linkedin_open_on_site"
+  ],
+  "gap": "Back on Salience's own Ashby board (12 Dec) as Photonics Design Engineer, so apply there. Wants silicon photonics or InP platform experience: lean on your SOI waveguide work from the PhD. UK visa needed.",
+  "id": "li:4417141968",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4417141968",
+   "url": "https://www.linkedin.com/jobs/view/4417141968"
+  },
+  "location": "Abingdon, near Oxford, UK",
+  "posted": "2026-10-16",
+  "posted_note": "2026-10-16",
+  "rated_on": "2026-12-12",
+  "region": "UK",
+  "status": "open",
+  "tier": "strong",
+  "title": "Photonics Design Engineer (Senior / Lead / Principal)",
+  "url": "https://jobs.ashbyhq.com/salience-labs/9007d9ae-2107-4b3b-80c8-ee8bc7c54425",
+  "why": "Purely device-level: theoretical analysis, EM simulation and new component designs for optical-switching PICs, validated against measurement. Publications and patents count as track record, and you have three patents."
+ },
+ "li:4431549474": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "88"
+   ],
+   [
+    "2026-12-12",
+    "98"
+   ],
+   [
+    "2026-12-19",
+    "102"
+   ]
+  ],
+  "company": "Molex",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Silicon photonics and CMOS back-end process knowledge expected. Ottawa is outside Quebec, so the C16 route applies.",
+  "id": "li:4431549474",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "102",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4431549474",
+   "url": "https://www.linkedin.com/jobs/view/4431549474"
+  },
+  "location": "Nepean (Ottawa), Canada",
+  "posted": "2026-10-15",
+  "posted_note": "2026-10-15",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "open",
+  "tier": "good",
+  "title": "Senior Si Photonics Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4431549474",
+  "why": "Passive and active silicon photonics component design (Lumerical, COMSOL, FIMMPROP) for PAM4, coherent and co-packaged optics, with design of experiments and EVT/DVT data analysis."
+ },
+ "li:4437060545": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "54"
+   ],
+   [
+    "2026-12-12",
+    "62"
+   ],
+   [
+    "2026-12-19",
+    "64"
+   ]
+  ],
+  "company": "ABGi, for a Grenoble client",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "3+ years and several commercial tape-outs required. It goes through a recruiter, so ask who the client is.",
+  "id": "li:4437060545",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "64",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4437060545",
+   "url": "https://www.linkedin.com/jobs/view/4437060545"
+  },
+  "location": "Grenoble, France",
+  "posted": "2026-10-04",
+  "posted_note": "2026-10-04",
+  "rated_on": "2026-12-02",
+  "region": "FR",
+  "status": "open",
+  "tier": "good",
+  "title": "Concepteur de composants photoniques silicium",
+  "url": "https://www.linkedin.com/jobs/view/4437060545",
+  "why": "Silicon photonics component design (modulators, couplers, filters, detectors), Lumerical FDTD/EME, PDK and DRC compliance, measurement-driven iteration. A clean device-design job."
+ },
+ "li:4443784620": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "47"
+   ]
+  ],
+  "closed_on": "2026-12-09",
+  "company": "Black Semiconductor",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Layout and implementation heavy.",
+  "id": "li:4443784620",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "47",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4443784620",
+   "url": "https://www.linkedin.com/jobs/view/4443784620"
+  },
+  "location": "Aachen, Germany",
+  "posted": "2026-10-14",
+  "posted_note": "2026-10-14",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "closed",
+  "tier": "later",
+  "title": "Photonics Circuit Designer",
+  "url": "https://www.linkedin.com/jobs/view/4443784620",
+  "why": "Schematic, layout and full-chip assembly of PDK-compliant PICs: the circuit step after device design."
+ },
+ "li:4449483696": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "200+"
+   ]
+  ],
+  "company": "Seaborough",
+  "design_hits": [
+   "photonic integrated circuit",
+   "integrated photonics"
+  ],
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "id": "li:4449483696",
+  "last_seen": "2026-12-12",
+  "li": {
+   "applicants": "200+",
+   "checked": "2026-12-12",
+   "closed": false,
+   "id": "4449483696",
+   "url": "https://www.linkedin.com/jobs/view/4449483696"
+  },
+  "location": "Amsterdam, North Holland, Netherlands",
+  "posted": "2026-11-17",
+  "rated_on": "2026-12-13",
+  "reason": "Materials science (luminescent nanomaterials).",
+  "region": "NL",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "reject",
+  "title": "Materials Scientist / Engineer – Luminescent Nanomaterials for Photonic Integrated Circuits",
+  "url": "https://www.linkedin.com/jobs/view/4449483696"
+ },
+ "li:4455375975": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "134"
+   ],
+   [
+    "2026-12-19",
+    "135"
+   ]
+  ],
+  "company": "TOPTICA Photonics",
+  "design_hits": [
+   "Lumerical",
+   "gdsfactory",
+   "PIC",
+   "Tidy3D"
+  ],
+  "facts": {
+   "language": "German (posting in German)",
+   "platform": "PIC (laser integration)",
+   "visa": "not needed",
+   "years": "not stated"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "The posting is written entirely in German, so expect German to be needed day to day. It also wants lab experience with lasers and PIC characterisation. 134 applicants.",
+  "id": "li:4455375975",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "135",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4455375975",
+   "url": "https://www.linkedin.com/jobs/view/4455375975"
+  },
+  "location": "Gräfelfing, Bavaria, Germany",
+  "posted": "2026-12-02",
+  "rated_on": "2026-12-13",
+  "region": "DE",
+  "seniority": "Not Applicable",
+  "status": "open",
+  "tier": "stretch",
+  "title": "R&D Engineer Photonic Integrated Systems (PIC)",
+  "url": "https://www.linkedin.com/jobs/view/4455375975",
+  "why": "Simulation, design and layout of PIC components for narrow-linewidth diode lasers, foundry coordination, then characterisation and demonstrators. Lumerical, Tidy3D and gdsfactory are named."
+ },
+ "li:4457494490": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-09",
+  "company": "Lightmatter",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Very senior, and needs high-speed lab and analog co-design depth.",
+  "id": "li:4457494490",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4457494490",
+   "url": "https://www.linkedin.com/jobs/view/4457494490"
+  },
+  "location": "Toronto, Canada",
+  "posted": "2026-10-07",
+  "posted_note": "2026-10-07",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "closed",
+  "tier": "later",
+  "title": "Staff/Sr Staff Electro-Optic Codesign Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4457494490",
+  "why": "Electro-optic link simulation from device to BER, Monte-Carlo and PVT corner analysis, simulation-to-silicon closure."
+ },
+ "li:4469011431": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "135"
+   ],
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-12",
+  "company": "Coherent",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Strong RF design and hands-on high-speed characterisation of semiconductor lasers are required. German is a plus.",
+  "id": "li:4469011431",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4469011431",
+   "url": "https://www.linkedin.com/jobs/view/4469011431"
+  },
+  "location": "Zurich, Switzerland",
+  "posted": "2026-10-14",
+  "posted_note": "2026-10-14",
+  "rated_on": "2026-12-02",
+  "region": "CH",
+  "status": "closed",
+  "tier": "stretch",
+  "title": "High-Speed Photonic Technology Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4469011431",
+  "why": "High-speed photonic device design and simulation from concept to production transfer, without leaving Zurich."
+ },
+ "li:4473272522": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "85"
+   ],
+   [
+    "2026-12-12",
+    "112"
+   ],
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "company": "EDWATEC",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Includes building their PDK and customer meetings, the part you want less of. Listed as entry level, so check seniority and salary early.",
+  "id": "li:4473272522",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4473272522",
+   "url": "https://www.linkedin.com/jobs/view/4473272522"
+  },
+  "location": "Lausanne, Switzerland",
+  "posted": "2026-10-03",
+  "posted_note": "2026-10-03",
+  "rated_on": "2026-12-02",
+  "region": "CH",
+  "status": "open",
+  "status_note": "Still listed on edwatec.com/career on 2026-12-19; LinkedIn page not readable.",
+  "tier": "strong",
+  "title": "Photonics Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4473272522",
+  "why": "EPFL spin-off with an erbium-doped PIC platform. Component design (couplers, resonators, gain sections), FDTD/FEM, IPKISS or GDSFactory, fabrication-tolerance evaluation, Python and version control. Nearly a mirror of your skill set, and you stay in Switzerland."
+ },
+ "li:4474364670": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "46"
+   ],
+   [
+    "2026-12-12",
+    "61"
+   ],
+   [
+    "2026-12-19",
+    "65"
+   ]
+  ],
+  "company": "Coherent",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "A product and project lead role rather than hands-on design, and it expects NPI experience you don't have yet.",
+  "id": "li:4474364670",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "65",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4474364670",
+   "url": "https://www.linkedin.com/jobs/view/4474364670"
+  },
+  "location": "Stockholm, Sweden",
+  "posted": "2026-10-23",
+  "posted_note": "2026-10-23",
+  "rated_on": "2026-12-02",
+  "region": "SE",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Technical Lead, Optoelectronics",
+  "url": "https://www.linkedin.com/jobs/view/4474364670",
+  "why": "Technical ownership of optoelectronic products through new-product introduction: specifications, design reviews, yield and cost drivers, qualification."
+ },
+ "li:4475788053": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Q.ANT",
+   "ext_id": "2612045",
+   "kind": "personio",
+   "present": true,
+   "url": "https://q-ant-gmbh.jobs.personio.com/job/2612045"
+  },
+  "company": "Q.ANT",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Senior, packaging-heavy.",
+  "id": "li:4475788053",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4475788053",
+   "url": "https://www.linkedin.com/jobs/view/4475788053"
+  },
+  "location": "Stuttgart, Germany",
+  "posted": "2026-10-08",
+  "posted_note": "2026-10-08",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "open",
+  "tier": "later",
+  "title": "(Senior) PIC Design Engineer – Architecture & Fiber Coupling",
+  "url": "https://www.linkedin.com/jobs/view/4475788053",
+  "why": "Fiber-to-chip coupling and on-chip computing architectures, technical lead for components."
+ },
+ "li:4475993793": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Lightmatter",
+   "ext_id": "5356009008",
+   "kind": "greenhouse",
+   "present": true,
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5356009008?gh_jid=5356009008"
+  },
+  "company": "Lightmatter",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "PDK-centred, which you said you don't enjoy, and Staff level (PhD + 3 years). Keep it as a fallback, not a target.",
+  "id": "li:4475993793",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4475993793",
+   "url": "https://www.linkedin.com/jobs/view/4475993793"
+  },
+  "location": "Toronto, Canada",
+  "posted": "2026-10-08",
+  "posted_note": "2026-10-08",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "open",
+  "tier": "later",
+  "title": "Staff Photonics Design & PDK Modeling Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4475993793",
+  "why": "Compact models for active and passive devices, p-cells, test structures, model-to-silicon fitting, CI pipelines. Almost exactly your current Lightium job, at a $4.4B company."
+ },
+ "li:4477196422": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-12",
+  "company": "IQM Quantum Computers",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "An experimental lab job in a dilution refrigerator, not device design. Only worth it if cryogenic photonics appeals.",
+  "id": "li:4477196422",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4477196422",
+   "url": "https://www.linkedin.com/jobs/view/4477196422"
+  },
+  "location": "Espoo, Finland",
+  "posted": "2026-10-30",
+  "posted_note": "2026-10-30",
+  "rated_on": "2026-12-02",
+  "region": "FI",
+  "status": "closed",
+  "tier": "stretch",
+  "title": "Senior Quantum Engineer, Photonics",
+  "url": "https://www.linkedin.com/jobs/view/4477196422",
+  "why": "Optical links between room-temperature electronics and superconducting qubits: characterise cryogenic modulators, photodiodes and lasers, and measure how they affect qubit gates. Uses your bench and characterisation skills."
+ },
+ "li:4479382176": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "38"
+   ],
+   [
+    "2026-12-12",
+    "51"
+   ],
+   [
+    "2026-12-19",
+    "52"
+   ]
+  ],
+  "company": "CEA-Leti",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "A fixed-term contract: a second listing of the same job says CDD of 36 months. Layout is in Cadence SKILL, which is new to you.",
+  "id": "li:4479382176",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "52",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4479382176",
+   "url": "https://www.linkedin.com/jobs/view/4479382176"
+  },
+  "location": "Grenoble, France",
+  "posted": "2026-10-16",
+  "posted_note": "2026-10-16",
+  "rated_on": "2026-12-02",
+  "region": "FR",
+  "status": "open",
+  "tier": "good",
+  "title": "Ingénieur-Chercheur Design Photonique Quantique",
+  "url": "https://www.linkedin.com/jobs/view/4479382176",
+  "why": "Passive component design for quantum communication and computing, Lumerical EME/FDTD, prober measurements, plus publications and patents. A research-industry hybrid that keeps the academic door open."
+ },
+ "li:4480926687": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "233bb653-a6dd-43cf-9470-4c7aa6dd9c92",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/233bb653-a6dd-43cf-9470-4c7aa6dd9c92"
+  },
+  "company": "Xanadu",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Requires deep third-order nonlinear and quantum optics expertise, which is outside your background.",
+  "id": "li:4480926687",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4480926687",
+   "url": "https://www.linkedin.com/jobs/view/4480926687"
+  },
+  "location": "Toronto, Canada",
+  "posted": "2026-10-19",
+  "posted_note": "2026-10-19",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Senior Photonics Design Engineer – Integrated Nonlinear Optics",
+  "url": "https://www.linkedin.com/jobs/view/4480926687",
+  "why": "Component design with wafer variation and DfM, aimed at squeezed-light sources."
+ },
+ "li:4481247375": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "200+"
+   ],
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-13",
+  "company": "ASML",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Foundry tape-out experience is expected. The Senior variant asks for 4+ years.",
+  "id": "li:4481247375",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4481247375",
+   "url": "https://www.linkedin.com/jobs/view/4481247375"
+  },
+  "location": "Veldhoven, Netherlands",
+  "posted": "2026-10-19",
+  "posted_note": "2026-10-19",
+  "rated_on": "2026-12-02",
+  "region": "NL",
+  "status": "closed",
+  "status_note": "Closed on LinkedIn; ASML's own posting page (J00353526) returns 404 on 13 Dec.",
+  "tier": "good",
+  "title": "Integrated Optics Researcher",
+  "url": "https://www.linkedin.com/jobs/view/4481247375",
+  "why": "PIC design and specification for sensing in lithography and metrology tools, and you design the characterisation setup yourself. That fits your custom optical bench and FDTD/EME/FEM background. The non-senior version was posted on the day of the search."
+ },
+ "li:4483102577": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "company": "Aegiq",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Quantum-computing context, and electro-optic co-design with drive electronics. UK visa needed; the posting does not mention sponsorship, so ask.",
+  "id": "li:4483102577",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4483102577",
+   "url": "https://www.linkedin.com/jobs/view/4483102577"
+  },
+  "location": "Sheffield, UK",
+  "posted": "2026-10-23",
+  "posted_note": "2026-10-23",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "open",
+  "tier": "strong",
+  "title": "Photonics Design Engineer – Photonic Integrated Circuits",
+  "url": "https://www.linkedin.com/jobs/view/4483102577",
+  "why": "Component design (waveguides, couplers, phase shifters, modulators, resonators, detectors), circuit simulation with sensitivity to fabrication tolerances, p-cells and DRC, foundry process variation and yield, then your own test plans and electro-optic measurements. Device-first with a clear path to circuits."
+ },
+ "li:4483457719": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-12",
+  "company": "ZEISS",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Blocked for now: the earlier version of this posting required \"very good written and spoken German\". The repost is the same role, so assume it still does.",
+  "id": "li:4483457719",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4483457719",
+   "url": "https://www.linkedin.com/jobs/view/4483457719"
+  },
+  "location": "Oberkochen or Ulm, Germany",
+  "posted": "2026-10-30",
+  "posted_note": "reposted 2026-10-30",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "closed",
+  "tier": "stretch",
+  "title": "Designer Integrated Photonics",
+  "url": "https://www.linkedin.com/jobs/view/4483457719",
+  "why": "Strong technical match: waveguides, modulators, detectors, Lumerical + COMSOL, inside a ZEISS-backed PIC startup."
+ },
+ "li:4483684541": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "77"
+   ]
+  ],
+  "company": "Broadcom",
+  "design_hits": [
+   "Lumerical",
+   "electro-optic"
+  ],
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "id": "li:4483684541",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "77",
+   "checked": "2026-12-12",
+   "closed": false,
+   "id": "4483684541",
+   "url": "https://www.linkedin.com/jobs/view/4483684541"
+  },
+  "location": "Regensburg, Bavaria, Germany",
+  "posted": "2026-12-09",
+  "rated_on": "2026-12-13",
+  "reason": "Lens and transceiver package optical design (Zemax), project lead, 8+ years.",
+  "region": "DE",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "reject",
+  "title": "R&D Engineer Project lead and optical design",
+  "url": "https://www.linkedin.com/jobs/view/4483684541"
+ },
+ "li:4484031517": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "Plessey",
+  "design_hits": [
+   "Lumerical",
+   "FDTD",
+   "COMSOL"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "GaAs VCSEL",
+   "visa": "UK sponsorship needed",
+   "years": "senior"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "The device is a VCSEL: semiconductor laser physics (gain, carrier dynamics, epitaxy) that you haven't worked on. Plymouth, and UK visa needed.",
+  "id": "li:4484031517",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4484031517",
+   "url": "https://www.linkedin.com/jobs/view/4484031517"
+  },
+  "location": "England, United Kingdom",
+  "posted": "2026-11-24",
+  "rated_on": "2026-12-13",
+  "region": "UK",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Senior Photonics Simulation Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4484031517",
+  "why": "FDTD and COMSOL modelling, parametric studies and model-versus-measurement validation, the same method as your work."
+ },
+ "li:4484655616": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "iPronics",
+   "ext_id": "c42254a888ff",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Circuit level and software heavy (in-house Python tools). Your later step, at the same company as the designer role above.",
+  "id": "li:4484655616",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4495405128",
+   "url": "https://www.linkedin.com/jobs/view/4495405128"
+  },
+  "location": "Valencia, Spain",
+  "posted": "2026-11-03",
+  "posted_note": "2026-11-03",
+  "rated_on": "2026-12-02",
+  "region": "ES",
+  "status": "open",
+  "tier": "later",
+  "title": "PIC Architectures Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4484655616",
+  "why": "Optical-switch architectures and programmable circuits: circuit-level simulation, routing algorithms, and the effect of fabrication variation on circuit performance."
+ },
+ "li:4484932975": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "company": "IC Resources, for a London client",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [
+   "linkedin_closed_unverified"
+  ],
+  "gap": "III-V device experience (lasers, amplifiers) is required. Recruiter posting, and UK visa needed.",
+  "id": "li:4484932975",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4484932975",
+   "url": "https://www.linkedin.com/jobs/view/4484932975"
+  },
+  "location": "London area, UK",
+  "posted": "2026-10-29",
+  "posted_note": "2026-10-29",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "verify",
+  "tier": "good",
+  "title": "PIC Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4484932975",
+  "why": "Active and passive component design for AI/HPC across III-V, silicon and SiN: FDTD and EME, layout and PDKs, foundry tape-outs, DfM throughout. GDSFactory and Python are named."
+ },
+ "li:4484933969": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-12",
+  "company": "IC Resources, for a Ghent client",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Needs control-loop and high-speed electronics depth.",
+  "id": "li:4484933969",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4484933969",
+   "url": "https://www.linkedin.com/jobs/view/4484933969"
+  },
+  "location": "Ghent, Belgium",
+  "posted": "2026-10-29",
+  "posted_note": "reposted 2026-10-29",
+  "rated_on": "2026-12-02",
+  "region": "BE",
+  "status": "closed",
+  "tier": "later",
+  "title": "PIC Design Engineer – Optical Circuit Switching",
+  "url": "https://www.linkedin.com/jobs/view/4484933969",
+  "why": "Switch architectures, control loops and calibration, demonstrators."
+ },
+ "li:4484995008": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "48"
+   ],
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "IC Resources, for a Hanover start-up",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [
+   "linkedin_closed_unverified"
+  ],
+  "gap": "Small team, so a lot of ownership early. Recruiter posting, so ask who the company is.",
+  "id": "li:4484995008",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4484995008",
+   "url": "https://www.linkedin.com/jobs/view/4484995008"
+  },
+  "location": "Hanover, Germany",
+  "posted": "2026-10-29",
+  "posted_note": "2026-10-29",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "verify",
+  "tier": "good",
+  "title": "Photonics Engineer (PIC Design)",
+  "url": "https://www.linkedin.com/jobs/view/4484995008",
+  "why": "Move a proven fibre-based photonic-computing architecture onto a PIC: component and circuit design, foundry tape-outs, first-device characterisation. Lumerical, COMSOL, IPKISS and GDSFactory are named, along with cleanroom and characterisation experience."
+ },
+ "li:4485757211": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "58"
+   ],
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "Dream Photonics",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [
+   "linkedin_closed_unverified"
+  ],
+  "gap": "Free-form micro-optics more than waveguide devices, at a small start-up. Work permit: C16 route (Vancouver is outside Quebec).",
+  "id": "li:4485757211",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4496209864",
+   "url": "https://www.linkedin.com/jobs/view/4496209864"
+  },
+  "location": "Vancouver, Canada",
+  "posted": "2026-11-02",
+  "posted_note": "2026-11-02",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "verify",
+  "tier": "good",
+  "title": "Photonics Engineer, R&D",
+  "url": "https://www.linkedin.com/jobs/view/4485757211",
+  "why": "Design 3D-printed micro-optic couplers that connect lasers, fibres and PICs, build the simulation workflows for them, and do the PIC layout for coupler test chips."
+ },
+ "li:4486310280": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "44c0ce50-f5e4-447e-94ba-54cfb100e585",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/44c0ce50-f5e4-447e-94ba-54cfb100e585"
+  },
+  "company": "Salience Labs",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "No longer on Salience's own job list (21 Nov), so it may be filled. Model- and PDK-centred, which you said you don't enjoy. A fallback, and useful as a way in to Salience if the design role there is too crowded.",
+  "id": "li:4486310280",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4486310280",
+   "url": "https://www.linkedin.com/jobs/view/4486310280"
+  },
+  "location": "Abingdon, near Oxford, UK",
+  "posted": "2026-11-03",
+  "posted_note": "2026-11-03",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "open",
+  "tier": "later",
+  "title": "Photonic Component Modelling Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4486310280",
+  "why": "Compact and behavioural models of modulators, switches and detectors across process corners, parameter extraction from lab data, PDK regression testing. Almost exactly your current Lightium work."
+ },
+ "li:4486614851": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-13",
+  "company": "Quandela",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "None serious. Quantum knowledge is a plus, not a requirement. Still absent from Quandela's own careers page on 2 Dec, so it may have been pulled; ask the recruiter when you apply for the PIC Design Engineer role. Apply alongside the PIC Design Engineer role, or ask which one fits better.",
+  "id": "li:4486614851",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4486614851",
+   "url": "https://www.linkedin.com/jobs/view/4486614851"
+  },
+  "location": "Massy, France",
+  "posted": "2026-11-07",
+  "posted_note": "2026-11-07",
+  "rated_on": "2026-12-02",
+  "region": "FR",
+  "status": "closed",
+  "status_note": "Closed on LinkedIn and not on Quandela's own Workable board (checked 11 and 13 Dec); the board's PIC Design Engineer with the same tasks is open.",
+  "tier": "strong",
+  "title": "Senior PIC Design Engineer – Quantum Photonics & Simulation",
+  "url": "https://www.linkedin.com/jobs/view/4486614851",
+  "why": "Design of waveguides, interferometers, phase shifters and reconfigurable elements with EM and thermal simulation, explicitly aimed at robustness against fabrication variability. Lumerical, GDSFactory or IPKISS, tape-outs with external foundries, and next-generation high-speed and new-material components. They say they welcome strong PhD profiles, and industrial PIC experience is a bonus."
+ },
+ "li:4488229892": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-13",
+  "company": "Lumiphase",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Wants hands-on high-speed modulator design to a customer specification, plus RF tools (HFSS, CST). Apply to both Lumiphase roles and let them place you.",
+  "id": "li:4488229892",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4488229892",
+   "url": "https://www.linkedin.com/jobs/view/4488229892"
+  },
+  "location": "Stäfa (Zurich), Switzerland · part- or full-time",
+  "posted": "2026-11-11",
+  "posted_note": "2026-11-11",
+  "rated_on": "2026-12-02",
+  "region": "CH",
+  "status": "closed",
+  "status_note": "Reposted on LinkedIn on 11 Dec as li:4499183334 (same text).",
+  "tier": "good",
+  "title": "High-Speed Photonics Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4488229892",
+  "why": "High-speed BTO modulators: device models and design concepts, validation of simulation models against measured data, EO co-design with analog IC designers, RF electro-optic tests. TFLN is named as an accepted platform, and model-versus-measurement validation is your Lightium compact-model work."
+ },
+ "li:4488246062": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-13",
+  "company": "Lumiphase",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Lumiphase's own careers page still lists no openings (2 Dec), so this exists only on LinkedIn; you can also write to talents@lumiphase.com. Wants experience taping out on commercial silicon-photonics foundries and leading chip design to customer specifications. Frame your Lightium R&D-run cells and PDK work as that.",
+  "id": "li:4488246062",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": true,
+   "id": "4488246062",
+   "url": "https://www.linkedin.com/jobs/view/4488246062"
+  },
+  "location": "Stäfa (Zurich), Switzerland",
+  "posted": "2026-11-11",
+  "posted_note": "2026-11-11",
+  "rated_on": "2026-12-02",
+  "region": "CH",
+  "status": "closed",
+  "status_note": "Reposted on LinkedIn on 11 Dec as li:4499186299 (same text).",
+  "tier": "strong",
+  "title": "R&D Photonic Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4488246062",
+  "why": "Barium titanate electro-optic modulator start-up 25 km from Zurich. Design and layout of components and full chips for foundry tape-outs, DFM and DFT, validation with statistical analysis of measured data. Lumerical or COMSOL plus IPKISS or GDSFactory p-cells, explicitly. High-speed EO modulator design is a plus. You would not have to move."
+ },
+ "li:4488426163": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ],
+   [
+    "2026-12-12",
+    "44"
+   ],
+   [
+    "2026-12-19",
+    "49"
+   ]
+  ],
+  "company": "Lightspring",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Packaging and micro-optics rather than waveguide device design, at a very early start-up.",
+  "id": "li:4488426163",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "49",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4488426163",
+   "url": "https://www.linkedin.com/jobs/view/4488426163"
+  },
+  "location": "Bourgogne-Franche-Comté, France",
+  "posted": "2026-11-06",
+  "posted_note": "2026-11-06",
+  "rated_on": "2026-12-02",
+  "region": "FR",
+  "status": "open",
+  "tier": "good",
+  "title": "Photonic Packaging Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4488426163",
+  "why": "Design and simulate 3D-printed optical coupling structures between lasers, fibres and chips on silicon, SiN, TFLN and InP, own the tolerance budgets, and co-design with their 3D lithography process. One of the first hires outside the founders."
+ },
+ "li:4488449854": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "b7127f69-613c-47f8-8422-91eb53a17acb",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/b7127f69-613c-47f8-8422-91eb53a17acb"
+  },
+  "company": "Xanadu",
+  "facts": {
+   "salary": {
+    "currency": "CAD",
+    "max": 140000,
+    "min": 110000,
+    "period": "year",
+    "text": "CA$110–140k + equity"
+   }
+  },
+  "first_seen": "2026-10-20",
+  "flags": [
+   "closed_on_linkedin_open_on_site"
+  ],
+  "gap": "Wants a proven track record designing high-performance integrated filters, plus 2+ years testing PICs. Work permit: C16 route.",
+  "id": "li:4488449854",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4488449854",
+   "url": "https://www.linkedin.com/jobs/view/4488449854"
+  },
+  "location": "Toronto, Canada · CA$110–140k + equity",
+  "posted": "2026-11-06",
+  "posted_note": "reposted 2026-11-06",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "open",
+  "tier": "good",
+  "title": "Photonics Design and Control Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4488449854",
+  "why": "Full lifecycle of active components, mainly high-order integrated filters: simulation, layout, then automated test routines and control algorithms that tune the devices, accounting for fabrication tolerances."
+ },
+ "li:4488453535": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Xanadu",
+   "ext_id": "f99b6c4d-1cee-4d1b-9c6f-9ca075e81ef2",
+   "kind": "hibob",
+   "present": true,
+   "url": "https://xanadu.careers.hibob.com/jobs/f99b6c4d-1cee-4d1b-9c6f-9ca075e81ef2"
+  },
+  "company": "Xanadu",
+  "facts": {
+   "salary": {
+    "currency": "CAD",
+    "max": 170000,
+    "min": 120000,
+    "period": "year",
+    "text": "CA$120–170k + equity"
+   }
+  },
+  "first_seen": "2026-10-20",
+  "flags": [
+   "closed_on_linkedin_open_on_site"
+  ],
+  "gap": "Asks for 2+ years in industry; you have about 1.3. Tape-outs are preferred, not required. Work permit: C16 francophone route.",
+  "id": "li:4488453535",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4496929011",
+   "url": "https://www.linkedin.com/jobs/view/4496929011"
+  },
+  "location": "Toronto, Canada · CA$120–170k + equity",
+  "posted": "2026-11-06",
+  "posted_note": "relisted 2026-11-06",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "open",
+  "tier": "strong",
+  "title": "Sr. Photonics Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4488453535",
+  "why": "Back on LinkedIn after Xanadu's careers-site move. Passive and active component design with wafer variation built in, design of experiments and design centering, DfM with 200/300 mm foundries, scripted mask design. Pockels-effect phase shifters are a preferred skill."
+ },
+ "li:4489055337": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "44"
+   ]
+  ],
+  "company": "Ciena",
+  "design_hits": [
+   "silicon photonics",
+   "electro-optic"
+  ],
+  "facts": {
+   "language": "English",
+   "salary": {
+    "currency": "CAD",
+    "max": 154400,
+    "min": 96600,
+    "period": "year",
+    "text": "CA$96.6–154.4k"
+   },
+   "visa": "C16 or IEC"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Modem subsystem test in Matlab, mostly electronics-side. CA$96.6–154.4k is a useful Ottawa pay marker. Ottawa: C16 or IEC.",
+  "id": "li:4489055337",
+  "last_seen": "2026-12-12",
+  "li": {
+   "applicants": "44",
+   "checked": "2026-12-12",
+   "closed": false,
+   "id": "4489055337",
+   "url": "https://www.linkedin.com/jobs/view/4489055337"
+  },
+  "location": "Ottawa, Ontario, Canada",
+  "posted": "2026-12-03",
+  "rated_on": "2026-12-19",
+  "reason": "Coherent receiver calibration and test (Matlab), not device design; CA$96.6–154.4k is a useful Ottawa pay marker.",
+  "region": "CA",
+  "seniority": "Not Applicable",
+  "status": "open",
+  "tier": "later",
+  "title": "Electro-Optics Hardware Designer",
+  "url": "https://www.linkedin.com/jobs/view/4489055337",
+  "why": "Fallback: calibration and verification of coherent receivers in Ciena's lab, including wafer and device data."
+ },
+ "li:4489091849": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "41"
+   ],
+   [
+    "2026-12-12",
+    "138"
+   ],
+   [
+    "2026-12-19",
+    "146"
+   ]
+  ],
+  "company": "Coherent",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Semiconductor laser physics rather than waveguide devices.",
+  "id": "li:4489091849",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "146",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4489091849",
+   "url": "https://www.linkedin.com/jobs/view/4489091849"
+  },
+  "location": "Zurich, Switzerland",
+  "posted": "2026-11-12",
+  "posted_note": "2026-11-12",
+  "rated_on": "2026-12-02",
+  "region": "CH",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Photonics Technology Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4489091849",
+  "why": "Device design, modelling and characterisation for next-generation semiconductor lasers at Coherent's Zurich R&D and fab site."
+ },
+ "li:4489379517": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "company": "HyCom Core",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Really an RF/mm-wave specialist role (HFSS, VNA de-embedding, 224 GBd interfaces).",
+  "id": "li:4489379517",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4489379517",
+   "url": "https://www.linkedin.com/jobs/view/4489379517"
+  },
+  "location": "Espoo, Finland",
+  "posted": "2026-11-15",
+  "posted_note": "2026-11-15",
+  "rated_on": "2026-12-02",
+  "region": "FI",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Senior PIC Design & Characterization Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4489379517",
+  "why": "Traveling-wave electrodes and RF design for high-speed electro-optic devices on silicon and TFLN, with EO measurements up to 170 GHz."
+ },
+ "li:4489467188": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "closed_on": "2026-12-12",
+  "company": "Cnuic Technologies",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Principal level and visible wavelengths. The employer, a venture-backed Edinburgh start-up, now posts the role itself (10 Nov), so apply there directly rather than through IC Resources.",
+  "id": "li:4489467188",
+  "last_seen": "2026-12-02",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4489467188",
+   "url": "https://www.linkedin.com/jobs/view/4489467188"
+  },
+  "location": "Edinburgh, UK",
+  "posted": "2026-10-21",
+  "posted_note": "2026-10-21",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "closed",
+  "status_note": "No longer on Cnuic's own BambooHR board on 12 Dec 2026 (only Optical Systems, cleanroom, finance and speculative openings left); LinkedIn not checked this run.",
+  "tier": "good",
+  "title": "Principal PIC Design Engineer (visible light)",
+  "url": "https://www.linkedin.com/jobs/view/4489467188",
+  "why": "The rare role that wants both your halves: PIC design (couplers, MMIs, MZIs, resonators, FDTD) and hands-on e-beam lithography, ICP-RIE and thin-film deposition, taking devices to measured silicon. GDSFactory and IPKISS are listed."
+ },
+ "li:4489825859": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Salience Labs",
+   "ext_id": "bf5be4c4-0782-476e-9bae-4ba518dbf671",
+   "kind": "ashby",
+   "present": true,
+   "url": "https://jobs.ashbyhq.com/salience-labs/bf5be4c4-0782-476e-9bae-4ba518dbf671"
+  },
+  "company": "Salience Labs",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Asks for typically 5+ years of device design including tape-outs. Their other Photonics Design Engineer role is the better entry point.",
+  "id": "li:4489825859",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-11-15",
+   "closed": false,
+   "id": "4489825859",
+   "url": "https://www.linkedin.com/jobs/view/4489825859"
+  },
+  "location": "Abingdon, near Oxford, UK",
+  "posted": "2026-11-13",
+  "posted_note": "2026-11-13",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Senior Photonics Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4489825859",
+  "why": "The senior version of their device-design role: lead component design and the roadmap for optical-switching PICs."
+ },
+ "li:4492500498": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "45"
+   ],
+   [
+    "2026-12-19",
+    "50"
+   ]
+  ],
+  "company": "Luxtelligence",
+  "design_hits": [
+   "FDTD",
+   "gdsfactory",
+   "IPKISS",
+   "tape-out",
+   "PDK",
+   "photonic integrated circuit",
+   "PIC",
+   "TFLN",
+   "lithium niobate",
+   "electro-optic",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "facts": {
+   "language": "English (French a plus)",
+   "platform": "TFLN / LT",
+   "visa": "not needed",
+   "years": "3+"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Asks for 3+ years in industry with tape-outs at commercial foundries; you have about 1.5, so lead with your TFLN compact models and PDK releases. Part of the job is PDK library and DRC maintenance. French is a plus. 45 applicants.",
+  "id": "li:4492500498",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "50",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4492500498",
+   "url": "https://www.linkedin.com/jobs/view/4492500498"
+  },
+  "location": "Saint-Sulpice, Vaud, Switzerland",
+  "posted": "2026-11-19",
+  "rated_on": "2026-12-13",
+  "region": "CH",
+  "seniority": "Entry level",
+  "status": "open",
+  "tier": "good",
+  "title": "Photonic Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4492500498",
+  "why": "TFLN and lithium tantalate PICs for IMDD and coherent links at an EPFL spin-off in Lausanne: FEM/FDTD simulation of optical and RF components, PIC design and layout, PDK building blocks in IPKISS or gdsfactory, tape-outs with foundry partners, and electro-optic characterisation. The closest platform match on the list to your Lightium work."
+ },
+ "li:4496464497": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "Lightium",
+  "design_hits": [
+   "gdsfactory",
+   "photonic integrated circuit",
+   "PIC",
+   "TFLN",
+   "lithium niobate",
+   "silicon photonics",
+   "electro-optic",
+   "integrated photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "TFLN",
+   "visa": "not needed",
+   "years": "3+"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Verification and customer work rather than design, and it asks for 3+ years plus microwave-photonics design. Only interesting as an internal move or to see where Lightium is investing.",
+  "id": "li:4496464497",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4496464497",
+   "url": "https://www.linkedin.com/jobs/view/4496464497"
+  },
+  "location": "Schlieren, Zurich, Switzerland",
+  "posted": "2026-12-07",
+  "rated_on": "2026-12-13",
+  "region": "CH",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "later",
+  "title": "Photonics Design Verification Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4496464497",
+  "why": "Design verification at your own company: DRC/LVS procedures for internal and customer TFLN designs above 100 GHz, in Luceda, GDSFactory, Cadence and Synopsys. You already know the platform and the people."
+ },
+ "li:4497147132": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "73"
+   ],
+   [
+    "2026-12-19",
+    "102"
+   ]
+  ],
+  "company": "5V Tech",
+  "design_hits": [
+   "waveguide",
+   "modulator",
+   "coupler",
+   "Lumerical",
+   "COMSOL",
+   "KLayout",
+   "PIC",
+   "TFLN",
+   "lithium niobate",
+   "electro-optic",
+   "integrated photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "TFLN",
+   "visa": "not needed",
+   "years": "not stated"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Not one job: it mixes design, process and test roles at unnamed clients, so ask which companies and which roles are design. Some clients may be Lightium's competitors or partners, so say what must stay confidential. 73 applicants.",
+  "id": "li:4497147132",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "102",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4497147132",
+   "url": "https://www.linkedin.com/jobs/view/4497147132"
+  },
+  "location": "Zurich, Switzerland",
+  "posted": "2026-12-03",
+  "rated_on": "2026-12-13",
+  "region": "CH",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "good",
+  "title": "TFLN / Integrated Photonics Engineer (multiple opportunities)",
+  "url": "https://www.linkedin.com/jobs/view/4497147132",
+  "why": "A recruiter's pool for several TFLN and integrated-photonics roles at European start-ups: modulator, waveguide, coupler and filter design among them. Your TFLN modulator models fit the profile they describe."
+ },
+ "li:4498190537": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "QuEra Computing Inc.",
+  "design_hits": [
+   "Lumerical",
+   "FDTD",
+   "photonic integrated circuit",
+   "Tidy3D"
+  ],
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "id": "li:4498190537",
+  "last_seen": "2026-12-12",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-12",
+   "closed": false,
+   "id": "4498190537",
+   "url": "https://www.linkedin.com/jobs/view/4498190537"
+  },
+  "location": "Zurich, Zurich, Switzerland",
+  "posted": "2026-12-09",
+  "rated_on": "2026-12-13",
+  "reason": "Free-space active optics for neutral-atom quantum computing.",
+  "region": "CH",
+  "seniority": "Not Applicable",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Research Scientist — Active Optics",
+  "url": "https://www.linkedin.com/jobs/view/4498190537"
+ },
+ "li:4499183334": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "Lumiphase",
+  "design_hits": [
+   "modulator",
+   "Lumerical",
+   "tapeout",
+   "lithium niobate",
+   "silicon photonics",
+   "electro-optic"
+  ],
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Reposted on 11 Dec under a new LinkedIn ID, so still open. Wants hands-on high-speed modulator design to a customer specification, plus RF tools (HFSS, CST). Apply to both Lumiphase roles and let them place you.",
+  "id": "li:4499183334",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4499183334",
+   "url": "https://www.linkedin.com/jobs/view/4499183334"
+  },
+  "location": "Stäfa, Zurich, Switzerland",
+  "posted": "2026-12-11",
+  "rated_on": "2026-12-13",
+  "region": "CH",
+  "seniority": "Associate",
+  "status": "open",
+  "tier": "good",
+  "title": "High-Speed Photonics Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4499183334",
+  "why": "High-speed BTO modulators: device models and design concepts, validation of simulation models against measured data, EO co-design with analog IC designers, RF electro-optic tests. TFLN is named as an accepted platform, and model-versus-measurement validation is your Lightium compact-model work."
+ },
+ "li:4499186299": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "Lumiphase",
+  "design_hits": [
+   "modulator",
+   "Lumerical",
+   "COMSOL",
+   "gdsfactory",
+   "PDK",
+   "photonic integrated circuit",
+   "silicon photonics",
+   "electro-optic",
+   "photonic design"
+  ],
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Reposted on 11 Dec under a new LinkedIn ID (same text as the November posting), so Lumiphase is still hiring. Wants experience taping out on commercial silicon-photonics foundries and leading chip design to customer specifications: frame your Lightium R&D-run cells and PDK work as that. You can also write to talents@lumiphase.com.",
+  "id": "li:4499186299",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4499186299",
+   "url": "https://www.linkedin.com/jobs/view/4499186299"
+  },
+  "location": "Stäfa, Zurich, Switzerland",
+  "posted": "2026-12-11",
+  "rated_on": "2026-12-13",
+  "region": "CH",
+  "seniority": "Associate",
+  "status": "open",
+  "tier": "strong",
+  "title": "R&D Photonic Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4499186299",
+  "why": "Barium titanate electro-optic modulator start-up 25 km from Zurich. Design and layout of components and full chips for foundry tape-outs, DFM and DFT, validation with statistical analysis of measured data. Lumerical or COMSOL plus IPKISS or GDSFactory p-cells, explicitly. High-speed EO modulator design is a plus. You would not have to move."
+ },
+ "li:4499400498": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "Eindhoven University of Technology",
+  "design_hits": [
+   "photonic integrated circuit",
+   "PIC"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "InP / generic",
+   "salary": {
+    "currency": "EUR",
+    "max": 5760,
+    "min": 3706,
+    "period": "month",
+    "text": "€3,706–5,760 gross/month + 8% holiday + 8.3% bonus"
+   },
+   "visa": "not needed",
+   "years": "3+"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Design-flow and tooling work, not device design, and it asks for 3+ years of PIC design. University pay (scale 10). A fallback, or a way into the Eindhoven ecosystem.",
+  "id": "li:4499400498",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4499400498",
+   "url": "https://www.linkedin.com/jobs/view/4499400498"
+  },
+  "location": "Eindhoven, North Brabant, Netherlands",
+  "posted": "2026-12-07",
+  "rated_on": "2026-12-13",
+  "region": "NL",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "later",
+  "title": "Researcher: Photonic integrated circuit design",
+  "url": "https://www.linkedin.com/jobs/view/4499400498",
+  "why": "Build an open-source, cloud-based PIC design flow for the EU Chips Design Platform at TU/e: PDK integration, compact models, layout and verification workflows. Your GDSFactory, Python and PDK-release experience is exactly what they list."
+ },
+ "li:4499877781": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "<25"
+   ]
+  ],
+  "company": "IC Resources",
+  "design_hits": [
+   "waveguide",
+   "modulator",
+   "coupler",
+   "Lumerical",
+   "tape-out",
+   "photonic integrated circuit",
+   "PIC"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "not stated",
+   "visa": "not needed",
+   "years": "senior"
+  },
+  "first_seen": "2026-12-12",
+  "flags": [],
+  "gap": "Senior, and asks for optical-switching and communications background. Recruiter posting (IC Resources); the earlier Ghent circuit-switching posting from the same recruiter has closed, so this may be the same client. Ask who it is.",
+  "id": "li:4499877781",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4499877781",
+   "url": "https://www.linkedin.com/jobs/view/4499877781"
+  },
+  "location": "Ghent Metropolitan Area",
+  "posted": "2026-12-08",
+  "rated_on": "2026-12-13",
+  "region": "BE",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "good",
+  "title": "Senior PIC Designer",
+  "url": "https://www.linkedin.com/jobs/view/4499877781",
+  "why": "PIC design for optical communications and switching, from concept and simulation through layout, tape-out and test: waveguides, couplers, modulators and switches in Lumerical, INTERCONNECT and MODE."
+ },
+ "li:4501285487": {
+  "applicants": [
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "company": "Atom Computing",
+  "design_hits": [
+   "tapeout",
+   "photonic integrated circuit",
+   "PIC",
+   "TFLN",
+   "silicon nitride",
+   "electro-optic",
+   "integrated photonics",
+   "photonic design"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "SiN, TFLN/TFLT (visible)",
+   "visa": "C16 or IEC",
+   "years": "5+"
+  },
+  "first_seen": "2026-12-19",
+  "flags": [],
+  "gap": "Needs 5+ years in industry and 10+ PIC tape-outs as lead designer, well above your level today; visible-wavelength experience preferred. Toronto is outside Quebec, so the C16 francophone permit or IEC would work.",
+  "id": "li:4501285487",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4501285487",
+   "url": "https://www.linkedin.com/jobs/view/4501285487"
+  },
+  "location": "Toronto, Ontario, Canada",
+  "posted": "2026-12-14",
+  "rated_on": "2026-12-19",
+  "region": "CA",
+  "seniority": "Not Applicable",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Staff Integrated Photonics Design Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4501285487",
+  "why": "Lead PIC designer for neutral-atom quantum control: passive and electro-optic devices on SiN and TFLN/TFLT with scripted layout and verification, close to your platform and tools."
+ },
+ "li:4501391610": {
+  "applicants": [
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "company": "Eindhoven University of Technology",
+  "design_hits": [
+   "photonic integrated circuit",
+   "electro-optic"
+  ],
+  "first_seen": "2026-12-19",
+  "flags": [],
+  "id": "li:4501391610",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4501391610",
+   "url": "https://www.linkedin.com/jobs/view/4501391610"
+  },
+  "location": "Eindhoven, North Brabant, Netherlands",
+  "posted": "2026-12-11",
+  "rated_on": "2026-12-19",
+  "reason": "PhD position (TU/e, photonic switches).",
+  "region": "NL",
+  "seniority": "Entry level",
+  "status": "open",
+  "tier": "reject",
+  "title": "PhD in Fast Controlled Photonic Integrated Switches for High Performance Artificial Intelligence Compute Clusters",
+  "url": "https://www.linkedin.com/jobs/view/4501391610"
+ },
+ "li:4502164611": {
+  "applicants": [
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "company": "FormFactor Inc.",
+  "design_hits": [
+   "photonic integrated circuit",
+   "silicon photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "micro-optics / PIC probing",
+   "visa": "not needed",
+   "years": "PhD, or 3+ with MSc"
+  },
+  "first_seen": "2026-12-19",
+  "flags": [],
+  "gap": "It is test-and-measurement equipment (micro-optics for wafer probing), not device design. PhD without experience is accepted; no German asked in the posting, but check, since it is on site in Karlsruhe.",
+  "id": "li:4502164611",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4502164611",
+   "url": "https://www.linkedin.com/jobs/view/4502164611"
+  },
+  "location": "Karlsruhe, Baden-Württemberg, Germany",
+  "posted": "2026-12-16",
+  "rated_on": "2026-12-19",
+  "region": "DE",
+  "seniority": "Not Applicable",
+  "status": "open",
+  "tier": "later",
+  "title": "Development Engineer for Optical Simulation & Photonic Systems",
+  "url": "https://www.linkedin.com/jobs/view/4502164611",
+  "why": "Fallback: optical simulation of PIC coupling interfaces and probing concepts, correlated with measurements, using PDK/ADK knowledge. Your modelling and bench experience both count."
+ },
+ "li:4503058441": {
+  "applicants": [
+   [
+    "2026-12-19",
+    "31"
+   ]
+  ],
+  "company": "MemStera",
+  "design_hits": [
+   "waveguide",
+   "Lumerical",
+   "COMSOL",
+   "gdsfactory",
+   "IPKISS",
+   "tape-out",
+   "photonic integrated circuit",
+   "PIC",
+   "integrated photonics"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "not stated (memory PICs)",
+   "visa": "not needed",
+   "years": "2+"
+  },
+  "first_seen": "2026-12-19",
+  "flags": [],
+  "gap": "They ask for 2+ years of PIC design: count your PhD design work plus 1.5 years at Lightium. The phase-change VO₂ metasurface work is a real plus for 'active photonic materials'. 31 applicants already, so apply soon.",
+  "id": "li:4503058441",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "31",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4503058441",
+   "url": "https://www.linkedin.com/jobs/view/4503058441"
+  },
+  "location": "Nijmegen, Gelderland, Netherlands",
+  "posted": "2026-12-16",
+  "rated_on": "2026-12-19",
+  "region": "NL",
+  "seniority": "Entry level",
+  "status": "open",
+  "tier": "strong",
+  "title": "PIC design engineer",
+  "url": "https://www.linkedin.com/jobs/view/4503058441",
+  "why": "PIC device and circuit design for photonic memories: simulate components, lay them out, tape out and feed measurements back into the design. Your tools are named outright (Lumerical, COMSOL, IPKISS, gdsfactory), and Python design automation is valued."
+ },
+ "li:4503307064": {
+  "applicants": [
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "company": "LIGENTEC",
+  "design_hits": [
+   "PIC",
+   "lithium niobate",
+   "silicon nitride",
+   "integrated photonics"
+  ],
+  "facts": {
+   "language": "English (French a plus)",
+   "platform": "SiN, TFLN bonding",
+   "visa": "not needed",
+   "years": "several"
+  },
+  "first_seen": "2026-12-19",
+  "flags": [],
+  "gap": "Hands-on wafer-to-wafer bonding is mandatory and they want several years of industrial process leadership: realistically blocked unless you have bonding experience. French is a plus.",
+  "id": "li:4503307064",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4503307064",
+   "url": "https://www.linkedin.com/jobs/view/4503307064"
+  },
+  "location": "Écublens, Vaud, Switzerland",
+  "posted": "2026-12-18",
+  "rated_on": "2026-12-19",
+  "region": "CH",
+  "seniority": "Not Applicable",
+  "status": "open",
+  "tier": "later",
+  "title": "Senior Photonics Bonding Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4503307064",
+  "why": "Fallback process role on the LIGENTEC SiN/TFLN platform near you (Lausanne), improving lithium niobate wafer bonding yield. Your cleanroom work (e-beam, dry etch, lift-off) is relevant background."
+ },
+ "li:4503461330": {
+  "applicants": [
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "company": "European Tech Recruit, for a Paris optical-communications lab",
+  "design_hits": [
+   "waveguide",
+   "modulator",
+   "COMSOL"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "InP / passive waveguides (telecom)",
+   "visa": "not needed",
+   "years": "PhD, postdoc or industry a plus"
+  },
+  "first_seen": "2026-12-19",
+  "flags": [],
+  "gap": "Recruiter posting: a 'global technology leader with one of the world's largest R&D organisations' and an Optical Communication Technology lab in Paris points to Huawei's Paris Research Center, so ask the recruiter to confirm the client. Their focus includes InP lasers and detectors and high-speed comms, which you have less of.",
+  "id": "li:4503461330",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4503461330",
+   "url": "https://www.linkedin.com/jobs/view/4503461330"
+  },
+  "location": "Paris, Île-de-France, France",
+  "posted": "2026-12-17",
+  "rated_on": "2026-12-19",
+  "region": "FR",
+  "seniority": "Mid-Senior level",
+  "status": "open",
+  "tier": "strong",
+  "title": "Optical Device Researcher - Photonic Chips for Optical Communications",
+  "url": "https://www.linkedin.com/jobs/view/4503461330",
+  "why": "Hands-on design of modulators and passive waveguide circuits for WDM chips, from simulation (COMSOL, FIMMPROP) through fabrication and test, with publishing encouraged. It fits your PhD path from design to fab to bench, and your EO-modulator modelling."
+ },
+ "personio:q-ant:2343317": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Q.ANT",
+   "ext_id": "2343317",
+   "kind": "personio",
+   "present": true,
+   "url": "https://q-ant-gmbh.jobs.personio.com/job/2343317"
+  },
+  "company": "Q.ANT",
+  "design_hits": [
+   "photonic integrated circuit",
+   "PIC",
+   "TFLN",
+   "lithium niobate"
+  ],
+  "facts": {
+   "language": "English",
+   "platform": "TFLN",
+   "visa": "not needed",
+   "years": "senior"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "Characterisation, not design, and senior (RF probe stations, photodiode-PIC integration). Posted Sept 2025 and still listed, so ask whether it is still active.",
+  "id": "personio:q-ant:2343317",
+  "last_seen": "2026-12-12",
+  "location": "Stuttgart",
+  "posted": "2025-09-17",
+  "rated_on": "2026-12-19",
+  "reason": "TFLN characterisation, not design (shows Q.ANT is building TFLN test capacity).",
+  "region": "DE",
+  "status": "open",
+  "tier": "later",
+  "title": "Senior PIC Characterization Engineer - TFLN / High-Speed (f/m/d)",
+  "url": "https://q-ant-gmbh.jobs.personio.com/job/2343317",
+  "why": "Fallback, and the closest one to you: GHz characterisation of TFLN PICs at Q.ANT, feeding results back to design. You know the TFLN modulator physics from Lightium and built your own PhD bench."
+ },
+ "personio:q-ant:2535601": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Q.ANT",
+   "ext_id": "2535601",
+   "kind": "personio",
+   "present": true,
+   "url": "https://q-ant-gmbh.jobs.personio.com/job/2535601"
+  },
+  "company": "Q.ANT",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "personio:q-ant:2535601",
+  "last_seen": "2026-12-19",
+  "location": "Stuttgart",
+  "posted": "2026-02-18",
+  "rated_on": "2026-12-12",
+  "reason": "Compiler architecture.",
+  "region": "DE",
+  "status": "open",
+  "tier": "reject",
+  "title": "LLVM / MLIR Compiler Architect - Photonic Computing (m/f/d)",
+  "url": "https://q-ant-gmbh.jobs.personio.com/job/2535601"
+ },
+ "personio:q-ant:2579395": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Q.ANT",
+   "ext_id": "2579395",
+   "kind": "personio",
+   "present": true,
+   "url": "https://q-ant-gmbh.jobs.personio.com/job/2579395"
+  },
+  "company": "Q.ANT",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "personio:q-ant:2579395",
+  "last_seen": "2026-12-19",
+  "location": "Stuttgart",
+  "posted": "2026-03-27",
+  "rated_on": "2026-12-12",
+  "reason": "Developer relations.",
+  "region": "DE",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Developer Relations Manager - Photonic AI (m/f/d)",
+  "url": "https://q-ant-gmbh.jobs.personio.com/job/2579395"
+ },
+ "personio:q-ant:2835592": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Q.ANT",
+   "ext_id": "2723568",
+   "kind": "personio",
+   "present": true,
+   "url": "https://q-ant-gmbh.jobs.personio.com/job/2723568"
+  },
+  "company": "Q.ANT",
+  "design_hits": [
+   "Lumerical",
+   "photonic integrated circuit",
+   "PIC",
+   "integrated photonics"
+  ],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "personio:q-ant:2835592",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4485823357",
+   "url": "https://www.linkedin.com/jobs/view/4485823357"
+  },
+  "location": "Stuttgart",
+  "posted": "2026-10-09",
+  "rated_on": "2026-12-12",
+  "reason": "Packaging.",
+  "region": "DE",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Integrated Photonics Packaging Engineer (m/f/d)",
+  "url": "https://q-ant-gmbh.jobs.personio.com/job/2835592"
+ },
+ "web:black-semiconductor:photonic-component-circuit-designer": {
+  "applicants": [],
+  "closed_on": "2026-12-12",
+  "company": "Black Semiconductor",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Asks for 3 years in device physics and modelling. Your PhD plus Lightium should cover it, but say so explicitly.",
+  "id": "web:black-semiconductor:photonic-component-circuit-designer",
+  "last_seen": "2026-12-02",
+  "location": "Aachen, Germany",
+  "posted": "",
+  "posted_note": "open, no date shown",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "closed",
+  "status_note": "Replaced by the Photonic Design Engineer posting on Black's Ashby board",
+  "tier": "strong",
+  "title": "Photonic Component and Circuit Designer",
+  "url": "https://black-semiconductor.jobs.personio.de/job/2281897",
+  "why": "Low-loss passives plus graphene active devices, with fabrication-tolerant design, test structures, compact model generation and PDK-ready components. That's your Lightium work pointed at device design. Lumerical MODE/FDTD/Interconnect, Python and Git are listed explicitly."
+ },
+ "web:bright-photonics:senior-photonics-engineer": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Bright Photonics",
+   "ext_id": "355b185d3ccb",
+   "kind": "html",
+   "present": true,
+   "url": "https://brightphotonics.eu/careers"
+  },
+  "company": "Bright Photonics",
+  "facts": {},
+  "first_seen": "2026-12-02",
+  "flags": [],
+  "gap": "Asks for 2+ years in industry; you have about 1.5. Apply by email to hr@brightphotonics.eu with CV, motivation letter and a reference contact.",
+  "id": "web:bright-photonics:senior-photonics-engineer",
+  "last_seen": "2026-12-19",
+  "location": "Eindhoven, Netherlands",
+  "posted": "",
+  "posted_note": "no date shown · open 2 Dec",
+  "rated_on": "2026-12-02",
+  "region": "NL",
+  "status": "open",
+  "tier": "good",
+  "title": "Senior Photonics Engineer",
+  "url": "https://brightphotonics.eu/careers",
+  "why": "Independent PIC design house: design and characterise PICs and opto-electronic devices across platforms, with EM, BPM or FDTD simulation and Python. Design-house work means many devices on many platforms, a fast way to collect tape-outs."
+ },
+ "web:ic-resources-for-an-oxford-client:pic-design-engineer-silicon-photonics": {
+  "applicants": [],
+  "closed_on": "2026-12-13",
+  "company": "IC Resources, for an Oxford client",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "No years of experience stated; tape-out experience desirable. Recruiter posting, so ask who the client is (Salience Labs is nearby, so check it isn't them). UK visa needed.",
+  "id": "web:ic-resources-for-an-oxford-client:pic-design-engineer-silicon-photonics",
+  "last_seen": "2026-12-02",
+  "location": "Oxford, UK",
+  "posted": "",
+  "posted_note": "seen 21 Nov",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "closed",
+  "status_note": "IC Resources' page says the job is closed or archived (HTTP 410, 13 Dec).",
+  "tier": "good",
+  "title": "PIC Design Engineer (silicon photonics)",
+  "url": "https://ic-resources.com/en/jobs/pic-design-engineer-504232/",
+  "why": "Silicon PIC design across architecture, optical and electrical simulation, layout and tape-out, with Lumerical and IPKISS named. A short, general posting from an unnamed Oxford team."
+ },
+ "web:imec:photonics-device-talent-community": {
+  "applicants": [
+   [
+    "2026-12-12",
+    "53"
+   ],
+   [
+    "2026-12-19",
+    "55"
+   ]
+  ],
+  "company": "imec",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "A talent pool, not one specific posting, so name the modulator/LNO group you want in your application.",
+  "id": "web:imec:photonics-device-talent-community",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "55",
+   "checked": "2026-12-19",
+   "closed": false,
+   "id": "4485802421",
+   "url": "https://www.linkedin.com/jobs/view/4485802421"
+  },
+  "location": "Leuven, Belgium (also Eindhoven, Espoo)",
+  "posted": "2026-09-17",
+  "posted_note": "2026-09-17",
+  "rated_on": "2026-12-02",
+  "region": "BE",
+  "status": "open",
+  "tier": "strong",
+  "title": "Photonics Device talent community",
+  "url": "https://www.imec-int.com/en/work-at-imec/job-opportunities/photonics-device-talent-community",
+  "why": "Pool covering several device-group openings: ultra-high-speed modulators and detectors, including LNO and BTO integration, plus device modelling, layout, characterisation and turning devices into PDK library cells. The most device-first, research-flavoured option on the list."
+ },
+ "web:ipronics:photonic-ic-designer": {
+  "applicants": [
+   [
+    "2026-11-15",
+    "<25"
+   ],
+   [
+    "2026-12-12",
+    "38"
+   ],
+   [
+    "2026-12-19",
+    "<25"
+   ]
+  ],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "iPronics",
+   "ext_id": "a2488d91c6b7",
+   "kind": "html",
+   "present": true,
+   "url": "https://ipronics.com/careers"
+  },
+  "company": "iPronics",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [
+   "closed_on_linkedin_open_on_site"
+  ],
+  "gap": "Inverse design and adjoint optimisation are listed as methods you'd use. Your Monte-Carlo work is the adjacent skill; say you want to learn it. English C1 is enough.",
+  "id": "web:ipronics:photonic-ic-designer",
+  "last_seen": "2026-12-19",
+  "li": {
+   "applicants": "<25",
+   "checked": "2026-12-19",
+   "closed": true,
+   "id": "4486045499",
+   "url": "https://www.linkedin.com/jobs/view/4486045499"
+  },
+  "location": "Valencia, Spain",
+  "posted": "2026-11-03",
+  "posted_note": "2026-11-03",
+  "rated_on": "2026-12-02",
+  "region": "ES",
+  "status": "open",
+  "tier": "strong",
+  "title": "Photonic IC Designer",
+  "url": "https://app.sesametime.com/jobs/ipronicsprogrammablephotonicssl/f0909a1b-cb33-42c2-9dff-ff28f2a60750/overview",
+  "why": "Component design in Lumerical FDTD/MODE, optimisation and reliability analysis under fabrication variation, Python layouts in GDSFactory or KLayout, measurement-versus-simulation comparison. The tolerance work is the centre of this job, and a PhD is preferred. They posted it twice, so there may be two openings."
+ },
+ "web:langham-recruitment-for-a-german-pic-start-up:lead-photonics-ic-design-engineer": {
+  "applicants": [],
+  "company": "Langham Recruitment, for a German PIC start-up",
+  "facts": {
+   "salary": {
+    "currency": "EUR",
+    "max": 130000,
+    "min": 100000,
+    "period": "year",
+    "text": "€100–130k + stock options (8+ years, lead)"
+   }
+  },
+  "first_seen": "2026-12-02",
+  "flags": [
+   "unchecked"
+  ],
+  "gap": "Asks for 8+ years in industry. A benchmark, not a target for now.",
+  "id": "web:langham-recruitment-for-a-german-pic-start-up:lead-photonics-ic-design-engineer",
+  "last_seen": "2026-12-02",
+  "location": "Baden-Württemberg, Germany · remote within the EU",
+  "posted": "",
+  "posted_note": "no date shown · open 2 Dec",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Lead Photonics IC Design Engineer",
+  "url": "https://jobs.langhamrecruitment.com/job/lead-photonics-ic-design-engineer-3331",
+  "why": "Active device design for O- and C-band transceivers on SOI, electro-optic modelling under RF conditions, end-to-end PIC design to tape-out. Useful as a salary marker: €100–130k plus stock options."
+ },
+ "web:linq-photonics:photonic-simulation-design-engineer": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Linq Photonics",
+   "ext_id": "2cc3842cbc22",
+   "kind": "html",
+   "present": true,
+   "url": "https://www.linq-photonics.com/job-application-role-1"
+  },
+  "company": "Linq Photonics",
+  "facts": {},
+  "first_seen": "2026-12-02",
+  "flags": [],
+  "gap": "Wants proven high-frequency electronics design alongside photonics. Your TFLN modulator compact models give you the velocity-matching physics; say so. Apply by email to jobs@linq-photonics.com.",
+  "id": "web:linq-photonics:photonic-simulation-design-engineer",
+  "last_seen": "2026-12-19",
+  "location": "Heidelberg, Germany",
+  "posted": "",
+  "posted_note": "no date shown · open 2 Dec",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "open",
+  "tier": "good",
+  "title": "Photonic Simulation & Design Engineer",
+  "url": "https://www.linq-photonics.com/job-application-role-1",
+  "why": "High-speed electro-optic components, especially traveling-wave modulators: EM simulation in Lumerical, Tidy3D or COMSOL, RF modelling (impedance and velocity matching, S-parameters), gdsfactory layouts, tape-out support and lab characterisation. TFLN experience is a preferred skill, which is rare."
+ },
+ "web:nu-quantum:photonics-design-engineer": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Nu Quantum",
+   "ext_id": "65B3BEBDCA",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/nu-quantum/j/65B3BEBDCA"
+  },
+  "company": "Nu Quantum",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "The PDK/documentation part is there but secondary. UK visa needed, which they say they sponsor.",
+  "id": "web:nu-quantum:photonics-design-engineer",
+  "last_seen": "2026-12-19",
+  "location": "Cambridge, UK · visa sponsorship",
+  "posted": "2026-09-29",
+  "posted_note": "2026-09-29",
+  "rated_on": "2026-12-02",
+  "region": "UK",
+  "status": "open",
+  "status_note": "On Nu Quantum's Workable board on 13 Dec.",
+  "tier": "strong",
+  "title": "Photonics Design Engineer",
+  "url": "https://apply.workable.com/nu-quantum/j/65B3BEBDCA",
+  "why": "Passive and active component design (couplers, interferometers, switches) on SiN, LN or III-V. Lumerical + GDSFactory, electro-optic devices, DfM, model-to-measurement loop. They also want PDKs and documentation, where you have a proven win."
+ },
+ "web:q-ant:senior-photonic-engineer-electro-optic-modulator-design-tfln": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Q.ANT",
+   "ext_id": "2844328",
+   "kind": "personio",
+   "present": true,
+   "url": "https://q-ant-gmbh.jobs.personio.com/job/2844328"
+  },
+  "company": "Q.ANT",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Asks for at least 1 year designing GHz modulators in industry, with taped-out and tested parts, plus RF/driver co-simulation. Apply only with a note to the hiring manager framing your compact-model work. Otherwise keep it as the benchmark.",
+  "id": "web:q-ant:senior-photonic-engineer-electro-optic-modulator-design-tfln",
+  "last_seen": "2026-12-19",
+  "location": "Stuttgart, Germany",
+  "posted": "2026-10-15",
+  "posted_note": "2026-10-15 · LinkedIn listing closed, still open on Q.ANT's own site (2 Dec)",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Senior Photonic Engineer – Electro-Optic Modulator Design (TFLN)",
+  "url": "https://q-ant-gmbh.jobs.personio.com/job/2844328",
+  "why": "Your target job in 1–2 years: TFLN EO modulators, optical mode plus RF/traveling-wave design, process-variation work and PDK cells. Your TFLN modulator compact models are directly relevant."
+ },
+ "web:quandela:pic-design-engineer": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Quandela",
+   "ext_id": "5192D6BC15",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/5192D6BC15"
+  },
+  "company": "Quandela",
+  "facts": {
+   "salary": {
+    "currency": "EUR",
+    "max": 65000,
+    "min": 53000,
+    "period": "year",
+    "text": "€53–65k gross"
+   }
+  },
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Quantum photonics not required. Next door to C2N, so Dagens's network is a natural reference.",
+  "id": "web:quandela:pic-design-engineer",
+  "last_seen": "2026-12-19",
+  "location": "Massy, France",
+  "posted": "2026-09-03",
+  "posted_note": "2026-09-03 · relisted 15 Oct",
+  "rated_on": "2026-12-02",
+  "region": "FR",
+  "status": "open",
+  "status_note": "On Quandela's Workable board on 13 Dec.",
+  "tier": "strong",
+  "title": "PIC Design Engineer",
+  "url": "https://apply.workable.com/quandela/j/5192D6BC15",
+  "why": "Component design (phase shifters, interferometers, reconfigurable elements) with EM + thermal simulation and fabrication-tolerance trade-offs. The tool list is yours exactly: Lumerical, GDSFactory or IPKISS, Python. Strong PhDs welcome, and DfM is a listed plus."
+ },
+ "web:silorix:photonic-integrated-circuit-design-engineer": {
+  "applicants": [],
+  "company": "SilOriX",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [
+   "unchecked"
+  ],
+  "gap": "Posted in April and its page would not load on 31 Oct, so it may be filled. Asks for optical-communications experience and project leadership.",
+  "id": "web:silorix:photonic-integrated-circuit-design-engineer",
+  "last_seen": "2026-12-02",
+  "location": "Karlsruhe, Germany",
+  "posted": "2026-04-13",
+  "posted_note": "2026-04-13",
+  "rated_on": "2026-12-02",
+  "region": "DE",
+  "status": "open",
+  "tier": "stretch",
+  "title": "Photonic Integrated Circuit Design Engineer",
+  "url": "https://www.silorix.com/2026/04/photonic-integrated-circuit-design-engineer-f-m-d-x/",
+  "why": "Silicon-organic hybrid EO modulators for transceivers above 1 Tbit/s: design, fab coordination and test at a small KIT spin-off."
+ },
+ "web:xanadu:senior-photonics-design-engineer": {
+  "applicants": [],
+  "closed_on": "2026-12-09",
+  "company": "Xanadu",
+  "facts": {},
+  "first_seen": "2026-10-20",
+  "flags": [],
+  "gap": "Asks for 5+ tape-outs. Apply to the Sr. role above instead, which Xanadu relisted on 6 Nov.",
+  "id": "web:xanadu:senior-photonics-design-engineer",
+  "last_seen": "2026-12-02",
+  "location": "Toronto, Canada",
+  "posted": "2026-10-20",
+  "posted_note": "2026-10-20",
+  "rated_on": "2026-12-02",
+  "region": "CA",
+  "status": "closed",
+  "tier": "stretch",
+  "title": "Senior Photonics Design Engineer",
+  "url": "https://xanadu.careers.hibob.com/jobs",
+  "why": "A second, more senior design opening alongside the Sr. role: sub-milli-dB passive components, design of experiments, Pockels phase shifters preferred."
+ },
+ "workable:quandela:0519A0C9C5": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "0519A0C9C5",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/0519A0C9C5"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:0519A0C9C5",
+  "last_seen": "2026-12-12",
+  "li": {
+   "id": "4499328408",
+   "url": "https://www.linkedin.com/jobs/view/4499328408"
+  },
+  "location": "Palaiseau, France",
+  "posted": "2026-12-09",
+  "rated_on": "2026-12-12",
+  "reason": "Optical systems for source lithography.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "R&D Engineer - Optical Systems & Single-Photon Source Lithography",
+  "url": "https://apply.workable.com/quandela/j/0519A0C9C5"
+ },
+ "workable:quandela:3230DA3516": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "3230DA3516",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/3230DA3516"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:3230DA3516",
+  "last_seen": "2026-12-19",
+  "li": {
+   "id": "4502349971",
+   "url": "https://www.linkedin.com/jobs/view/4502349971"
+  },
+  "location": "Massy, France",
+  "posted": "2026-12-03",
+  "rated_on": "2026-12-12",
+  "reason": "Packaging and cryogenic integration.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Photonics Packaging & Cryogenic Integration R&D Engineer",
+  "url": "https://apply.workable.com/quandela/j/3230DA3516"
+ },
+ "workable:quandela:396E2F596F": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Quandela",
+   "ext_id": "FE63ED16BA",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/FE63ED16BA"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:396E2F596F",
+  "last_seen": "2026-12-19",
+  "location": "Palaiseau, France",
+  "posted": "2026-11-10",
+  "rated_on": "2026-12-12",
+  "reason": "Quantum optics science.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Quantum Optics Scientist - Spin-Based Quantum Systems",
+  "url": "https://apply.workable.com/quandela/j/396E2F596F"
+ },
+ "workable:quandela:486294D82E": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Quandela",
+   "ext_id": "486294D82E",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/486294D82E"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:486294D82E",
+  "last_seen": "2026-12-19",
+  "location": "Palaiseau, France",
+  "posted": "2026-09-28",
+  "rated_on": "2026-12-12",
+  "reason": "Optical integration (free-space/packaging).",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Optical Integration Engineer (PhD level)",
+  "url": "https://apply.workable.com/quandela/j/486294D82E"
+ },
+ "workable:quandela:75AE8EE612": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "75AE8EE612",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/75AE8EE612"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:75AE8EE612",
+  "last_seen": "2026-12-12",
+  "location": "Massy, France",
+  "posted": "2026-10-01",
+  "rated_on": "2026-12-12",
+  "reason": "Quantum optics experiments.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Quantum Optics Scientist - QPU Prototyping",
+  "url": "https://apply.workable.com/quandela/j/75AE8EE612"
+ },
+ "workable:quandela:7E0ED98FCD": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Quandela",
+   "ext_id": "7E0ED98FCD",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/7E0ED98FCD"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:7E0ED98FCD",
+  "last_seen": "2026-12-19",
+  "location": "Massy, France",
+  "posted": "2026-10-22",
+  "rated_on": "2026-12-12",
+  "reason": "Free-space optical systems.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Senior Optical Systems Engineer",
+  "url": "https://apply.workable.com/quandela/j/7E0ED98FCD"
+ },
+ "workable:quandela:9C0CEA88D3": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "9C0CEA88D3",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/9C0CEA88D3"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:9C0CEA88D3",
+  "last_seen": "2026-12-12",
+  "location": "Massy, France",
+  "posted": "2026-10-08",
+  "rated_on": "2026-12-12",
+  "reason": "Industrialisation.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Industrialization & Manufacturing System Engineer (semiconductor - photonics)",
+  "url": "https://apply.workable.com/quandela/j/9C0CEA88D3"
+ },
+ "workable:quandela:B17B34F4EF": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "B17B34F4EF",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/B17B34F4EF"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "facts": {
+   "language": "French/English",
+   "visa": "not needed"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "The full posting couldn't be read: open the link to check seniority and platform. Characterisation, not design.",
+  "id": "workable:quandela:B17B34F4EF",
+  "last_seen": "2026-12-12",
+  "location": "Massy, France",
+  "posted": "2026-11-26",
+  "rated_on": "2026-12-19",
+  "reason": "PIC characterisation.",
+  "region": "FR",
+  "status": "open",
+  "tier": "later",
+  "title": "PIC Characterization Engineer",
+  "url": "https://apply.workable.com/quandela/j/B17B34F4EF",
+  "why": "Fallback: PIC characterisation at Quandela in Massy, close to C2N, where you did your PhD measurements."
+ },
+ "workable:quandela:D6817C574C": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "D6817C574C",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/D6817C574C"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:D6817C574C",
+  "last_seen": "2026-12-12",
+  "location": "Massy, France",
+  "posted": "2026-10-29",
+  "rated_on": "2026-12-12",
+  "reason": "Quantum source theory.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Quantum Information Scientist - Single Photon Source Theory & Modeling",
+  "url": "https://apply.workable.com/quandela/j/D6817C574C"
+ },
+ "workable:quandela:E2F67D57AD": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "Quandela",
+   "ext_id": "E2F67D57AD",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/E2F67D57AD"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "facts": {
+   "language": "French/English",
+   "visa": "not needed"
+  },
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "gap": "The full posting couldn't be read. Test automation, far from device design.",
+  "id": "workable:quandela:E2F67D57AD",
+  "last_seen": "2026-12-19",
+  "location": "Palaiseau, France",
+  "posted": "2026-10-06",
+  "rated_on": "2026-12-19",
+  "reason": "Test automation.",
+  "region": "FR",
+  "status": "open",
+  "tier": "later",
+  "title": "Optical Test and Automation Engineer",
+  "url": "https://apply.workable.com/quandela/j/E2F67D57AD",
+  "why": "Fallback: optical test and Python automation at Quandela (Palaiseau). Your bench-building and Python skills apply."
+ },
+ "workable:quandela:E8CBABF745": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "E8CBABF745",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/E8CBABF745"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:E8CBABF745",
+  "last_seen": "2026-12-12",
+  "location": "Massy, France",
+  "posted": "2026-11-17",
+  "rated_on": "2026-12-12",
+  "reason": "Manufacturing methods.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Manufacturing Methods Engineer - (semiconductor - photonics)",
+  "url": "https://apply.workable.com/quandela/j/E8CBABF745"
+ },
+ "workable:quandela:F1FB64AD6D": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-12",
+   "company": "Quandela",
+   "ext_id": "F1FB64AD6D",
+   "kind": "workable",
+   "present": true,
+   "url": "https://apply.workable.com/quandela/j/F1FB64AD6D"
+  },
+  "company": "Quandela",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workable:quandela:F1FB64AD6D",
+  "last_seen": "2026-12-12",
+  "location": "Massy, France",
+  "posted": "2026-11-26",
+  "rated_on": "2026-12-12",
+  "reason": "Packaging.",
+  "region": "FR",
+  "status": "open",
+  "tier": "reject",
+  "title": "Photonic Packaging Engineer",
+  "url": "https://apply.workable.com/quandela/j/F1FB64AD6D"
+ },
+ "workday:nkt-photonics:JR100492-1": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "NKT Photonics",
+   "ext_id": "JR100492-1",
+   "kind": "workday",
+   "present": true,
+   "url": "https://photonics.wd103.myworkdayjobs.com/en-US/Photonics/job/Birkerd-Capital-Region-Denmark/Optical-Engineer-for-Quantum-Laser-Systems_JR100492-1"
+  },
+  "company": "NKT Photonics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workday:nkt-photonics:JR100492-1",
+  "last_seen": "2026-12-19",
+  "location": "Birkerød, Capital Region, Denmark",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Free-space laser systems.",
+  "region": "DK",
+  "status": "open",
+  "tier": "reject",
+  "title": "Optical Engineer for Quantum Laser Systems",
+  "url": "https://photonics.wd103.myworkdayjobs.com/en-US/Photonics/job/Birkerd-Capital-Region-Denmark/Optical-Engineer-for-Quantum-Laser-Systems_JR100492-1"
+ },
+ "workday:nkt-photonics:JR100544-1": {
+  "applicants": [],
+  "ats": {
+   "checked": "2026-12-19",
+   "company": "NKT Photonics",
+   "ext_id": "JR100544-1",
+   "kind": "workday",
+   "present": true,
+   "url": "https://photonics.wd103.myworkdayjobs.com/en-US/Photonics/job/Regensdorf-Zrich/Team-Leader--Optical-Engineering---Ultrafast-Fiber-and-Free-Space-Laser-Systems_JR100544-1"
+  },
+  "company": "NKT Photonics",
+  "design_hits": [],
+  "first_seen": "2026-12-09",
+  "flags": [],
+  "id": "workday:nkt-photonics:JR100544-1",
+  "last_seen": "2026-12-19",
+  "location": "Regensdorf, Zürich",
+  "posted": "",
+  "rated_on": "2026-12-12",
+  "reason": "Team lead for ultrafast fibre and free-space lasers.",
+  "region": "CH",
+  "status": "open",
+  "tier": "reject",
+  "title": "Team Leader, Optical Engineering – Ultrafast Fiber and Free-Space Laser Systems",
+  "url": "https://photonics.wd103.myworkdayjobs.com/en-US/Photonics/job/Regensdorf-Zrich/Team-Leader--Optical-Engineering---Ultrafast-Fiber-and-Free-Space-Laser-Systems_JR100544-1"
+ }
+}

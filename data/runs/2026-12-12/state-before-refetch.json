@@ -1,0 +1,33 @@
+{
+ "artifact_slug": "a8bfc48e-f8ba-4e9e-819e-915fbcbb6e01",
+ "last_linkedin_run": "2026-11-15",
+ "last_notified": "2026-12-12",
+ "last_published": "2026-12-12",
+ "last_run": "2026-12-12",
+ "last_run_linkedin": false,
+ "pages": {
+  "Aeponyx": "b00533d32e9b58eb",
+  "Akhetonics": "feb8783314c55ff7",
+  "Applied Nanotools": "2ad80e9e8fb12999",
+  "Bright Photonics": "128ccd8643b18e8d",
+  "Exail": "e36e8f5afd5e9fb5",
+  "IQM Quantum Computers": "2069325695e3f140",
+  "Linq Photonics": "54b36af5430181cf",
+  "Lumiphase": "bc218da2b21b685e",
+  "Luxtelligence": "fdd357908f250282",
+  "NIL Technology": "c8c8a9d99590a4c2",
+  "ORCA Computing": "03da1b605e8ef5b4",
+  "Pasqal": "911e6a4ae3a2b72c",
+  "Photonic Inc": "206a52478e184323",
+  "Ranovus": "aff3793701cc9164",
+  "SMART Photonics": "34770081122504fc",
+  "Scantinel Photonics": "2dd374d9ea0068ec",
+  "Sivers Semiconductors": "58305346621cfcd6",
+  "Sparrow Quantum": "cb944c1e9d5122b4",
+  "VLC Photonics": "ed542adb2823848b",
+  "Wave Photonics": "e2087a01980131c8",
+  "Welinq": "ec3f7975d3330ab9",
+  "iPronics": "1420210c19d8b940",
+  "imec": "44b5c5cc5e7b1626"
+ }
+}

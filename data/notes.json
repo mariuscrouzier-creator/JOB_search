@@ -1,0 +1,25 @@
+{
+ "footer": "Fit ratings are a judgement from the posting text, not the employer's. Swiss, EU and Nordic (including Norway, via the EEA) work permits are not an issue for you; UK roles need sponsorship. For Canada: jobs outside Quebec can use the LMIA-exempt C16 francophone work permit (proof of French at NCLC 5+); Montréal roles need an employer-backed permit or a PVT/IEC working-holiday permit (open to French citizens up to age 35).",
+ "highlights": [
+  "**New Strong fits:** MemStera's PIC design engineer (Nijmegen, photonic-memory devices and circuits; names your exact tools; 31 applicants already) and an Optical Device Researcher in Paris via European Tech Recruit (modulator and waveguide chips for WDM; most likely Huawei's Paris lab, so ask the recruiter).",
+  "**Wider search:** test / characterisation, applications and process / integration roles are now kept as fallbacks under Later, and from next week LinkedIn also searches optical and photonics scientist titles (30 days back once). 11 earlier rejects moved to Later; the closest to you are Q.ANT's TFLN characterisation role and Quandela's PIC characterisation in Massy.",
+  "**New Stretch role:** Atom Computing's Staff Integrated Photonics Design Engineer (Toronto, SiN/TFLN, but 5+ years and 10+ tape-outs). Salience Labs' Lead III-V role is now also on LinkedIn, and Linq Photonics' TFLN modulator role (Good) is still on its site; the page says start Q3 2026, so email them to check it is live.",
+  "**Still open:** Xanadu reposted its Sr. Photonics Design Engineer (Strong) under a new LinkedIn link, and EDWATEC's Photonics Design Engineer is still on its own careers page (LinkedIn now shows under 25 applicants, down from 112, which looks like a repost).",
+  "**Check before applying:** Dream Photonics and the London and Hanover roles via IC Resources are closed on LinkedIn and could not be confirmed elsewhere. No role was closed this week.",
+  "**Added to the watchlist:** MemStera, Atom Computing, PHOTON IP and Swave Photonics."
+ ],
+ "highlights_date": "2026-12-19",
+ "read_before": [
+  "Scandinavia and Finland are thin. Denmark's photonics openings are mostly measurement, packaging or quantum-optics experiments. The best Nordic leads are groups to contact directly: SINTEF's Micro Optics group in Oslo (PIC components plus metasurfaces, close to your thesis) and VTT in Espoo, whose silicon-photonics design round closed on 23 Sep. As an EU citizen you need no work permit anywhere in the Nordics, Norway included (EEA).",
+  "Lightium's Photonics System Architect posting closed in early November, so it was filled or withdrawn. Whoever takes it will shape what design work exists internally.",
+  "Your strongest selling point for these roles is a sentence you can't write yet: \"I designed device X, it measured Y against a predicted Z.\" Until you have it, lead with your TFLN compact models (EO and thermal), the Monte-Carlo/Sobol tolerance work, and your PhD's full design-fab-measure loop.",
+  "LinkedIn dates can be repost dates, and several roles show no closing date. Check a role again before you write a cover letter."
+ ],
+ "region_notes": {
+  "DK": "Denmark's photonics openings are measurement, packaging, quantum-optics experiments or systems test (Sparrow Quantum, Quantum Foundry Copenhagen, Phanofi, NVIDIA Roskilde, ams OSRAM Varde). NIL Technology (meta-optics) is worth watching given your metasurface thesis.",
+  "ES": "Besides iPronics in Valencia, the other Spanish integrated-photonics roles are mostly consulting placements (Amaris).",
+  "FI": "VTT's silicon-photonics design round closed on 23 Sep; watch for the next one. imec's talent pool (under Belgium) also covers its Espoo site.",
+  "NO": "No open device-design roles in Norway. SINTEF's Micro Optics group in Oslo (PIC components plus metasurfaces, English-speaking) hired for integrated photonics in 2025 and is worth an unsolicited email.",
+  "SE": "Few related industry roles in Sweden. On the academic side, Chalmers (Gothenburg) posted a postdoc in metasurfaces and optical manipulation on 4 Nov, close to your thesis."
+ }
+}

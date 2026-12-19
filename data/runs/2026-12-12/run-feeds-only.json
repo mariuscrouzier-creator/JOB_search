@@ -1,0 +1,40 @@
+{
+ "closed": [
+  "web:black-semiconductor:photonic-component-circuit-designer",
+  "li:4489467188"
+ ],
+ "date": "2026-12-12",
+ "discovered": {},
+ "feed_errors": {},
+ "flags": [],
+ "hiring_seen": {
+  "Aeponyx": 3,
+  "Black Semiconductor": 2,
+  "Bright Photonics": 3,
+  "Cnuic Technologies": 1,
+  "Effect Photonics": 3,
+  "Lightmatter": 3,
+  "Linq Photonics": 2,
+  "NKT Photonics": 2,
+  "Nu Quantum": 1,
+  "PsiQuantum": 4,
+  "Q.ANT": 8,
+  "Quandela": 14,
+  "QuiX Quantum": 4,
+  "Salience Labs": 10,
+  "Scantinel Photonics": 1,
+  "Sparrow Quantum": 2,
+  "Xanadu": 11,
+  "iPronics": 10
+ },
+ "linkedin": {
+  "deferred": 0,
+  "gave_up": false,
+  "healthy": false,
+  "requests": 0,
+  "throttled": 0
+ },
+ "new": [],
+ "relisted": [],
+ "reopened": []
+}

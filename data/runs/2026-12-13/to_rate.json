@@ -1,0 +1,44 @@
+{
+ "to_rate": [],
+ "verify": [
+  {
+   "company": "IC Resources, for a London client",
+   "company_page": null,
+   "flags": [
+    "linkedin_closed_unverified"
+   ],
+   "id": "li:4484932975",
+   "linkedin": "https://www.linkedin.com/jobs/view/4484932975",
+   "status": "verify",
+   "tier": "good",
+   "title": "PIC Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4484932975"
+  },
+  {
+   "company": "IC Resources, for a Hanover start-up",
+   "company_page": null,
+   "flags": [
+    "linkedin_closed_unverified"
+   ],
+   "id": "li:4484995008",
+   "linkedin": "https://www.linkedin.com/jobs/view/4484995008",
+   "status": "verify",
+   "tier": "good",
+   "title": "Photonics Engineer (PIC Design)",
+   "url": "https://www.linkedin.com/jobs/view/4484995008"
+  },
+  {
+   "company": "Dream Photonics",
+   "company_page": null,
+   "flags": [
+    "linkedin_closed_unverified"
+   ],
+   "id": "li:4485757211",
+   "linkedin": "https://www.linkedin.com/jobs/view/4485757211",
+   "status": "verify",
+   "tier": "good",
+   "title": "Photonics Engineer, R&D",
+   "url": "https://www.linkedin.com/jobs/view/4485757211"
+  }
+ ]
+}

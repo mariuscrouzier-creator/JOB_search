@@ -1,0 +1,8 @@
+Reading 42 company job feeds ...
+  42 feeds read, 0 failed
+Searching LinkedIn, last 27 days ...
+  .. LinkedIn is throttling; waiting 52s
+  CH broad: 50
+  .. LinkedIn is throttling; waiting 54s
+  CH precise: 30
+  DE broad: 50

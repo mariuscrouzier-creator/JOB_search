@@ -1,0 +1,538 @@
+{
+ "closed": [],
+ "date": "2026-12-19",
+ "discovered": {
+  "5V Tech": [
+   "Principal Optical Engineer - Photonics (United Kingdom)",
+   "Senior PIC Design Engineer (Oxford, England, United Kingdom)"
+  ],
+  "AMOLF": [
+   "Postdoc: Wave-based computing with programmable optical metasurfaces (Amsterdam, North Holland, Netherlands)"
+  ],
+  "AMOS": [
+   "Optical Payload Architect (Liège, Walloon Region, Belgium)",
+   "Senior Opto-Mechanical Engineer (Liège, Walloon Region, Belgium)"
+  ],
+  "ASML": [
+   "Optical design & integration engineer (Veldhoven, North Brabant, Netherlands)"
+  ],
+  "ASMPT ALSI": [
+   "Senior (Opto)mechanical Engineer (Beuningen, Gelderland, Netherlands)"
+  ],
+  "AddOptics": [
+   "Optical systems engineer (Rotterdam, South Holland, Netherlands)"
+  ],
+  "AllFocal Optics Ltd": [
+   "Optical Engineer - (multiple positions available) (Cambridge, England, United Kingdom)",
+   "Optical Engineer (Zemax) - (multiple positions available) (Cambridge, England, United Kingdom)"
+  ],
+  "Antal International": [
+   "Photonics Design Expert (Flemish Region, Belgium)"
+  ],
+  "Archangel Lightworks": [
+   "Optical Systems Engineer (Oxford, England, United Kingdom)"
+  ],
+  "Atom Computing": [
+   "Staff Integrated Photonics Design Engineer (Toronto, Ontario, Canada)"
+  ],
+  "Avalon Holographics": [
+   "Optics Designer (Ongoing Opportunities) (St John’s, Newfoundland and Labrador, Canada)"
+  ],
+  "Bertin Technologies": [
+   "Optical Design Engineer F/M (Frankfurt, Hesse, Germany)",
+   "Senior optical designer - Scientific instrument architect (Aix-en-Provence, Provence-Alpes-Côte d'Azur, France)",
+   "Senior optical designer / Scientific instrument architect (Aix-en-Provence, Provence-Alpes-Côte d'Azur, France)"
+  ],
+  "Bosch Nordic": [
+   "Wafer Technology Development Engineer – MEMS or Integrated Photonics (Espoo, Uusimaa, Finland)"
+  ],
+  "Bruker": [
+   "Senior Microscopy (iSCAT) Optics Engineer (m/f/d) (Erlangen, Bavaria, Germany)"
+  ],
+  "Brunel": [
+   "Optical Design Engineer (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "CT19": [
+   "Senior Optical Engineer (Zurich, Switzerland)"
+  ],
+  "Celero Communications": [
+   "Staff Optical Systems Engineer (Ottawa, Ontario, Canada)"
+  ],
+  "Chalmers University of Technology": [
+   "Assistant Professor in Integrated Electronics Design (Gothenburg, Västra Götaland County, Sweden)",
+   "Postdoc in self-assembled optical microcavities (Gothenburg, Västra Götaland County, Sweden)"
+  ],
+  "Coalesce Management Consulting": [
+   "Photonics Design Engineer (Gothenburg, Västra Götaland County, Sweden)",
+   "Optical / Imaging Engineer (Lund, Skåne County, Sweden)"
+  ],
+  "Creotech Instruments S.A.": [
+   "Senior Optical Systems Engineer (Bremen, Germany)"
+  ],
+  "DTU - Technical University of Denmark": [
+   "PhD scholarship in AI-Driven Optimization of Optical Links based on Nano-Lasers - DTU Electro (Kongens Lyngby, Capital Region of Denmark, Denmark)",
+   "PhD scholarship in Photonic Integrated Circuits for Next-Generation LiDAR - DTU Electro (Kongens Lyngby, Capital Region of Denmark, Denmark)"
+  ],
+  "Delft University of Technology": [
+   "Postdoc Nanophotonic Devices for Rare-Earth Ion Quantum Networks (Experimental) (Delft, South Holland, Netherlands)"
+  ],
+  "Eindhoven University of Technology": [
+   "PhD in Fast Controlled Photonic Integrated Switches for High Performance Artificial Intelligence Compute Clusters (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "Electrolux Group": [
+   "Head of Integrated Marketing Investment Planning (Stockholm, Stockholm County, Sweden)"
+  ],
+  "Empa": [
+   "Postdoctoral Position in Atomic-Scale Light-Matter Interaction and Spin-Photon Interfaces in Nanographenes (Dübendorf, Zurich, Switzerland)",
+   "PhD Position in Atomic Layer Deposition of DUV Optical Materials (Thun, Berne, Switzerland)"
+  ],
+  "Ericsson": [
+   "Optical Qualification Engineer (Stockholm, Stockholm County, Sweden)"
+  ],
+  "Eurofiber": [
+   "Senior Network Engineer Optical (Maarssen, Utrecht, Netherlands)"
+  ],
+  "European Space Agency - ESA": [
+   "Optoelectronics Engineer (Noordwijk-Binnen, South Holland, Netherlands)"
+  ],
+  "European Tech Recruit": [
+   "Optical Device Researcher – Photonic Chips for Optical Communications (Paris, Île-de-France, France)",
+   "Optical Device Researcher - Photonic Chips for Optical Communications (Paris, Île-de-France, France)",
+   "Diffractive Optics Modelling and Optimisation Engineer - Metasurfaces / FDTD / Nanofabrication (Weilheim, Bavaria, Germany)"
+  ],
+  "Fibrenet": [
+   "Optical Solutions Engineer (Cirencester, England, United Kingdom)"
+  ],
+  "FormFactor Inc.": [
+   "Development Engineer for Optical Simulation & Photonic Systems (Karlsruhe, Baden-Württemberg, Germany)",
+   "Sr Principal Optical Systems Engineer (Karlsruhe, Baden-Württemberg, Germany)"
+  ],
+  "G&H (Gooch & Housego)": [
+   "Senior Optical Systems Engineer (Devon, England, United Kingdom)"
+  ],
+  "GSI Helmholtz Centre for Heavy Ion Research": [
+   "Postdoctoral Researcher or Research Engineer (all genders) for Adaptive Optics Integration (Darmstadt, Hesse, Germany)"
+  ],
+  "GTS Group Ltd": [
+   "Senior Optical Design Engineer / Ingénieur Conception Optique Senior (H/F) – Satellite Laser Comms – Toulouse (Toulouse, Occitanie, France)",
+   "Senior Optical Design Engineer – Satellite Laser Comms – Toulouse (Toulouse, Occitanie, France)",
+   "Senior Electronics Hardware Engineer – High-Performance Imaging & Optics (Liege Metropolitan Area)"
+  ],
+  "Grenoble INP - UGA Recrutement": [
+   "Ingénieur en techniques expérimentales - projet OPTOPRINT (F/H) (Saint-Martin-d’Hères, Auvergne-Rhône-Alpes, France)"
+  ],
+  "Hades": [
+   "Fibre Optics Engineer (m/w/d) (Munich, Bavaria, Germany)"
+  ],
+  "Havuja Solutions": [
+   "Optical Engineer (Tampere, Pirkanmaa, Finland)"
+  ],
+  "Helmholtz Munich": [
+   "Postdoc (f/m/x) in Electronics for Optoacoustic and Ultrasound Imaging (Munich, Bavaria, Germany)"
+  ],
+  "Huawei": [
+   "Chief Expert - Phase Display and Optical Systems (Munich, Bavaria, Germany)"
+  ],
+  "Humand Talent": [
+   "Optical R&D Engineer/Photonics Engineer - Up to £65k DOE - ID52958 (Oxford, England, United Kingdom)",
+   "Optical R&D Engineer/Photonics Engineer - Up to £65k DOE - ID52958 (Greater Bristol Area, United Kingdom)"
+  ],
+  "HyCom Core": [
+   "Senior RF & Photonics Engineer (Espoo, Uusimaa, Finland)"
+  ],
+  "IMAX": [
+   "Senior Designer, Optoelectronics (Mississauga, Ontario, Canada)"
+  ],
+  "Indra Group": [
+   "Optical Payload Architect. Hybrid (Tres Cantos, Community of Madrid, Spain)"
+  ],
+  "Intel": [
+   "Laser Systems and Optomechanical Design Engineer (Livingston, Scotland, United Kingdom)"
+  ],
+  "Kepler Communications Inc.": [
+   "Senior Electro-Optical / Infrared Engineer (Toronto, Ontario, Canada)",
+   "Senior Electro-Optical and Infrared Engineer (Greater Toronto Area, Canada)"
+  ],
+  "LASER COMPONENTS": [
+   "Development Engineer Optical Coatings and Laser Optics M/F/D (Ruhr Region)"
+  ],
+  "LIGENTEC": [
+   "Senior Photonics Bonding Engineer (Écublens, Vaud, Switzerland)"
+  ],
+  "LNE": [
+   "Ingénieur d’essai en photonique H/F (Trappes, Île-de-France, France)"
+  ],
+  "Leica Microsystems": [
+   "Optics Integration Engineer (d/f/m) (Wetzlar, Hesse, Germany)"
+  ],
+  "Lumentum": [
+   "Senior Design and Layout Engineer — InP Optical Devices (Ottawa, Ontario, Canada)",
+   "Sr. Principal Engineer: Silicon Photonics-Hybrid Integration (Ottawa, Ontario, Canada)"
+  ],
+  "LungResearch@HelmholtzMunich": [
+   "Postdoc (f/m/x) in Electronics for Optoacoustic and Ultrasound Imaging (Munich, Bavaria, Germany)"
+  ],
+  "MPI for the Structure and Dynamics of Matter": [
+   "Laser Engineer / Optical Engineer (m/f/d) (Hamburg, Hamburg, Germany)"
+  ],
+  "Marvell Technology": [
+   "Electro-Optical Signal Integrity, Principal Engineer (Adliswil, Zurich, Switzerland)",
+   "Principal Optical Interconnect Design Engineer (Ottawa, Ontario, Canada)",
+   "Principal Analog Mixed-Signal Design Engineer - Optical (Ottawa, Ontario, Canada)",
+   "Principal High-Speed Silicon Photonics Design Engineer (Ottawa, Ontario, Canada)"
+  ],
+  "Max Planck Society": [
+   "Laser Engineer / Optical Engineer (m/f/d) (Hamburg, Hamburg, Germany)"
+  ],
+  "MemStera": [
+   "PIC design engineer (Nijmegen, Gelderland, Netherlands)"
+  ],
+  "Microsoft": [
+   "Optical Engineer II - Hollow Core Fibre R&D (Romsey, England, United Kingdom)"
+  ],
+  "Minsait": [
+   "Ingeniero/a Preventa Redes de Transporte (MPLS, DWDM, Optical,) (Spain)"
+  ],
+  "Myticas Consulting": [
+   "Coherent Optical Systems Engineer (35886) (Kanata, Ontario, Canada)",
+   "Coherent Optical Systems Engineer (35886) (Kanata, Ontario, Canada)"
+  ],
+  "NTS": [
+   "Optical Design Engineer | NTS Optel (Nijmegen, Gelderland, Netherlands)",
+   "Team Lead/Lead Engineer - Optical Engineering | NTS Optel (Nijmegen, Gelderland, Netherlands)"
+  ],
+  "NVIDIA": [
+   "System Optic PHY Engineer (Roskilde, Region Zealand, Denmark)"
+  ],
+  "National Physical Laboratory (NPL)": [
+   "Higher Scientist - Biomedical Optics (Teddington, England, United Kingdom)"
+  ],
+  "Nokia": [
+   "Silicon Photonics PIC Architect (Kanata, Ontario, Canada)",
+   "Coherent Systems Architect - Optical Modem Development and Optimization (Kanata, Ontario, Canada)",
+   "Coherent Systems Architect - Optical Modem Development and Optimization (Nuremberg, Bavaria, Germany)",
+   "Optical Systems Architect - Hardware (Nuremberg, Bavaria, Germany)",
+   "Staff Optical Engineer (Kanata, Ontario, Canada)"
+  ],
+  "OLIX": [
+   "Optical Interconnect Systems Engineer (London, England, United Kingdom)"
+  ],
+  "Oatly": [
+   "Integrated Planning Analyst at Oatly (Malmo, Skåne County, Sweden)"
+  ],
+  "Professional Scientists GmbH & Co. KG": [
+   "M. Sc. Elektrotechnik / Optoelektronik / Physik (m/w/d) Verbindungstechnik & Fasertechnologie (Fibre Optic) (Stuttgart Region)"
+  ],
+  "QinetiQ": [
+   "Principal & Senior Principal Laser & Optical Opportunities (Farnborough, England, United Kingdom)"
+  ],
+  "QuEra Computing Inc.": [
+   "Senior Optical Scientist (Zurich, Zurich, Switzerland)"
+  ],
+  "Qualcomm": [
+   "Optical System Engineer, Senior Staff (Ottawa, Ontario, Canada)"
+  ],
+  "Quantum Computing Jobs UK": [
+   "Research Assistant/Associate in Quantum Photonics (Cambridge, Ontario, Canada)"
+  ],
+  "QuantumDiamonds": [
+   "Senior Optical Design Engineer (f/m/d) (Munich, Bavaria, Germany)"
+  ],
+  "Quell": [
+   "Optical & Photonic Engineer (Cambridge, England, United Kingdom)"
+  ],
+  "Radiall": [
+   "Ingénieur optoélectronique OIS (Saint-Quentin-Fallavier, Auvergne-Rhône-Alpes, France)"
+  ],
+  "Redline Group - Specialist Recruitment for Technology & Electronics Companies": [
+   "Optical Systems Engineer (Torquay, England, United Kingdom)"
+  ],
+  "SBQuantum": [
+   "Optical Designer (Sherbrooke, Quebec, Canada)"
+  ],
+  "STMicroelectronics": [
+   "Optical Design Engineer (Edinburgh, Scotland, United Kingdom)"
+  ],
+  "STMicroelectronics France": [
+   "CDI - Ingénieur Caractérisation Electro-Optical F/H (Tours, Centre-Val de Loire, France)"
+  ],
+  "S[&]T": [
+   "Senior Systems Engineer - Optical Systems (South Holland, Netherlands)"
+  ],
+  "ScioTeq": [
+   "Senior Optics Engineer (Kortrijk Metropolitan Area)"
+  ],
+  "Sioux Technologies": [
+   "Senior Optical Designer (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "Snap Inc.": [
+   "Materials Engineer, Optical Substrate (Abingdon-On-Thames, England, United Kingdom)"
+  ],
+  "Spore.Bio": [
+   "Senior Optical Engineer (Paris, Île-de-France, France)"
+  ],
+  "TNO": [
+   "Systems Engineer Optics | Delft / Hybrid (Delft, South Holland, Netherlands)"
+  ],
+  "TOPTICA EAGLEYARD": [
+   "Entwicklungsingenieur (m/w/d) Photonik (Berlin, Berlin, Germany)"
+  ],
+  "TTP plc": [
+   "Optical Engineering Consultant (Cambridge, England, United Kingdom)",
+   "Optics Consultant (Cambridge, England, United Kingdom)",
+   "Optical Engineering Consultant (Cambridge, England, United Kingdom)"
+  ],
+  "Thermo Fisher Scientific": [
+   "System Design Engineer III - Electron Optics (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "University of Amsterdam": [
+   "Research Engineer - Laser and Optical Systems (Amsterdam, North Holland, Netherlands)",
+   "Postdoc on Stable Optical Circuits for Quantum Technology (Amsterdam, North Holland, Netherlands)"
+  ],
+  "University of Cambridge": [
+   "Research Assistant/Associate in Quantum Photonics (Fixed Term) (Cambridge, England, United Kingdom)"
+  ],
+  "VIAVI Solutions": [
+   "Optical Engineer (Ottawa, Ontario, Canada)"
+  ],
+  "Valeo": [
+   "Optical Engineer (Martos, Andalusia, Spain)"
+  ],
+  "Vrije Universiteit Amsterdam (VU Amsterdam)": [
+   "Assistant Professor in Experimental Optics and Photonics (Amsterdam, North Holland, Netherlands)"
+  ],
+  "WORLD STAR TECH": [
+   "Optical Design Engineer (Greater Toronto Area, Canada)"
+  ],
+  "Zebra Technologies": [
+   "Optical Engineer, Advanced (Mississauga, Ontario, Canada)"
+  ],
+  "Zumbach Electronic": [
+   "Senior development engineer optics 80-100% (Orpund, Berne, Switzerland)"
+  ],
+  "ams OSRAM": [
+   "Systems Engineer - Integrated Products (d/m/f) (Varde Municipality, Region of Southern Denmark, Denmark)",
+   "System Solution Engineer - Optical Interconnect CMOS ICs for Datacom (d/m/f) (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "eleQtron": [
+   "Senior Optics and Laser Engineer (f/m/d) (Siegen, North Rhine-Westphalia, Germany)",
+   "Optics and Laser Engineer (f/m/d) (Siegen, North Rhine-Westphalia, Germany)"
+  ]
+ },
+ "feed_errors": {},
+ "flags": [
+  {
+   "flags": [
+    "closed_on_linkedin_open_on_site"
+   ],
+   "id": "li:4417141968"
+  },
+  {
+   "flags": [
+    "linkedin_closed_unverified"
+   ],
+   "id": "li:4473272522"
+  },
+  {
+   "flags": [
+    "linkedin_closed_unverified"
+   ],
+   "id": "li:4484932975"
+  },
+  {
+   "flags": [
+    "linkedin_closed_unverified"
+   ],
+   "id": "li:4484995008"
+  },
+  {
+   "flags": [
+    "linkedin_closed_unverified"
+   ],
+   "id": "li:4485757211"
+  },
+  {
+   "flags": [
+    "closed_on_linkedin_open_on_site"
+   ],
+   "id": "li:4488449854"
+  },
+  {
+   "flags": [
+    "closed_on_linkedin_open_on_site"
+   ],
+   "id": "li:4488453535"
+  },
+  {
+   "flags": [
+    "closed_on_linkedin_open_on_site"
+   ],
+   "id": "web:ipronics:photonic-ic-designer"
+  }
+ ],
+ "hiring_seen": {
+  "5V Tech": 3,
+  "AMOLF": 1,
+  "AMOS": 2,
+  "ARCNL": 1,
+  "ASML": 1,
+  "ASMPT ALSI": 1,
+  "AddOptics": 1,
+  "Aeponyx": 3,
+  "AllFocal Optics Ltd": 2,
+  "Antal International": 1,
+  "Archangel Lightworks": 1,
+  "Atom Computing": 2,
+  "Avalon Holographics": 1,
+  "Bertin Technologies": 3,
+  "Black Semiconductor": 2,
+  "Bosch Nordic": 1,
+  "Bright Photonics": 3,
+  "Broadcom": 1,
+  "Bruker": 1,
+  "Brunel": 1,
+  "CHEManager International": 1,
+  "CSEM": 1,
+  "CT19": 1,
+  "Celero Communications": 1,
+  "Chalmers University of Technology": 2,
+  "Cnuic Technologies": 1,
+  "Coalesce Management Consulting": 2,
+  "Creotech Instruments S.A.": 1,
+  "DTU - Technical University of Denmark": 2,
+  "Delft University of Technology": 1,
+  "Dream Photonics Inc.": 1,
+  "EFFECT Photonics": 2,
+  "Effect Photonics": 4,
+  "Eindhoven University of Technology": 1,
+  "Electrolux Group": 1,
+  "Empa": 2,
+  "Ericsson": 1,
+  "Eurofiber": 1,
+  "European Space Agency - ESA": 1,
+  "European Tech Recruit": 3,
+  "Fibrenet": 1,
+  "FormFactor Inc.": 2,
+  "Fraunhofer IOSB": 1,
+  "G&H (Gooch & Housego)": 1,
+  "GSI Helmholtz Centre for Heavy Ion Research": 1,
+  "GTS Group Ltd": 3,
+  "Grenoble INP - UGA Recrutement": 1,
+  "Hades": 1,
+  "Havuja Solutions": 2,
+  "Helmholtz Munich": 1,
+  "Huawei": 1,
+  "Humand Talent": 2,
+  "HyCom Core": 1,
+  "IMAX": 1,
+  "Indra Group": 1,
+  "Intel": 1,
+  "Kepler Communications Inc.": 2,
+  "Keystone Photonics": 1,
+  "LASER COMPONENTS": 1,
+  "LIGENTEC": 1,
+  "LNE": 1,
+  "Leica Microsystems": 1,
+  "Lightmatter": 5,
+  "Linq Photonics": 2,
+  "Lumentum": 3,
+  "Lumiphase": 2,
+  "LungResearch@HelmholtzMunich": 1,
+  "MPI for the Structure and Dynamics of Matter": 1,
+  "Marvell Technology": 4,
+  "Max Planck Society": 1,
+  "MemStera": 1,
+  "Microsoft": 2,
+  "Minsait": 1,
+  "Myticas Consulting": 2,
+  "NIL Technology": 2,
+  "NKT": 1,
+  "NKT Photonics": 2,
+  "NTS": 2,
+  "NVIDIA": 1,
+  "National Physical Laboratory (NPL)": 1,
+  "Nokia": 5,
+  "Nu Quantum": 3,
+  "OLIX": 1,
+  "Oatly": 1,
+  "Pasqal": 1,
+  "Photonic Inc.": 3,
+  "Professional Scientists GmbH & Co. KG": 1,
+  "PsiQuantum": 5,
+  "Q.ANT": 9,
+  "QinetiQ": 1,
+  "QuEra Computing Inc.": 1,
+  "Qualcomm": 1,
+  "Quandela": 13,
+  "Quantum Computing Jobs UK": 1,
+  "QuantumDiamonds": 1,
+  "Quell": 1,
+  "QuiX Quantum": 4,
+  "Radiall": 1,
+  "Redline Group - Specialist Recruitment for Technology & Electronics Companies": 1,
+  "SBQuantum": 1,
+  "SCINTIL Photonics": 1,
+  "STMicroelectronics": 1,
+  "STMicroelectronics France": 1,
+  "S[&]T": 1,
+  "Salience Labs": 13,
+  "Scantinel Photonics": 1,
+  "ScioTeq": 1,
+  "Seagate Technology": 1,
+  "Sioux Technologies": 1,
+  "Snap Inc.": 1,
+  "Sparrow Quantum": 2,
+  "Spore.Bio": 1,
+  "Swiss Photonics Integration Center (Swiss PIC)": 2,
+  "TNO": 1,
+  "TOPTICA EAGLEYARD": 1,
+  "TTP plc": 3,
+  "Thermo Fisher Scientific": 1,
+  "UK Research and Innovation": 1,
+  "University of Amsterdam": 2,
+  "University of Cambridge": 1,
+  "VIAVI Solutions": 1,
+  "Valeo": 1,
+  "Vrije Universiteit Amsterdam (VU Amsterdam)": 1,
+  "WORLD STAR TECH": 1,
+  "X-FAB": 1,
+  "Xanadu": 12,
+  "Yoh, A Day & Zimmermann Company": 1,
+  "ZEISS Group": 2,
+  "Zebra Technologies": 1,
+  "Zumbach Electronic": 1,
+  "ams OSRAM": 2,
+  "eleQtron": 2,
+  "iPRONICS": 2,
+  "iPronics": 10,
+  "imec": 2
+ },
+ "linkedin": {
+  "deferred": 450,
+  "failed_queries": [],
+  "gave_up": false,
+  "healthy": true,
+  "queries": 24,
+  "raw_hits": 907,
+  "requests": 221,
+  "throttled": 47,
+  "window_days": 8
+ },
+ "new": [
+  "li:4503307064",
+  "li:4503736348",
+  "li:4503461330",
+  "li:4502625758",
+  "li:4501285487",
+  "li:4502164611",
+  "li:4503058441",
+  "li:4501391610",
+  "html:linq-photonics:99ffd10a06b5"
+ ],
+ "relisted": [
+  "li:4488453535",
+  "li:4485757211",
+  "li:4484655616"
+ ],
+ "reopened": []
+}

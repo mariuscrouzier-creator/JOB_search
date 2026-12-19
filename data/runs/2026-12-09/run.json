@@ -1,0 +1,322 @@
+{
+ "closed": [
+  "li:4443784620",
+  "li:4457494490",
+  "web:xanadu:senior-photonics-design-engineer"
+ ],
+ "date": "2026-12-09",
+ "discovered": {
+  "5V Tech": [
+   "TFLN / Integrated Photonics Engineer (multiple opportunities) (Zurich, Switzerland)"
+  ],
+  "CT19": [
+   "Senior Optical Engineer (Zurich, Switzerland)",
+   "Senior Optics Research Scientist (Zurich, Switzerland)"
+  ],
+  "Darwin Quantum": [
+   "PIC Characterization (Enschede, Overijssel, Netherlands)"
+  ],
+  "Delft University of Technology": [
+   "Postdoc Nanophotonic Devices for Rare-Earth Ion Quantum Networks (Experimental) (Delft, South Holland, Netherlands)"
+  ],
+  "EPFL": [
+   "Postdoctoral Research Fellow in Photonics Integration (Lausanne Metropolitan Area)"
+  ],
+  "Eindhoven University of Technology": [
+   "Researcher: Photonic integrated circuit design (Eindhoven, North Brabant, Netherlands)",
+   "PhD in Photonic Sensors for Light-Starved Applications (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "Empa": [
+   "Postdoctoral Position in Atomic-Scale Light-Matter Interaction and Spin-Photon Interfaces in Nanographenes (Dübendorf, Zurich, Switzerland)"
+  ],
+  "European Space Agency - ESA": [
+   "Optoelectronics Engineer (Noordwijk-Binnen, South Holland, Netherlands)"
+  ],
+  "European Tech Recruit": [
+   "Diffractive Optics Modelling and Optimisation Engineer - Metasurfaces / FDTD / Nanofabrication (Weilheim, Bavaria, Germany)",
+   "Nanophotonics Engineer (Bavaria, Germany)"
+  ],
+  "FormFactor Inc.": [
+   "Sr Principal Optical Systems Engineer (Karlsruhe, Baden-Württemberg, Germany)"
+  ],
+  "Hades": [
+   "Fibre Optics Engineer (m/w/d) (Munich, Bavaria, Germany)"
+  ],
+  "Huawei": [
+   "Chief Expert - Phase Display and Optical Systems (Munich, Bavaria, Germany)"
+  ],
+  "Korea Trade- Investment Promotion Agency": [
+   "Control System Engineer / Optical Engineer (Eschborn, Hesse, Germany)"
+  ],
+  "LASER COMPONENTS": [
+   "Development Engineer Optical Coatings and Laser Optics M/F/D (Ruhr Region)"
+  ],
+  "Lightium": [
+   "Photonics Design Verification Engineer (Schlieren, Zurich, Switzerland)",
+   "PIC Process Engineer (Zurich, Switzerland)"
+  ],
+  "MPI for the Structure and Dynamics of Matter": [
+   "Laser Engineer / Optical Engineer (m/f/d) (Hamburg, Hamburg, Germany)"
+  ],
+  "Marvell Technology": [
+   "Electro-Optical Signal Integrity, Principal Engineer (Adliswil, Zurich, Switzerland)"
+  ],
+  "Max Planck Society": [
+   "Laser Engineer / Optical Engineer (m/f/d) (Hamburg, Hamburg, Germany)"
+  ],
+  "NTS": [
+   "Team Lead/Lead Engineer - Optical Engineering | NTS Optel (Nijmegen, Gelderland, Netherlands)",
+   "Optical Design Engineer | NTS Optel (Nijmegen, Gelderland, Netherlands)"
+  ],
+  "Nokia": [
+   "Coherent Systems Architect - Optical Modem Development and Optimization (Nuremberg, Bavaria, Germany)",
+   "Optical Systems Architect - Hardware (Nuremberg, Bavaria, Germany)"
+  ],
+  "QuEra Computing Inc.": [
+   "Senior Research Scientist — Optical Technology (Zurich, Zurich, Switzerland)",
+   "Senior Research Scientist — Active Optics (Zurich, Zurich, Switzerland)"
+  ],
+  "QuantumDiamonds": [
+   "Senior Optical Design Engineer (f/m/d) (Munich, Bavaria, Germany)"
+  ],
+  "Seaborough": [
+   "Materials Scientist / Engineer – Luminescent Nanomaterials for Photonic Integrated Circuits (Amsterdam, North Holland, Netherlands)"
+  ],
+  "Sioux Technologies": [
+   "Senior Optical Designer (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "TOPTICA EAGLEYARD": [
+   "Entwicklungsingenieur (m/w/d) Photonik (Berlin, Berlin, Germany)"
+  ],
+  "TOPTICA Photonics": [
+   "R&D Engineer Photonic Integrated Systems (PIC) (Gräfelfing, Bavaria, Germany)"
+  ],
+  "University of Amsterdam": [
+   "Postdoc on Stable Optical Circuits for Quantum Technology (Amsterdam, North Holland, Netherlands)",
+   "Research Engineer - Laser and Optical Systems (Amsterdam, North Holland, Netherlands)"
+  ],
+  "WD": [
+   "Technologist R&D Engineer — Optical Design & Computational Photonics (Ulm, Baden-Württemberg, Germany)",
+   "Principal Test & Characterization Engineer — Advanced Photonic and Semiconductor Systems (Ulm, Baden-Württemberg, Germany)"
+  ],
+  "ZEISS Group": [
+   "Designer Integrated Photonics (f/m/x) (Oberkochen, Baden-Württemberg, Germany)",
+   "(Senior) System Engineer Photonic Integrated Circuits (m/f/x) (Oberkochen, Baden-Württemberg, Germany)"
+  ],
+  "Zumbach Electronic": [
+   "Senior development engineer optics 80-100% (Orpund, Berne, Switzerland)"
+  ],
+  "ams OSRAM": [
+   "System Solution Engineer - Optical Interconnect CMOS ICs for Datacom (d/m/f) (Eindhoven, North Brabant, Netherlands)"
+  ],
+  "eleQtron": [
+   "Senior Optics and Laser Engineer (f/m/d) (Siegen, North Rhine-Westphalia, Germany)",
+   "Optics and Laser Engineer (f/m/d) (Siegen, North Rhine-Westphalia, Germany)"
+  ]
+ },
+ "feed_errors": {},
+ "flags": [],
+ "linkedin": {
+  "failed_queries": [
+   {
+    "hits": 30,
+    "ok": false,
+    "region": "NL",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "NL",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "BE",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "BE",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "FR",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "FR",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "UK",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "UK",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "ES",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "ES",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "DK",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "DK",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "SE",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "SE",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "NO",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "NO",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "FI",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "FI",
+    "search": "precise"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "CA",
+    "search": "broad"
+   },
+   {
+    "hits": 0,
+    "ok": false,
+    "region": "CA",
+    "search": "precise"
+   }
+  ],
+  "gave_up": true,
+  "healthy": false,
+  "queries": 24,
+  "raw_hits": 189,
+  "requests": 44,
+  "throttled": 21,
+  "window_days": 25
+ },
+ "new": [
+  "personio:q-ant:2535601",
+  "personio:q-ant:2579395",
+  "personio:q-ant:2835592",
+  "personio:q-ant:2343317",
+  "ashby:black-semiconductor:5c001d6b-603c-4763-960a-b33e61f5d5e2",
+  "ashby:black-semiconductor:9b8142e8-b24f-4267-8408-047ec76a7667",
+  "html:linq-photonics:99ffd10a06b5",
+  "html:scantinel-photonics:bbb6e3865af8",
+  "html:bright-photonics:1c7f6afde9df",
+  "html:bright-photonics:ecda873fcf4c",
+  "greenhouse:quix-quantum:4328747101",
+  "greenhouse:quix-quantum:4769744101",
+  "greenhouse:quix-quantum:4381154101",
+  "greenhouse:quix-quantum:4365466101",
+  "hibob:effect-photonics:3e16e7fe-ca20-4dd9-b868-6dd4a759c261",
+  "hibob:effect-photonics:abbd2860-cd7a-4cd4-82a3-83d96e620440",
+  "hibob:effect-photonics:9998c861-8210-48a3-8748-53f5d22ab30f",
+  "workable:quandela:0519A0C9C5",
+  "workable:quandela:3230DA3516",
+  "workable:quandela:B17B34F4EF",
+  "workable:quandela:F1FB64AD6D",
+  "workable:quandela:E8CBABF745",
+  "workable:quandela:396E2F596F",
+  "workable:quandela:D6817C574C",
+  "workable:quandela:7E0ED98FCD",
+  "workable:quandela:9C0CEA88D3",
+  "workable:quandela:E2F67D57AD",
+  "workable:quandela:75AE8EE612",
+  "workable:quandela:486294D82E",
+  "ashby:salience-labs:b0e69831-9a98-44ff-a5f2-560870a54425",
+  "ashby:salience-labs:e3dc839f-6288-4f9c-9918-b9103b5ac782",
+  "ashby:salience-labs:9007d9ae-2107-4b3b-80c8-ee8bc7c54425",
+  "ashby:salience-labs:a4e19856-7ff4-4bba-8104-9ac35b3963e3",
+  "ashby:salience-labs:cb1e6590-334a-4739-b7a2-ac761e88ba5d",
+  "ashby:salience-labs:cf80ff1a-df40-46f5-8c4f-3fc5efbe609e",
+  "ashby:salience-labs:0d61b751-c701-4ea7-a3ad-f2c8dfdff3c1",
+  "ashby:salience-labs:d1ba6088-f967-4d7d-a4b0-7cecb7dceb89",
+  "greenhouse:psiquantum:7727655003",
+  "greenhouse:psiquantum:7728563003",
+  "greenhouse:psiquantum:8004824003",
+  "bamboohr:cnuic:33",
+  "html:ipronics:29304d4b269e",
+  "html:ipronics:a6ac39598d39",
+  "html:ipronics:d1602c6e606f",
+  "html:ipronics:5df3c0322761",
+  "html:ipronics:902ec288992a",
+  "html:ipronics:a2488d91c6b7",
+  "html:ipronics:a7ad1c2b38a1",
+  "html:ipronics:fe99d5592aac",
+  "html:ipronics:7760986b8138",
+  "html:sparrow-quantum:e7cbe37d9607",
+  "html:sparrow-quantum:b833343375f8",
+  "workday:nkt-photonics:JR100492-1",
+  "workday:nkt-photonics:JR100544-1",
+  "hibob:xanadu:afbe8503-0fed-43b0-966a-31c726064ab4",
+  "hibob:xanadu:039b13ba-6149-4a51-ad63-55fd540193cd",
+  "hibob:xanadu:52a47865-185a-4e4f-8a72-86b6015150ad",
+  "hibob:xanadu:56f12c38-3bb1-43df-8d17-b9480e3fb7a2",
+  "hibob:xanadu:e0fac04e-3ebf-4f5d-a952-465d71b9672a",
+  "hibob:xanadu:fa179125-845b-4a10-a648-75c1cc20bda4",
+  "hibob:xanadu:4802488b-db4c-4f32-ad3c-8622568c0819",
+  "hibob:xanadu:e35f8dba-03b6-4bc8-a9e1-e1a4ee61ea93",
+  "hibob:xanadu:420dbf40-0cbb-4926-9b27-99a17bace5d8",
+  "greenhouse:lightmatter:5407375008",
+  "greenhouse:lightmatter:5204151008",
+  "html:aeponyx:eee7c1b3510d",
+  "html:aeponyx:be7bbde76f3a",
+  "html:aeponyx:c5903bc18fb3"
+ ],
+ "relisted": [],
+ "reopened": []
+}

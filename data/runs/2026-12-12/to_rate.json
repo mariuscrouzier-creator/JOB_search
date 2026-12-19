@@ -1,0 +1,209 @@
+{
+ "to_rate": [],
+ "verify": [
+  {
+   "company": "Molex",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4431549474",
+   "linkedin": "https://www.linkedin.com/jobs/view/4431549474",
+   "status": "open",
+   "tier": "good",
+   "title": "Senior Si Photonics Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4431549474"
+  },
+  {
+   "company": "ABGi, for a Grenoble client",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4437060545",
+   "linkedin": "https://www.linkedin.com/jobs/view/4437060545",
+   "status": "open",
+   "tier": "good",
+   "title": "Concepteur de composants photoniques silicium",
+   "url": "https://www.linkedin.com/jobs/view/4437060545"
+  },
+  {
+   "company": "EDWATEC",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4473272522",
+   "linkedin": "https://www.linkedin.com/jobs/view/4473272522",
+   "status": "open",
+   "tier": "strong",
+   "title": "Photonics Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4473272522"
+  },
+  {
+   "company": "CEA-Leti",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4479382176",
+   "linkedin": "https://www.linkedin.com/jobs/view/4479382176",
+   "status": "open",
+   "tier": "good",
+   "title": "Ingénieur-Chercheur Design Photonique Quantique",
+   "url": "https://www.linkedin.com/jobs/view/4479382176"
+  },
+  {
+   "company": "ASML",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4481247375",
+   "linkedin": "https://www.linkedin.com/jobs/view/4481247375",
+   "status": "open",
+   "tier": "good",
+   "title": "Integrated Optics Researcher",
+   "url": "https://www.linkedin.com/jobs/view/4481247375"
+  },
+  {
+   "company": "Aegiq",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4483102577",
+   "linkedin": "https://www.linkedin.com/jobs/view/4483102577",
+   "status": "open",
+   "tier": "strong",
+   "title": "Photonics Design Engineer – Photonic Integrated Circuits",
+   "url": "https://www.linkedin.com/jobs/view/4483102577"
+  },
+  {
+   "company": "IC Resources, for a London client",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4484932975",
+   "linkedin": "https://www.linkedin.com/jobs/view/4484932975",
+   "status": "open",
+   "tier": "good",
+   "title": "PIC Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4484932975"
+  },
+  {
+   "company": "IC Resources, for a Hanover start-up",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4484995008",
+   "linkedin": "https://www.linkedin.com/jobs/view/4484995008",
+   "status": "open",
+   "tier": "good",
+   "title": "Photonics Engineer (PIC Design)",
+   "url": "https://www.linkedin.com/jobs/view/4484995008"
+  },
+  {
+   "company": "Dream Photonics",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4485757211",
+   "linkedin": "https://www.linkedin.com/jobs/view/4485757211",
+   "status": "open",
+   "tier": "good",
+   "title": "Photonics Engineer, R&D",
+   "url": "https://www.linkedin.com/jobs/view/4485757211"
+  },
+  {
+   "company": "Quandela",
+   "company_page": null,
+   "flags": [],
+   "id": "li:4486614851",
+   "linkedin": "https://www.linkedin.com/jobs/view/4486614851",
+   "status": "verify",
+   "tier": "strong",
+   "title": "Senior PIC Design Engineer – Quantum Photonics & Simulation",
+   "url": "https://www.linkedin.com/jobs/view/4486614851"
+  },
+  {
+   "company": "Lumiphase",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4488229892",
+   "linkedin": "https://www.linkedin.com/jobs/view/4488229892",
+   "status": "open",
+   "tier": "good",
+   "title": "High-Speed Photonics Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4488229892"
+  },
+  {
+   "company": "Lumiphase",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4488246062",
+   "linkedin": "https://www.linkedin.com/jobs/view/4488246062",
+   "status": "open",
+   "tier": "strong",
+   "title": "R&D Photonic Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4488246062"
+  },
+  {
+   "company": "Lightspring",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "li:4488426163",
+   "linkedin": "https://www.linkedin.com/jobs/view/4488426163",
+   "status": "open",
+   "tier": "good",
+   "title": "Photonic Packaging Design Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4488426163"
+  },
+  {
+   "company": "Cnuic Technologies",
+   "company_page": null,
+   "flags": [],
+   "id": "li:4489467188",
+   "linkedin": "https://www.linkedin.com/jobs/view/4489467188",
+   "status": "verify",
+   "tier": "good",
+   "title": "Principal PIC Design Engineer (visible light)",
+   "url": "https://www.linkedin.com/jobs/view/4489467188"
+  },
+  {
+   "company": "IC Resources, for an Oxford client",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "web:ic-resources-for-an-oxford-client:pic-design-engineer-silicon-photonics",
+   "linkedin": null,
+   "status": "open",
+   "tier": "good",
+   "title": "PIC Design Engineer (silicon photonics)",
+   "url": "https://ic-resources.com/en/jobs/pic-design-engineer-504232/"
+  },
+  {
+   "company": "imec",
+   "company_page": null,
+   "flags": [
+    "unchecked"
+   ],
+   "id": "web:imec:photonics-device-talent-community",
+   "linkedin": null,
+   "status": "open",
+   "tier": "strong",
+   "title": "Photonics Device talent community",
+   "url": "https://www.imec-int.com/en/work-at-imec/job-opportunities/photonics-device-talent-community"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+Reading 42 company job feeds ...
+  42 feeds read, 0 failed
+Searching LinkedIn, last 26 days ...
+  CH broad: 50
+  CH precise: 30
+  DE broad: 50
+  DE precise: 30
+  .. LinkedIn refused 3x in a row; pace now 40s
+  NL broad: 50
+  NL precise: 30
+  BE broad: 50
+  BE precise: 30
+  FR broad: 50
+  FR precise: 30
+  UK broad: 50
+  UK precise: 30
+  ES broad: 50
+  ES precise: 30
+  DK broad: 50
+  DK precise: 30
+  SE broad: 50
+  SE precise: 30
+  NO broad: 45
+  NO precise: 30
+  FI broad: 50
+  FI precise: 30
+  CA broad: 50
+  CA precise: 30
+  .. LinkedIn refused 3x in a row; pace now 40s
+  .. LinkedIn refused 3x in a row; pace now 40s
