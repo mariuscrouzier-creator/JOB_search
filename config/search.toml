@@ -28,6 +28,14 @@ keywords = 'gdsfactory OR lumerical OR ipkiss OR "Tidy3D" OR "thin-film lithium 
 precise = true
 pages = 3
 
+[[linkedin.search]]
+# Scientist titles ("Optical Scientist", "Photonics Scientist"): kept if the title
+# matches [filter].title_terms, like the broad search.
+name = "scientist"
+keywords = '"optical scientist" OR "optics scientist" OR "photonics scientist" OR "photonic scientist" OR "photonics researcher" OR "optical physicist" OR "research scientist photonics" OR "research scientist optics"'
+precise = false
+pages = 2
+
 [[region]]
 code = "CH"
 name = "Switzerland"
@@ -80,17 +88,18 @@ exclude_title_terms = [
   "technician", "technicien", "operator", "sales", "account manager", "director",
   "vice president", "VP", "recruiter", "buyer", "trainee",
 ]
-# Whole words that mark a title as out of scope (test, packaging, process...).
+# Whole words that mark a title as out of scope (packaging, manufacturing, fab...).
 # Such roles are counted for the market's hiring volume but never read or rated:
 # reading a LinkedIn posting costs a slow, throttled request.
 skip_title_terms = [
-  "test", "tests", "testing", "tester", "characterization", "characterisation",
-  "packaging", "assembly", "process", "reliability", "manufacturing", "production",
-  "quality", "validation", "metrology", "technician", "operator", "sales",
-  "field", "application", "applications", "support", "service", "installation",
+  "packaging", "assembly", "reliability", "manufacturing", "production",
+  "quality", "support", "service", "installation",
   "maintenance", "equipment", "procurement", "supply", "logistics", "cleanroom",
-  "fab", "epitaxy", "lithography", "packaging", "NPI",
+  "fab", "epitaxy", "lithography", "NPI", "technician", "operator", "sales",
 ]
+# Since 2026-12-19, test / characterisation / metrology / validation, applications
+# (incl. field application) and process / integration titles are read and rated
+# again: they are kept as a fallback (tier `later`, see profile.md).
 # Words that make a title look like design work: used to decide which new
 # LinkedIn postings to read first when there are more than max_new_details.
 design_title_terms = [

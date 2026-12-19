@@ -104,14 +104,14 @@ footer{font-size:13px;color:var(--muted)}
   <header>
     <p class="stamp" id="stamp"></p>
     <h1>Photonic device-design roles worth your time</h1>
-    <p class="lede">Open roles in Switzerland, Germany, the Netherlands, Belgium, France, the UK, Spain, Scandinavia, Finland and Canada, rated against your profile: TFLN compact models, tolerance and Monte-Carlo analysis, Lumerical/COMSOL, GDSFactory/IPKISS, and a PhD that went from design through fab to measurement. Device-level roles come first; circuit-level ones are kept for your later step.</p>
+    <p class="lede">Open roles in Switzerland, Germany, the Netherlands, Belgium, France, the UK, Spain, Scandinavia, Finland and Canada, rated against your profile: TFLN compact models, tolerance and Monte-Carlo analysis, Lumerical/COMSOL, GDSFactory/IPKISS, and a PhD that went from design through fab to measurement. Device-level roles come first; circuit-level and fallback roles (test, applications, process) are kept at the end.</p>
   </header>
 
   <section class="summary" aria-label="Summary">
     <div><b id="n-strong">0</b><span>strong fits to apply to now</span></div>
     <div><b id="n-good">0</b><span>good fits with a known gap</span></div>
     <div><b id="n-stretch">0</b><span>stretch or blocked roles</span></div>
-    <div><b id="n-later">0</b><span>circuit-level, for later</span></div>
+    <div><b id="n-later">0</b><span>circuit-level or fallback</span></div>
   </section>
 
   <section class="box" id="changes" aria-label="What changed"></section>
@@ -140,7 +140,7 @@ const day = iso => { if (!iso) return ""; const [y,m,d] = iso.split("-").map(Num
 const TIERS = {strong:["Strong fit","Apply now. These match what you already do and point at device-level design."],
   good:["Good fit","Worth applying. There is one known gap to address in the cover letter."],
   stretch:["Stretch or blocked","The right direction, but experience or language requirements stand in the way today."],
-  later:["Circuit level, for later","Your step after device design. Keep an eye on them, don't prioritise them now."]};
+  later:["Later or fallback","Circuit-level roles for your step after device design, plus fallbacks (PDK and models, test and characterisation, applications, process). Keep an eye on them, don't prioritise them now."]};
 const PILL = {strong:"Strong fit", good:"Good fit", stretch:"Stretch", later:"Later"};
 const REGIONS = [["all","All"],["CH","Switzerland"],["DE","Germany"],["NL","Netherlands"],["BE","Belgium"],["FR","France"],["UK","UK"],["ES","Spain"],["DK","Denmark"],["SE","Sweden"],["NO","Norway"],["FI","Finland"],["CA","Canada"]];
 const SHOW = [["active","Active"],["todo","Not started"],["applied","Applied"],["interviewing","Interviewing"],["not_interested","Not interested"]];

@@ -162,6 +162,11 @@ def run(no_linkedin=False, no_ats=False, days=None, regions=None, recheck=True):
         if days is None:
             days = cfg["linkedin"]["first_run_days"] if not last else \
                 min((date.fromisoformat(today) - date.fromisoformat(last)).days + 1, cfg["linkedin"]["max_window_days"])
+            # One-off wider window, e.g. after the filters were widened: set
+            # "li_widen_once_days" in state.json; it is used once and removed.
+            widen = state.pop("li_widen_once_days", None)
+            if widen:
+                days = max(days, min(int(widen), cfg["linkedin"]["max_window_days"]))
         log(f"Searching LinkedIn, last {days} days ...")
         cards, queries = search_linkedin(cfg, li, days, only)
         failed = [q for q in queries if not q["ok"]]
@@ -219,7 +224,7 @@ def run(no_linkedin=False, no_ats=False, days=None, regions=None, recheck=True):
         if rid and link_li(rid, card):
             continue
         if flt.skip.any(card["title"]):
-            continue  # test, packaging, process...: never worth a throttled request
+            continue  # packaging, manufacturing, fab...: never worth a throttled request
         if flt.title.any(card["title"]) or card["precise"]:
             li_new.append(card)
             co = card["company"]

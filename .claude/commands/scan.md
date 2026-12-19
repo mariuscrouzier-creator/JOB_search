@@ -43,9 +43,11 @@ Run `python3 -m jobscan pending`. It prints one line per role to rate (and the
 full data goes to `data/runs/<today>/to_rate.json`).
 
 1. First pass, titles only: roles that are plainly out of scope from the title
-   alone (test, characterisation, packaging, process, reliability, manufacturing,
-   software, electronics, sales, interns, PhD positions, roles outside the 12
-   regions) can be rated `reject` without reading the posting.
+   alone (packaging, reliability, manufacturing, software, electronics, sales,
+   interns, PhD positions, roles outside the 12 regions) can be rated `reject`
+   without reading the posting. Test / characterisation, applications and
+   process / integration titles are NOT rejected by title: read them (they are
+   `later` fallbacks, or better if the tasks include device design).
 2. Second pass: read the rest with `python3 -m jobscan show <id> <id> ...`
    (a few at a time) and judge each against `profile.md`.
 
@@ -55,8 +57,9 @@ Give every role one tier: `strong`, `good`, `stretch`, `later` or `reject`.
   test vs packaging vs process. Note tools, platform (Si, SiN, TFLN, BTO, InP),
   years required, language requirements, visa sponsorship, salary, applicants.
 - A role needing fluent German, Dutch or a Nordic language is at best `stretch`.
-- Internships, PhD positions, sales, pure test/packaging/process, software and
-  electronics roles are `reject`.
+- Internships, PhD positions, sales, packaging/manufacturing/fab-operator, software
+  and electronics roles are `reject`. Photonic test / characterisation, applications
+  and process / integration roles are `later` (fallback), see `profile.md`.
 - If `description` is empty (a careers-page title only), open the posting URL
   with WebFetch if you have it. If you still can't read it, rate from the title
   only when it is clear-cut, otherwise rate `good`/`stretch` and say in `gap` that
